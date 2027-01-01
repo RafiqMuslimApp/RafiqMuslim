@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="rafiq_auth.xml" />
+        <exclude domain="sharedpref" path="rafiq_auth.xml.bak" />
+        <exclude domain="sharedpref" path="rafiq_auth_ui.xml" />
+        <exclude domain="sharedpref" path="rafiq_applock.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="rafiq_auth.xml" />
+        <exclude domain="sharedpref" path="rafiq_auth.xml.bak" />
+        <exclude domain="sharedpref" path="rafiq_auth_ui.xml" />
+        <exclude domain="sharedpref" path="rafiq_applock.xml" />
+    </device-transfer>
+</data-extraction-rules>

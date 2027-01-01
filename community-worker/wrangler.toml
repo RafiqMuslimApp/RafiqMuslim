@@ -1,0 +1,25 @@
+name = "rafiq-community"
+main = "worker.mjs"
+compatibility_date = "2025-05-05"
+workers_dev = true
+keep_vars = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rafiq-community"
+database_id = "b190e989-2897-493d-b39d-69de4a0804ec"
+
+[[kv_namespaces]]
+binding = "MEDIA"
+id = "84974c8b00794f2985060ff9ae4b5524"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+# No cron triggers: the account's Free plan already uses its 5 cron slots on other workers.
+# The daily wird reminder is a local notification on the phone instead.

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_keep_short">برجاء عدم إزالة التطبيق</string>
+    <string name="shortcut_keep_long">برجاء عدم إزالة التطبيق</string>
+    <string name="shortcut_resume_short">متابعة القراءة</string>
+    <string name="shortcut_resume_long">متابعة القراءة من حيث توقفت</string>
+    <string name="shortcut_tilawa_short">روضة التلاوة</string>
+    <string name="shortcut_tilawa_long">روضة التلاوة</string>
+    <string name="shortcut_chat_short">شات المجموعة</string>
+    <string name="shortcut_chat_long">شات المجموعة</string>
+    <string name="shortcut_lb_short">لوحة المتسابقين</string>
+    <string name="shortcut_lb_long">لوحة المتسابقين — ترتيبك ونقاطك</string>
+</resources>

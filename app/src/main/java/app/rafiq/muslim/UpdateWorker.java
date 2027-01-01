@@ -29,7 +29,7 @@ public class UpdateWorker extends Worker {
     static final String UPDATE_URL =
             "https://raw.githubusercontent.com/RafiqMuslimApp/RafiqMuslim/main/update.json";
 
-    private static final String CHANNEL_ID = "app_updates";
+    private static final String CHANNEL_ID = "app_updates_v2"; // v2: carries the app's own chime (a channel's sound cannot change after creation)
     private static final int NOTIFICATION_ID = 1001;
 
     public UpdateWorker(@NonNull Context context, @NonNull WorkerParameters params) {
@@ -120,6 +120,8 @@ public class UpdateWorker extends Worker {
             NotificationChannel channel = new NotificationChannel(
                     CHANNEL_ID, "تحديثات رفيق المسلم", NotificationManager.IMPORTANCE_DEFAULT);
             channel.setDescription("إشعارات تحديثات تطبيق رفيق المسلم");
+            channel.setSound(AdhanService.chimeUri(context), AdhanService.chimeAttrs());
+            try { manager.deleteNotificationChannel("app_updates"); } catch (Exception ignored) { }
             manager.createNotificationChannel(channel);
         }
 

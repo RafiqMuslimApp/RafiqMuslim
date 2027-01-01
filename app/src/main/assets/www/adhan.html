@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>الأذان</title>
+<style>
+/* IBM Plex Sans Arabic, bundled locally and unmodified (SIL OFL 1.1, see fonts/OFL.txt): works without internet. */
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/IBMPlexSansArabic-Regular.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/IBMPlexSansArabic-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/IBMPlexSansArabic-Bold.ttf") format("truetype")}
+:root{--bg:#07110d;--gr:#3fa37a;--gr2:#1f6b4d;--gd:#d6b56d;--gd2:#f5df9d;--tx:#f4f8f5;--mu:rgba(244,248,245,.7);--acc:rgba(63,163,122,.3);--gk:1;
+--font:"IBM Plex Sans Arabic",sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;overflow:hidden}
+body{background:var(--bg);color:var(--tx);font-family:var(--font);-webkit-font-smoothing:antialiased;-webkit-user-select:none;user-select:none}
+body.p0{--acc:rgba(120,140,255,.32)}body.p2{--acc:rgba(255,214,120,.28)}body.p3{--acc:rgba(255,186,96,.3)}body.p4{--acc:rgba(255,126,88,.32)}body.p5{--acc:rgba(88,128,232,.32)}
+/* ----- background: photo (slow zoom) + shade + pattern + floating sparks ----- */
+.bg{position:fixed;top:0;right:0;bottom:0;left:0;z-index:-1;overflow:hidden;background:radial-gradient(80% 50% at 50% 0%,var(--acc),transparent 70%),linear-gradient(180deg,#0d2018,#06100c)}
+.bg img{position:absolute;top:-4%;left:-4%;width:108%;height:108%;object-fit:cover;object-position:center 40%;opacity:0;transform:scale(1.04);transition:opacity 1.2s ease;will-change:transform}
+body.has .bg img{opacity:1;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.16) translate3d(-1.5%,-1%,0)}}
+.shade{position:absolute;top:0;right:0;bottom:0;left:0;background:radial-gradient(75% 45% at 50% 24%,var(--acc),transparent 70%),linear-gradient(180deg,rgba(4,10,8,.64) 0%,rgba(4,10,8,.44) 34%,rgba(4,10,8,.66) 62%,rgba(3,8,6,.94) 100%)}
+.geo{position:absolute;top:0;right:0;width:100%;height:100%;color:var(--gd);opacity:.1;-webkit-mask-image:linear-gradient(180deg,#000,transparent 60%);mask-image:linear-gradient(180deg,#000,transparent 60%)}
+.spark{position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none}
+.spark i{position:absolute;bottom:-12px;border-radius:50%;background:var(--gd2);box-shadow:0 0 8px 1px rgba(245,223,157,.7);opacity:0;animation:fl linear infinite;will-change:transform,opacity}
+@keyframes fl{0%{transform:translate3d(0,0,0);opacity:0}12%{opacity:.85}85%{opacity:.5}100%{transform:translate3d(var(--dx,12px),-105vh,0);opacity:0}}
+/* ----- layout ----- */
+#scr{position:relative;height:100%;max-width:520px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;padding:max(env(safe-area-inset-top,0px),14px) 20px calc(18px + env(safe-area-inset-bottom,0px))}
+.top{flex:none;min-height:34px;display:flex;align-items:center;justify-content:center;width:100%;position:relative}
+.chip{padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--gd2);background:rgba(214,181,109,.16);border:1px solid rgba(214,181,109,.5)}
+.hero{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}
+.halo{position:relative;flex:none;width:150px;height:150px;display:grid;place-items:center;margin-bottom:6px}
+.halo i{position:absolute;top:50%;left:50%;width:100px;height:100px;margin:-50px 0 0 -50px;border-radius:50%;border:1.5px solid rgba(214,181,109,.55);opacity:0;animation:ring 3.9s ease-out infinite}
+.halo i:nth-child(2){animation-delay:1.3s}.halo i:nth-child(3){animation-delay:2.6s}
+@keyframes ring{0%{transform:scale(.7);opacity:.7}100%{transform:scale(2.1);opacity:0}}
+.halo:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,rgba(214,181,109,.34),transparent 66%)}
+.crest{position:relative;width:78px;height:78px;filter:drop-shadow(0 0 14px rgba(214,181,109,.7));animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-3deg)}}
+.time{display:inline-block;direction:ltr;unicode-bidi:isolate;padding:5px 16px;border-radius:999px;font-size:19px;font-weight:600;letter-spacing:.06em;color:var(--gd2);background:rgba(255,255,255,.1);border:.5px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(calc(14px*var(--gk)));backdrop-filter:blur(calc(14px*var(--gk)))}
+.kick{margin:16px 0 0;text-shadow:0 1px 8px rgba(0,0,0,.6);font-size:clamp(16px,4.6vw,19px);font-weight:400;color:var(--mu);letter-spacing:.2px}
+.name{margin:2px 0 0;font-size:clamp(50px,18vw,84px);font-weight:700;line-height:1.3;color:var(--gd2);background:linear-gradient(100deg,#c9a24d 0%,#fff3c4 38%,#e3bf6b 52%,#fff3c4 66%,#c9a24d 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 2px 8px rgba(0,0,0,.55)) drop-shadow(0 4px 22px rgba(214,181,109,.3));animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:-220% 0}}
+.eq{display:flex;align-items:flex-end;justify-content:center;gap:5px;height:30px;margin-top:10px}
+.eq b{width:5px;height:100%;border-radius:3px;background:linear-gradient(180deg,var(--gd2),var(--gr));transform-origin:bottom;transform:scaleY(.2);animation:eq 1.1s ease-in-out infinite}
+.eq b:nth-child(2){animation-delay:.18s}.eq b:nth-child(3){animation-delay:.42s}.eq b:nth-child(4){animation-delay:.1s}.eq b:nth-child(5){animation-delay:.55s}.eq b:nth-child(6){animation-delay:.3s}.eq b:nth-child(7){animation-delay:.7s}
+@keyframes eq{0%,100%{transform:scaleY(.2)}50%{transform:scaleY(1)}}
+.sub{margin:10px 0 0;text-shadow:0 1px 8px rgba(0,0,0,.6);font-size:15px;color:var(--mu)}
+.bottom{flex:none;width:100%;display:flex;flex-direction:column;gap:12px}
+.glass{background:rgba(255,255,255,calc(.09*var(--gk)));border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(calc(18px*var(--gk))) saturate(160%);backdrop-filter:blur(calc(18px*var(--gk))) saturate(160%);box-shadow:0 10px 34px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.2)}
+.next{display:flex;flex-direction:column;align-items:center;padding:11px 18px 13px;border-radius:24px}
+.next .k{font-size:13px;font-weight:600;color:var(--mu)}
+.next .row{display:flex;align-items:center;justify-content:center;margin-top:4px}
+.next .pn{font-size:23px;font-weight:700}.next .dv{width:1px;height:22px;background:var(--gd);opacity:.7;margin:0 16px}.next .pt{font-size:23px;font-weight:700;color:var(--gd2);direction:ltr;unicode-bidi:isolate}
+.stop{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:64px;font:inherit;font-size:20px;font-weight:700;color:#fff;background:linear-gradient(145deg,var(--gr),var(--gr2));border:1px solid rgba(255,255,255,.3);border-radius:24px;cursor:pointer;box-shadow:0 12px 32px rgba(63,163,122,.4),inset 0 1px 0 rgba(255,255,255,.32);transition:transform .12s,opacity .2s}
+.stop:after{content:"";position:absolute;top:-1px;right:-1px;bottom:-1px;left:-1px;border-radius:inherit;border:2px solid rgba(63,163,122,.8);opacity:0;animation:pulse 2.4s ease-out infinite;pointer-events:none}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.07,1.38);opacity:0}}
+.stop svg{width:17px;height:17px;fill:#fff}.stop:active{transform:scale(.97)}.stop:focus-visible{outline:2px solid var(--gd);outline-offset:3px}.stop[disabled]{opacity:.6}.stop[disabled]:after{display:none}
+.acts{display:flex;align-items:stretch;gap:10px;width:100%}
+.acts .stop{flex:1 1 auto;width:auto;min-width:0;min-height:54px;font-size:17px;border-radius:20px;gap:8px;padding:0 10px;box-shadow:0 8px 22px rgba(63,163,122,.38),inset 0 1px 0 rgba(255,255,255,.32)}
+.acts .stop svg{width:14px;height:14px}
+.sq{flex:none;width:62px;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:0;font:inherit;font-size:11px;font-weight:600;color:var(--tx);border-radius:20px;cursor:pointer;transition:transform .12s,opacity .2s}
+.sq svg{width:22px;height:22px;fill:none;stroke:var(--gd2);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sq:active{transform:scale(.95)}.sq:focus-visible{outline:2px solid var(--gd);outline-offset:3px}.sq[disabled]{opacity:.55}
+@media (max-width:340px){.sq{width:54px}.acts{gap:8px}.acts .stop{font-size:15px}}
+.rv{animation:rise .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+body.pv .stop{background:rgba(255,255,255,.14);box-shadow:none;border-color:rgba(255,255,255,.35)}body.pv .stop:after{display:none}
+.nonext .next{display:none}.notime .time{display:none}
+@media (max-height:640px){.halo{width:104px;height:104px;margin-bottom:0}.halo:before{width:130px;height:130px}.crest{width:54px;height:54px}.kick{margin-top:8px}.eq{height:22px;margin-top:6px}.sub{margin-top:6px}.stop{min-height:56px}.acts .stop,.sq{min-height:50px}.next{padding:8px 16px 10px}}
+@media (max-height:500px){.halo,.sub{display:none}.next{display:none}}
+@media (orientation:landscape) and (max-height:520px){#scr{max-width:none;flex-direction:row;flex-wrap:wrap;align-content:center;gap:0 24px;padding:12px 28px}.top{width:100%;min-height:26px}.hero{flex:1 1 55%}.bottom{flex:1 1 34%;justify-content:center}.halo{display:grid;width:90px;height:90px}.crest{width:46px;height:46px}.name{font-size:clamp(40px,12vh,64px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* إخفاء شريط التمرير في كل صفحات التطبيق مع بقاء التمرير يعمل */
+html,body,*{scrollbar-width:none;-ms-overflow-style:none}
+html::-webkit-scrollbar,body::-webkit-scrollbar,*::-webkit-scrollbar{display:none!important;width:0!important;height:0!important;background:transparent!important}
+</style>
+<style>*{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}input,textarea{-webkit-user-select:text;user-select:text}</style>
+<script src="charcoal.js"></script>
+<script>try{if(JSON.parse(localStorage.getItem("rafiq_v1")||"{}").theme==="charcoal")document.addEventListener("DOMContentLoaded",function(){CZ.set(true);});}catch(e){}</script><style>button,input,textarea,select{font-family:inherit}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <img id="pic" alt="">
+  <div class="shade"></div>
+  <svg class="geo" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <defs><pattern id="gp" width="72" height="72" patternUnits="userSpaceOnUse"><g fill="none" stroke="currentColor" stroke-width="1">
+      <rect x="14" y="14" width="44" height="44"/><rect x="14" y="14" width="44" height="44" transform="rotate(45 36 36)"/><circle cx="36" cy="36" r="8"/>
+      <path d="M0 0L14 14M72 0L58 14M0 72L14 58M72 72L58 58"/></g></pattern></defs>
+    <rect width="100%" height="100%" fill="url(#gp)"/>
+  </svg>
+  <div class="spark" id="spark"></div>
+</div>
+<main id="scr">
+  <div class="top"><span class="chip" id="chip" hidden>معاينة شكل شاشة الأذان</span></div>
+  <section class="hero">
+    <div class="halo rv" aria-hidden="true" style="--d:.05s"><i></i><i></i><i></i>
+      <svg class="crest" viewBox="151 151 129 129" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#c9a24d"/></linearGradient><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7d6"/><stop offset="1" stop-color="#f0c24b"/></linearGradient></defs><path fill="url(#cg)" d="M224.2 152.6A63.5 63.5 0 1 0 278.5 207.8A39 39 0 0 1 224.2 152.6Z"/><path fill="url(#sg)" d="M258.00 153.00L262.47 164.85L275.12 165.44L265.23 173.35L268.58 185.56L258.00 178.60L247.42 185.56L250.77 173.35L240.88 165.44L253.53 164.85Z"/></svg></div>
+    <div class="time rv" id="tm" style="--d:.2s"></div>
+    <p class="kick rv" style="--d:.3s">حان الآن موعد أذان</p>
+    <h1 class="name rv" id="nm" style="--d:.4s"></h1>
+    <div class="eq rv" aria-hidden="true" style="--d:.55s"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+    <p class="sub rv" id="sub" style="--d:.65s">جارٍ تشغيل الأذان</p>
+  </section>
+  <section class="bottom">
+    <div class="next glass rv" id="next" style="--d:.75s"><span class="k">موعد الصلاة القادمة</span><div class="row"><b class="pn" id="nxn"></b><i class="dv"></i><span class="pt" id="nxt"></span></div></div>
+    <div class="acts rv" style="--d:.85s">
+      <button class="stop" id="stop" type="button"><svg id="ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3"/></svg><span id="stx">إيقاف الأذان</span></button>
+      <button class="sq glass" id="qb" type="button" aria-label="القبلة"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.2 8.8l-2 4.4-4.4 2 2-4.4z"/><circle cx="12" cy="12" r=".9"/></svg><span>القبلة</span></button>
+      <button class="sq glass" id="tb" type="button" aria-label="السبحة"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.2" r="1.6"/><circle cx="17.4" cy="6.4" r="1.6"/><circle cx="19.6" cy="11.8" r="1.6"/><circle cx="17.4" cy="17.2" r="1.6"/><circle cx="12" cy="19.4" r="1.6"/><circle cx="6.6" cy="17.2" r="1.6"/><circle cx="4.4" cy="11.8" r="1.6"/><circle cx="6.6" cy="6.4" r="1.6"/><path d="M12 19.4v2.4"/></svg><span>السبحة</span></button>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  var PN=["الفجر","الشروق","الظهر","العصر","المغرب","العشاء"],IMG={0:"fajr",2:"dhuhr",3:"asr",4:"maghrib",5:"isha"};
+  var q=new URLSearchParams(location.search),p=parseInt(q.get("p"),10),n=parseInt(q.get("n"),10),tc=q.get("t")||"",tn=q.get("nt")||"",pv=q.get("preview")==="1",gk=50,S={};
+  try{S=JSON.parse(localStorage.getItem("rafiq_v1")||"{}")||{};}catch(e){}   /* same origin as the app: reuse its glass level */
+  if(typeof S.gk==="number")gk=S.gk;
+  document.documentElement.style.setProperty("--gk",Math.max(.6,gk/50));
+  var b=document.body,pic=document.getElementById("pic");
+  if(PN[p])b.classList.add("p"+p);
+  /* the prayer: its name, its exact time and its own photo. Values come from the app's own computed schedule; unknown => hidden, never guessed. */
+  document.getElementById("nm").textContent=PN[p]||"الصلاة";
+  if(tc)document.getElementById("tm").textContent=tc;else b.classList.add("notime");
+  if(IMG[p]){pic.onload=function(){b.classList.add("has");};pic.src="images/adhan/"+IMG[p]+".jpg";}
+  if(PN[n]&&n!==1&&tn){document.getElementById("nxn").textContent=PN[n];document.getElementById("nxt").textContent=tn;}else b.classList.add("nonext");
+  /* floating sparks: transform/opacity only, 14 elements, so it stays smooth on low-end phones */
+  var sp=document.getElementById("spark"),i,e,s;
+  for(i=0;i<14;i++){e=document.createElement("i");s=2+Math.random()*3;e.style.cssText="left:"+(Math.random()*100).toFixed(1)+"%;width:"+s.toFixed(1)+"px;height:"+s.toFixed(1)+"px;animation-duration:"+(9+Math.random()*9).toFixed(1)+"s;animation-delay:"+(Math.random()*-14).toFixed(1)+"s;--dx:"+((Math.random()*60-30)|0)+"px";sp.appendChild(e);}
+  var done=false,btn=document.getElementById("stop");
+  if(pv){ /* preview inside the app: no sound, no native calls; the button only closes the preview */
+    b.classList.add("pv");document.getElementById("chip").hidden=false;document.getElementById("sub").textContent="هذا هو شكل الشاشة عند وقت الأذان";
+    document.getElementById("stx").textContent="إغلاق المعاينة";document.getElementById("ico").innerHTML='<path d="M3 3l10 10M13 3L3 13" stroke="#fff" stroke-width="2.2" stroke-linecap="round" fill="none"/>';
+    btn.addEventListener("click",function(){try{parent.postMessage({rmAdhanPreview:"close"},"*");}catch(e){}});
+    return;
+  }
+  function go(r){try{if(window.AdhanNative&&AdhanNative.open)AdhanNative.open(r);}catch(e){}}
+  document.getElementById("qb").addEventListener("click",function(){go("qibla");});
+  document.getElementById("tb").addEventListener("click",function(){go("beads");});
+  btn.addEventListener("click",function(){
+    if(done)return;done=true;btn.disabled=true;document.getElementById("stx").textContent="جارٍ الإيقاف…";
+    try{if(window.AdhanNative)AdhanNative.stop();}catch(e){}
+  });
+  /* The bundled font normally loads from ./fonts; only if that fails, fall back to Google Fonts (online only, never blocks painting). */
+  function web(){var l=document.createElement("link");l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap";document.head.appendChild(l);}
+  try{document.fonts.load('700 20px "IBM Plex Sans Arabic"',"الأذان").then(function(f){if(!f||!f.length)web();},web);}catch(e){}
+})();
+</script>
+</body>
+</html>

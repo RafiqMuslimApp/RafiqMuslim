@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tilawa player card (collapsed). Height follows its content (at least 64dp), so it is never cut on any phone. -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="ltr">
+    <ImageView android:id="@+id/tn_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignTop="@+id/tn_content" android:layout_alignBottom="@+id/tn_content" android:scaleType="centerCrop" android:importantForAccessibility="no"/>
+    <LinearLayout android:id="@+id/tn_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="64dp" android:orientation="vertical" android:gravity="center_vertical" android:paddingLeft="14dp" android:paddingRight="12dp" android:paddingTop="6dp" android:paddingBottom="6dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:id="@+id/tn_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/rafiq_font" android:textStyle="bold" android:textColor="#FFFFFFFF" android:textSize="16sp" android:maxLines="1" android:ellipsize="end" android:gravity="left" android:textDirection="rtl" android:includeFontPadding="false"/>
+                <TextView android:id="@+id/tn_sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/rafiq_font" android:textColor="#CCE6E3F5" android:textSize="13sp" android:maxLines="1" android:ellipsize="end" android:gravity="left" android:textDirection="rtl" android:includeFontPadding="false" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            <ImageButton android:id="@+id/tn_prev" android:layout_width="38dp" android:layout_height="40dp" android:background="@null" android:src="@drawable/tl_ic_rew" android:padding="8dp" android:scaleType="fitCenter" android:contentDescription="السابق"/>
+            <ImageButton android:id="@+id/tn_play" android:layout_width="38dp" android:layout_height="40dp" android:background="@null" android:src="@drawable/tl_ic_pause" android:padding="8dp" android:scaleType="fitCenter" android:contentDescription="تشغيل أو إيقاف مؤقت"/>
+            <ImageButton android:id="@+id/tn_next" android:layout_width="38dp" android:layout_height="40dp" android:background="@null" android:src="@drawable/tl_ic_fwd" android:padding="8dp" android:scaleType="fitCenter" android:contentDescription="التالي"/>
+            <ImageView android:id="@+id/tn_art" android:layout_width="46dp" android:layout_height="46dp" android:layout_marginLeft="8dp" android:scaleType="fitXY" android:importantForAccessibility="no"/>
+        </LinearLayout>
+        <ProgressBar style="?android:attr/progressBarStyleHorizontal" android:id="@+id/tn_bar" android:layout_width="match_parent" android:layout_height="3dp" android:layout_marginTop="4dp" android:max="1000" android:progress="0" android:indeterminate="false" android:indeterminateOnly="false" android:minHeight="1dp" android:maxHeight="8dp" android:progressDrawable="@drawable/tl_progress"/>
+    </LinearLayout>
+</RelativeLayout>

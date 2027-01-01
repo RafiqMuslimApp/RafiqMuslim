@@ -1,0 +1,204 @@
+/* ===== لوحة المتسابقين (رفيق المسلم) =====
+ * مسرح زمردي ثابت في كل الثيمات بمنصة على شكل محاريب، وتحته أسطح هادئة من متغيرات التطبيق.
+ */
+.lbw{--gold:#e3c377;--gold2:#b8902f;padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
+.lbw button,.lbsheet button{font:inherit;cursor:pointer}
+.lbw button:focus-visible,.lbrow:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+.lbstage{color:#fff;margin:0 -6px;padding:4px 12px 0;border-radius:28px;overflow:hidden;
+ background:radial-gradient(90% 55% at 50% 52%,#1d7a5c 0%,transparent 70%),linear-gradient(180deg,#0b3d2f,#06261d)}
+
+.lbhero{display:flex;align-items:center;gap:8px;padding:14px 4px 4px}
+.lbhero>div{flex:1;min-width:0}
+.lbhero h1{margin:0;font-size:21px;line-height:1.35}
+.lbhero p{margin:2px 0 0;font-size:12px;opacity:.7}
+.lbshare{width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--ln);background:var(--sf);color:var(--tx);display:grid;place-items:center;padding:0}
+.lbshare svg{width:18px;height:18px}
+.lbinfo{font-weight:700}
+.lbstage .lbshare{background:#ffffff14;border-color:#ffffff24;color:#fff}
+.lbhero.sub{gap:12px;padding-bottom:14px}
+
+.lbtabs{display:flex;gap:4px;margin:12px 0 0;padding:4px;border-radius:999px;background:#00000040}
+.lbtabs button{flex:1;border:0;background:none;color:#ffffffb3;font-size:13px;padding:8px;border-radius:999px}
+.lbtabs button.on{background:#fff;color:#0b3d2f;font-weight:700}
+
+.lbpodium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:8px;padding-top:30px}
+.lbp{position:relative;display:flex;flex-direction:column;align-items:center;min-width:0;border:0;padding:0;background:none;color:inherit;text-align:center}
+.lbav{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;overflow:hidden;flex:none;
+ background:linear-gradient(140deg,#2a8f6c,#0d4535);color:#fff;font-weight:700;font-size:16px}
+.lbav img{width:100%;height:100%;object-fit:cover;display:block}
+.lbp .lbav{width:58px;height:58px;font-size:21px;border:2px solid #c9d4dc}
+.lbp.one .lbav{width:78px;height:78px;font-size:28px;border:3px solid var(--gold);box-shadow:0 0 0 5px #e3c3772e,0 0 34px #e3c37759}
+.lbp.three .lbav{border-color:#cf9f73}
+.lbp.empty .lbav{background:none;border:2px dashed #ffffff47;color:#ffffff80}
+.lbmedal{position:absolute;top:-27px;color:var(--gold)}
+.lbmedal svg{width:28px;height:28px;fill:currentColor}
+.lbname{max-width:100%;margin-top:9px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lbp .lbpts{font-size:15px;font-weight:700;color:#d5e7df;margin-bottom:8px;font-variant-numeric:tabular-nums}
+.lbp.one .lbpts{color:var(--gold);font-size:18px}
+.lbp small{font-size:10px;font-weight:400;opacity:.75}
+.lbarch{position:relative;width:100%;height:70px;display:block}
+.lbp.one .lbarch{height:112px}
+.lbp.two .lbarch{height:90px}
+.lbarch svg{position:absolute;inset:0;width:100%;height:100%;fill:#ffffff14;stroke:#ffffff47;stroke-width:1;vector-effect:non-scaling-stroke}
+.lbp.one .lbarch svg{fill:#e3c3772e;stroke:var(--gold)}
+.lbarch path{vector-effect:non-scaling-stroke}
+.lbarch b{position:absolute;inset-inline:0;bottom:10px;font-size:26px;line-height:1.2;font-weight:700;color:#ffffffd9}
+.lbp.one .lbarch b{font-size:40px;bottom:18px;color:var(--gold)}
+
+.lbnext{margin-top:12px;padding:14px 16px 12px;border-radius:22px;background:var(--sf);border:1px solid var(--ln)}
+.lbme{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin-bottom:12px}
+.lbme div+div{border-inline-start:1px solid var(--ln)}
+.lbme small{display:block;font-size:11px;color:var(--mu)}
+.lbme b{font-size:22px;font-variant-numeric:tabular-nums}
+.lbnext p{margin:8px 0 0;font-size:12px;color:var(--mu);text-align:center}
+.lbbar{height:6px;border-radius:9px;background:color-mix(in srgb,var(--tx) 10%,transparent);overflow:hidden}
+.lbbar i{display:block;height:100%;border-radius:9px;background:var(--gr);transition:width .5s}
+.lbbar.gold i{background:linear-gradient(270deg,var(--gold2),var(--gold))}
+
+.lbsechead{margin:20px 4px 10px;font-size:14px;font-weight:700}
+.lblist{list-style:none;margin:0;padding:0;border-radius:22px;background:var(--sf);border:1px solid var(--ln);overflow:hidden}
+.lbrow{display:flex;align-items:center;gap:12px;padding:11px 14px;cursor:pointer}
+.lbrow+.lbrow{border-top:1px solid var(--ln)}
+.lbrow:active{background:var(--sf2)}
+.lbrk{width:20px;flex:none;text-align:center;font-size:14px;font-weight:700;color:var(--mu)}
+.lbrow .lbmain{flex:1;min-width:0}
+.lbrow .lbmain b{display:block;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lbrow .lbmain>span{display:flex;align-items:center;gap:4px;font-size:11.5px;color:var(--mu)}
+.lbflame{width:12px;height:12px}
+.lbrow .lbpts{font-size:15px;font-weight:700;text-align:end;line-height:1.25;font-variant-numeric:tabular-nums}
+.lbrow .lbpts small{display:block;font-size:10px;font-weight:400;color:var(--mu)}
+.lbrow.me{background:color-mix(in srgb,#d4a93f 16%,transparent);box-shadow:inset -3px 0 0 #d4a93f}
+.lbflag{font-size:10px;font-weight:700;background:#d4a93f38;border-radius:99px;padding:1px 7px}
+
+.lbactions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.lbcta{display:flex;flex-direction:column;align-items:flex-start;text-align:start;padding:14px;border-radius:22px;border:1px solid var(--ln);background:var(--sf);color:var(--tx)}
+.lbcta .lbic{margin-bottom:10px}
+.lbcta b{font-size:14px}
+.lbcta>span:last-child{font-size:11.5px;color:var(--mu);line-height:1.6}
+.lbic{width:40px;height:40px;flex:none;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--gr) 16%,transparent);color:var(--gr)}
+.lbic svg{width:20px;height:20px}
+
+.lbscore{position:relative;overflow:hidden;border-radius:24px;padding:18px;color:#fff;background:linear-gradient(150deg,#14654c,#06261d)}
+.lbscore small,.lbscore span{display:block;font-size:12px;opacity:.8}
+.lbscore b{display:block;font-size:36px;line-height:1.35;color:#e3c377}
+.lbtrophy{position:absolute;inset-inline-end:20px;top:50%;transform:translateY(-50%);color:#e3c377}
+.lbtrophy svg{width:68px;height:68px;stroke-width:1.2}
+.lbchal{display:flex;flex-direction:column;gap:10px}
+.lbcard{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:10px 12px;align-items:center;padding:14px;border-radius:20px;background:var(--sf);border:1px solid var(--ln)}
+.lbcard .lbmain b{display:block;font-size:14px;line-height:1.5}
+.lbcard .lbmain>span{display:block;font-size:11.5px;color:var(--mu)}
+.lbcard .lbbar{margin-top:8px}
+.lbcard.done .lbic{background:var(--gr);color:#fff}
+.lbptsbadge{align-self:start;font-size:12px;font-weight:700;border-radius:99px;padding:3px 9px;background:#d4a93f2e}
+.lbbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:14px;min-height:44px;padding:0 18px;font:700 13px/1 var(--font);background:var(--gr);color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .12s ease,background .16s ease,opacity .16s ease}
+.lbcard .lbbtn{grid-column:1/-1;width:100%;min-height:46px}
+.lbbtn:active:not(:disabled){transform:scale(.975)}
+.lbcard{align-items:start}
+.lbcard .lbmain{min-width:0}
+.lbcard .lbmain b,.lbcard .lbmain>span{overflow-wrap:anywhere}
+.lbbtn svg{width:16px;height:16px;vertical-align:middle}
+.lbbtn.ghost,.lbbtn.ok{background:color-mix(in srgb,var(--gr) 14%,transparent);color:var(--gr)}
+.lbbtn:disabled{opacity:.65;cursor:default}
+.lbnote{margin:14px 4px 0;font-size:11.5px;line-height:1.8;color:var(--mu)}
+
+.lbcaps{border-radius:22px;background:var(--sf);border:1px solid var(--ln);overflow:hidden}
+.lbrulecap{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:13px 16px;cursor:pointer}
+.lbrulecap+.lbrulecap{border-top:1px solid var(--ln)}
+.lbrc-t{flex:1;min-width:0}
+.lbrc-t b{display:block;font-size:13.5px}
+.lbrc-t span{display:block;font-size:12px;color:var(--mu)}
+.lbrc-i{width:22px;height:22px;flex:none;border-radius:50%;border:1px solid var(--ln);display:grid;place-items:center;font-size:12px;color:var(--mu)}
+.lbrulecap.open .lbrc-i{background:var(--gr);color:#fff}
+.lbrc-d{display:none;flex-basis:100%;margin:0;font-size:12px;line-height:1.9;color:var(--mu)}
+.lbrulecap.open .lbrc-d{display:block}
+
+.lbempty{text-align:center;padding:30px 16px;font-size:13px;line-height:1.9;color:var(--mu)}
+.lbstage .lbempty{color:#ffffffc7}
+.lbempty .lbmark{display:grid;place-items:center;width:60px;height:60px;margin:0 auto 12px;border-radius:50%;border:1px solid #e3c377;color:#e3c377}
+.lbempty .lbmark svg{width:28px;height:28px}
+
+.lbsheet{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;background:#000a}
+.lbscard{width:100%;max-width:520px;margin:0 auto;max-height:80vh;overflow:auto;background:var(--sf);color:var(--tx);border-radius:28px 28px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom,0px));animation:lbup .26s ease}
+@keyframes lbup{from{transform:translateY(24px);opacity:.4}to{transform:none;opacity:1}}
+.lbscard header{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.lbscard header .lbav{width:60px;height:60px;font-size:22px}
+.lbscard header b{display:block;font-size:17px}
+.lbscard header div>span{font-size:12px;color:var(--mu)}
+.lbgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:12px 0}
+.lbgrid div{grid-column:span 2;text-align:center;padding:10px 4px;border-radius:16px;background:var(--sf2)}
+.lbgrid div:nth-child(n+4){grid-column:span 3}
+.lbgrid b{display:block;font-size:19px}
+.lbgrid small{font-size:11px;color:var(--mu)}
+.lbclose{width:100%;border:1px solid var(--ln);background:none;color:var(--tx);border-radius:14px;padding:12px}
+
+/* الاحتفال */
+.lbcele{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:22px;
+ background:radial-gradient(120% 80% at 50% 0%,#0f7a5a,#07251c 75%);color:#fff;text-align:center}
+.lbcele .lbcwrap{position:relative;z-index:2;max-width:340px;width:100%}
+.lbcele .lbcrown{width:70px;height:70px;margin:0 auto 6px;color:#e6cf8b}
+.lbcele .lbcav{width:86px;height:86px;margin:0 auto 12px;border-radius:50%;border:3px solid #e6cf8b;display:grid;place-items:center;
+ background:linear-gradient(140deg,#1b6b52,#0a2f24);font-size:30px;font-weight:800;overflow:hidden;box-shadow:0 0 0 6px #e6cf8b22}
+.lbcele .lbcav img{width:100%;height:100%;object-fit:cover}
+.lbcele h2{margin:0 0 6px;font-size:22px}
+.lbcele p{margin:0 0 16px;font-size:13px;opacity:.9}
+.lbcele .lbcstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:#ffffff14;border:1px solid #ffffff24;
+ border-radius:20px;padding:12px;margin-bottom:14px}
+.lbcele .lbcstats b{display:block;font-size:18px}
+.lbcele .lbcstats small{font-size:11px;opacity:.75}
+.lbcele .lbcbtns{display:flex;flex-direction:column;gap:8px}
+.lbcele button{border:0;font:inherit;border-radius:14px;padding:13px;font-weight:700;background:#e6cf8b;color:#3d2b18}
+.lbcele button.ghost{background:#ffffff1a;color:#fff;font-weight:500}
+.lbconf{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.lbconf i{position:absolute;top:-16px;width:7px;height:12px;border-radius:2px;opacity:.9;animation:lbfall linear infinite}
+@keyframes lbfall{to{transform:translateY(115vh) rotate(420deg)}}
+@media (prefers-reduced-motion:reduce){.lbconf i{animation:none;display:none}}
+
+@media (max-width:340px){.lbactions{grid-template-columns:1fr}.lbp .lbav{width:48px;height:48px}.lbp.one .lbav{width:64px;height:64px}}
+@media (prefers-reduced-motion:reduce){.lbsheet .lbscard{animation:none}.lbbar i{transition:none}}
+/* الشريط السفلي: سكرول أفقي بأسهم، مسافات مريحة، بلا تصغير */
+nav#nav{display:flex;align-items:center;gap:6px}
+#nav .nvsc{display:flex;align-items:center;gap:16px;flex:1 1 auto;min-width:0;overflow-x:auto;overflow-y:hidden;
+ scrollbar-width:none;-ms-overflow-style:none;scroll-behavior:smooth;padding:0 2px;height:100%}
+#nav .nvsc::-webkit-scrollbar{display:none;width:0;height:0}
+#nav .nvsc button{flex:0 0 auto}
+#nav .nvar{flex:0 0 auto;width:24px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center;
+ color:var(--tx);transition:opacity .2s}
+#nav .nvar svg{width:16px;height:16px}
+#nav .nvar[data-navscroll="1"] svg{transform:scaleX(-1)}
+#nav .nvar.off{opacity:.32;pointer-events:none}
+#nav .nvar[hidden]{display:none}
+@media (max-width:350px){
+ #nav .nvsc{gap:12px}
+ #nav .nvar{width:20px}
+}
+/* لا تصغير: لكل زر عرض أدنى يحفظ النص، والباقي يُحل بالسكرول */
+#nav .nvsc button{min-width:48px}
+#nav .nvsc .nl{white-space:nowrap}
+
+/* شريط التنقل: عرض كل عنصر بحسب نصّه حتى تلفّ الكبسولة أيقونتها ونصّها بلا قصّ */
+#nav .nvsc button{min-width:48px;padding:4px 9px;box-sizing:border-box}
+#nav .nvsc button .nl{font-size:10.5px;line-height:1.15}
+
+/* خمسة أزرار كاملة ظاهرة دائمًا، والباقي بالسحب أو الأسهم */
+nav#nav,body nav#nav,body.wx-on nav#nav{width:calc(100% - 16px);max-width:440px;padding:5px 3px;gap:0}
+nav#nav .nvar{width:17px}
+nav#nav .nvar svg{width:17px;height:17px;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav#nav .nvsc{gap:2px;padding:0;scroll-snap-type:x mandatory;-webkit-mask-image:none!important;mask-image:none!important}
+nav#nav .nvsc button,body nav#nav .nvsc button{flex:1 0 calc((100% - 8px)/6);width:calc((100% - 8px)/6);min-width:0;padding:4px 0;scroll-snap-align:start}
+nav#nav .nvsc button .nl{font-size:10px;letter-spacing:0}
+nav#nav .nvsc button .nwb{font-size:8px;padding:0 4px 1px}
+@media (max-width:350px){nav#nav .nvar{width:14px}nav#nav .nvsc button .nl{font-size:9px}}
+
+/* الشعار والقائمة المستمرة */
+.lblogo{display:block;width:100%;height:100%}
+.lbhero>.lblogo{width:46px;height:46px;flex:none}
+.lbtrophy .lblogo{width:76px;height:76px}
+.lbempty .lbmark{border:0}
+.lbempty .lbmark .lblogo{width:60px;height:60px}
+.lbrow{}
+.lbmore{text-align:center;padding:12px;font-size:12px;color:var(--mu)}
+.lbmore:empty{padding:0}
+
+/* صفحة رفيق: الشريط السفلي يختفي تلقائيًا حتى لا يغطي صندوق الكتابة */
+body.ai-on nav#nav{display:none!important}

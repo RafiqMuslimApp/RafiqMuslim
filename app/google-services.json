@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "846706548110",
+    "project_id": "rafiq-muslim-f1997",
+    "storage_bucket": "rafiq-muslim-f1997.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:846706548110:android:21606152fe9f39e34f98df",
+        "android_client_info": {
+          "package_name": "app.rafiq.muslim"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsARumHD2BN5Ss6R0GDvEayAuxLRybws8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

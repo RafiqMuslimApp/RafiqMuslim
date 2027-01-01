@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FCM: أخضر هوية التطبيق (نفس #1F6B4D) للون أيقونة الإشعار الصغيرة -->
+    <color name="rafiq_fcm_green">#1F6B4D</color>
+    <string name="rafiq_fcm_channel_name">إشعارات رفيق المسلم</string>
+    <string name="rafiq_fcm_channel_desc">أخبار وتنبيهات عامة من فريق رفيق المسلم</string>
+    <string name="rafiq_fcm_default_title">رفيق المسلم</string>
+</resources>

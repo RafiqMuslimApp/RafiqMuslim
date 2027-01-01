@@ -1,0 +1,59 @@
+/* ===== شرح التطبيق (help.js) ===== */
+.hp-hero{margin-top:10px;border-color:color-mix(in srgb,var(--gr) 35%,var(--ln));background:linear-gradient(150deg,color-mix(in srgb,var(--gr) 16%,var(--sf)),var(--sf))}
+.hp-hero-t{display:flex;gap:12px;align-items:center}
+.hp-hero-t b{display:block;font-size:17px;margin-bottom:3px}
+.hp-hero-t .ti{width:46px;height:46px;border-radius:15px}
+.hp-stat{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:12.5px;color:var(--mu)}
+.hp-stat b{color:var(--gd);font-size:14px}
+.hp-sb{margin:6px 0 4px}
+.hp-h2{margin:20px 0 10px}
+.hp-qs{display:flex;flex-direction:column;gap:8px}
+.hp-step{display:flex;gap:12px;align-items:flex-start;background:var(--sf);border:1px solid var(--ln);border-radius:18px;padding:12px 14px}
+.hp-step b{display:block;font-size:15px}
+.hp-step p{margin:3px 0 0;font-size:13.5px;line-height:1.8;color:var(--mu)}
+.hp-num{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,var(--gd),#a07c2e);color:#fff;font-weight:800;font-size:14px}
+.hp-jump{margin-top:0}
+.hp-bar{margin:0 0 8px}
+.hp-cat{margin-top:22px}
+.hp-ch2{display:flex;align-items:center;gap:12px;margin:0 2px 10px;scroll-margin-top:80px}
+.hp-ch2>div{flex:1;min-width:0}
+.hp-ch2 b{display:block;font-size:17px}
+.hp-ch2 small{display:block;color:var(--mu);font-size:12.5px;margin-top:2px}
+.hp-ch2 em{font-style:normal;font-size:12px;color:var(--mu);background:var(--sf2);border:1px solid var(--ln);border-radius:999px;padding:2px 10px}
+.hp-cat[id]{scroll-margin-top:80px}
+.hp-it{background:var(--sf);border:1px solid var(--ln);border-radius:18px;margin-bottom:8px;overflow:hidden}
+.hp-it[hidden],.hp-cat[hidden],.hp-none[hidden],.hp-cnt[hidden],#hp-main[hidden]{display:none}
+.hp-it[open]{border-color:color-mix(in srgb,var(--gr) 40%,var(--ln))}
+.hp-it>summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 14px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hp-it>summary::-webkit-details-marker{display:none}
+.hp-tt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.hp-tt b{font-size:15px;font-weight:600;line-height:1.5}
+.hp-tt small{font-size:12.5px;color:var(--mu);line-height:1.6}
+.hp-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.hp-tg{font-style:normal;font-size:11px;padding:1px 8px;border-radius:999px;border:1px solid var(--ln);color:var(--mu)}
+.hp-tg-net{color:#e3b45a;border-color:color-mix(in srgb,#e3b45a 45%,transparent)}
+.hp-tg-off{color:var(--gr);border-color:color-mix(in srgb,var(--gr) 45%,transparent)}
+.hp-tg-and{color:#7fb4e8;border-color:color-mix(in srgb,#7fb4e8 45%,transparent)}
+.hp-cv{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;color:var(--mu);background:var(--sf2)}
+.hp-cv svg{transition:transform .2s}
+.hp-it[open] .hp-cv svg{transform:rotate(180deg)}
+.hp-bd{padding:2px 16px 16px;font-size:14.5px;line-height:1.95;border-top:1px solid var(--ln)}
+.hp-bd p{margin:10px 0 0}
+.hp-h{margin:16px 0 4px;font-size:14.5px;color:var(--gd)}
+.hp-l{margin:8px 0 0;padding:0 20px 0 0}
+.hp-l li{margin:5px 0}
+.hp-n{list-style:decimal}
+.hp-x{display:flex;flex-direction:column;gap:2px;margin-top:12px;padding:10px 12px;border-radius:14px;font-size:13.5px;line-height:1.85}
+.hp-x b{font-size:12px}
+.hp-tip{background:color-mix(in srgb,var(--gr) 14%,transparent);border:1px solid color-mix(in srgb,var(--gr) 35%,transparent)}
+.hp-tip b{color:var(--gr)}
+.hp-note{background:color-mix(in srgb,var(--gd) 12%,transparent);border:1px solid color-mix(in srgb,var(--gd) 35%,transparent)}
+.hp-note b{color:var(--gd)}
+.hp-path{margin-top:12px;font-size:13px;color:var(--mu);background:var(--sf2);border-radius:12px;padding:8px 12px}
+.hp-go{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:14px;font-weight:600;color:var(--gr)}
+.hp-ar svg{width:18px;height:18px}
+.hp-cnt{margin:14px 2px 8px}
+.hp-none{text-align:center;display:flex;flex-direction:column;gap:6px;margin-top:16px}
+.hp-foot{text-align:center;margin:22px 8px 8px;line-height:1.9}
+.hp-hero-cta{display:flex}
+@media (prefers-reduced-motion:reduce){.hp-cv svg{transition:none}}

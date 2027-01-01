@@ -1,0 +1,31 @@
+Duas from the "أدعية من السنة النبوية" section: review status
+================================================================
+
+15) دعاء طلب محبة الله  -> RESOLVED and now shown in the app (position 15)
+    The supplied wording ("... وَالْعَمَلَ الَّذِي يُبَلِّغُنِي حُبَّكَ") is the wording of Jami' at-Tirmidhi no. 3490: a dua of
+    the Prophet Dawud (peace be upon him) that the Prophet reported. At-Tirmidhi: "hasan gharib"; some later graders weaken it.
+    The source number supplied (3235) is a different hadith, Mu'adh ibn Jabal's, in which the Prophet himself asks:
+    "... وَأَسْأَلُكَ حُبَّكَ وَحُبَّ مَنْ يُحِبُّكَ، وَحُبَّ عَمَلٍ يُقَرِّبُ إِلَى حُبِّكَ". At-Tirmidhi: "hasan sahih".
+    The app now shows the 3235 dua (full text of the supplication, as narrated), source "جامع الترمذي، حديث 3235".
+    If the 3490 wording is wanted instead, it must carry its own source number and the note that it is Dawud's dua with a disputed grade.
+
+20) دعاء طلب البركة "اللَّهُمَّ بَارِكْ لِي فِيمَا رَزَقْتَنِي"  -> STILL HELD, not shown
+    No hadith source was found for this exact wording; it appears only on news / general dua sites without a source.
+    Closest narrated wordings (to verify with a scholar before using any): the Prophet's dua for Anas, "... وَبَارِكْ لَهُ فِيمَا أَعْطَيْتَهُ"
+    (Bukhari 6334, Muslim 2480: a dua for another person, not for oneself), and the Qunut dua "... وَبَارِكْ لِي فِيمَا أَعْطَيْتَ"
+    (Abu Dawud / at-Tirmidhi; not re-checked here).
+
+
+إضافات الأدعية (97 دعاءً جديدًا) — مراجعة المصادر مطلوبة قبل النشر
+=====================================================================
+- كل نصوص آيات القرآن (28 دعاءً) فُحصت آليًا مقابل data/quran.json (Tanzil) بمقارنة الهيكل الحرفي، ورقم السورة والآية صحيح.
+- نصوص الأحاديث وأرقامها كُتبت من الذاكرة ولم تُطابَق على نسخة إلكترونية (لم تتوفر شبكة للتحقق). يجب مطابقتها على sunnah.com أو dorar.net قبل أي إصدار.
+- أرقام أقلّ ثقة ويجب البدء بها في المراجعة:
+    مسند أحمد 3704 (دعاء الهم والحزن) | ابن ماجه 3846 (جامع الخير) | أبو داود 1544 (الفقر والقلة)
+    أبو داود 3221 (بعد الدفن) | أبو داود 466 (دخول المسجد) | أبو داود 5094 (الخروج من البيت)
+    أبو داود 1169 (الاستسقاء) | أبو داود 3854 (أفطر عندكم) | أبو داود 4020 والترمذي 1767 (الثوب الجديد)
+    الترمذي 3585 (دعاء عرفة) | الترمذي 2035 (جزاك الله خيرًا) | الترمذي 3392 وأبو داود 5067 (فاطر السماوات)
+    مسلم 399 وأبو داود 775 (سبحانك اللهم)
+- درجة الصحة لم تُذكر داخل التطبيق لأي من الإضافات؛ بعضها (مثل 3704 و3585 و2035 و3854) فيه خلاف في التحسين/التضعيف عند المحدّثين، فراجع الحكم قبل النشر.
+- دعاء «اللهم بارك لي فيما رزقتني» ما زال محجوبًا كما كان.
+- أُضيفت أقسام جديدة: الوضوء والخلاء واللباس، الأذان، الصيام ورمضان، العلم والفهم، الثبات والهداية، الغضب والمجلس والعطاس.

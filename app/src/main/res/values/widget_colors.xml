@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- glass palette: smoky emerald glass with light text, readable on any wallpaper -->
+    <color name="w_text">#FFFFFF</color>
+    <color name="w_muted">#AFCBBC</color>
+    <color name="w_gold">#F4D27A</color>
+    <color name="w_green">#35B084</color>
+    <color name="w_stroke">#2EFFFFFF</color>
+    <color name="g_edge">#4DFFFFFF</color>
+    <color name="g_sheen">#3DFFFFFF</color>
+    <color name="g_sheen_end">#00FFFFFF</color>
+    <color name="g0_top">#7030846A</color><color name="g0_bot">#66050F0C</color>
+    <color name="g1_top">#A630846A</color><color name="g1_bot">#A6050F0C</color>
+    <color name="g2_top">#E630846A</color><color name="g2_bot">#E6050F0C</color>
+</resources>

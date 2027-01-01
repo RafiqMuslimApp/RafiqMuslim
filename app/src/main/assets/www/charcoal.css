@@ -1,0 +1,7 @@
+/* ثيم «فحمي»: أسود فحمي لكل شيء، بدون أي أخضر.
+   يعمل كثيم داكن (data-theme="dark") مع علامة data-cz، والمحرّك charcoal.js يبدّل الأخضر المكتوب في بقية القواعد. */
+:root[data-cz][data-theme="dark"]{--bg:#0f0f11;--sf:#18181b;--sf2:#222226;--tx:#ececee;--mu:#9b9ba2;--gr:#9a9ba2;--gd:#d6b56d;--ln:rgba(255,255,255,.08);--qbg:#121214;--brand:#fff;color-scheme:dark}
+:root[data-cz] body::before{background:radial-gradient(60% 40% at 85% 0%,rgba(255,255,255,.07),transparent 70%),radial-gradient(50% 35% at 0% 55%,rgba(214,181,109,.07),transparent 70%),radial-gradient(60% 40% at 100% 100%,rgba(255,255,255,.05),transparent 70%)}
+/* صور فيها أخضر: شارات السور، قلب التفاعل، شعار التطبيق */
+:root[data-cz] img[src*="images/surah/"],:root[data-cz] img[src*="/rphoto/sur"],:root[data-cz] img.rxi[src$="/0.png"]{filter:grayscale(1) brightness(.92)}
+:root[data-cz] img.uh-lg{content:url("images/app-logo-charcoal.png")}

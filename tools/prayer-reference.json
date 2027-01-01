@@ -1,0 +1,4 @@
+{
+  "_comment": "Optional. Add real published timetables here (a mosque or authority calendar you trust) and tools/test-prayer-times.js will compare the app against them too. times = [Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha] as local 'HH:MM' (use null to skip one). method is a key from the app's METH table; am is 1 (majority) or 2 (Hanafi). Leave 'cases' empty to skip.",
+  "cases": []
+}

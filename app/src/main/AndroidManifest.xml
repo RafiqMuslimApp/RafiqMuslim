@@ -1,39 +1,204 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
     <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Rafiq's own photo sheet reads the newest photos of the phone; if this is refused the app falls back to the system picker -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <!-- lets the adhan screen open over other apps while the phone is in use (the user turns it on in Settings) -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <!-- «وسائط غلاف»: لقراءة غلاف المقطع الصوتي من ملفات الهاتف (يطلبه المستخدم من إعدادات الودجت) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <!-- «حارس النت»: يقرأ استهلاك الإنترنت لكل تطبيق (يفعّله المستخدم من «الوصول إلى بيانات الاستخدام»)، ويعرض كل التطبيقات المثبّتة ليحجبها -->
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" tools:ignore="QueryAllPackagesPermission" />
+
+    <!-- Android 11+ package visibility: lets the app find the phone's text-to-speech engines and open their voice-data screen -->
+    <queries>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+        <!-- «اقرأ بصوتي»: للتحقق من وجود خدمة التعرف على الكلام في الجهاز -->
+        <intent><action android:name="android.speech.RecognitionService" /></intent>
+        <intent><action android:name="android.speech.tts.engine.INSTALL_TTS_DATA" /></intent>
+        <intent><action android:name="android.speech.tts.engine.CHECK_TTS_DATA" /></intent>
+        <!-- «وسائط غلاف»: لفتح تطبيق المشغّل الذي يشغّل المقطع الحالي -->
+        <intent><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent>
+        <!-- «وسائط غلاف»: لإعادة تشغيل مشغّل أُغلق (خدمة التصفح وزر الوسائط)، ولفتح المقطع نفسه في مشغّله -->
+        <intent><action android:name="android.media.browse.MediaBrowserService" /></intent>
+        <intent><action android:name="android.intent.action.MEDIA_BUTTON" /></intent>
+        <intent><action android:name="android.intent.action.VIEW" /><data android:mimeType="video/*" /></intent>
+        <intent><action android:name="android.intent.action.VIEW" /><data android:scheme="https" /></intent>
+        <!-- النسخ الاحتياطي: لحفظ النسخة مباشرة في تطبيق Google Drive -->
+        <package android:name="com.google.android.apps.docs" />
+    </queries>
 
     <application
         android:label="رفيق المسلم"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:allowBackup="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules"
         android:supportsRtl="true"
         android:usesCleartextTraffic="false"
-        android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:theme="@style/AppTheme">
 
         <activity
             android:name=".MainActivity"
             android:exported="true"
             android:launchMode="singleTask"
+            android:supportsPictureInPicture="true"
+            android:resizeableActivity="true"
             android:windowSoftInputMode="adjustResize"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode|density">
+            <!-- روابط الصفحات الداخلية: rafiqmuslim://page/<الصفحة> و rafiqmuslim://surah/<رقم السورة>/<الآية> (للاستخدام الداخلي فقط، لا تظهر للمستخدم) -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="rafiqmuslim" />
+            </intent-filter>
+            <!-- روابط https قابلة للضغط في الشات: https://github.com/RafiqMuslimApp/RafiqMuslim?go=page/<الصفحة> (من لا يملك التطبيق يصل لصفحة المشروع) -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="github.com" android:path="/RafiqMuslimApp/RafiqMuslim" />
+            </intent-filter>
+            <!-- رسالة «برجاء عدم إزالة التطبيق» تظهر فوق خيارات الضغطة المطوّلة على الأيقونة -->
+        </activity>
+
+        <activity
+            android:name=".InAppBrowserActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity-alias android:name=".Icon0" android:targetActivity=".MainActivity" android:exported="true" android:enabled="true" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-        </activity>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias android:name=".Icon1" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/aic_1" android:roundIcon="@mipmap/aic_1">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias android:name=".Icon2" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/aic_2" android:roundIcon="@mipmap/aic_2">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias android:name=".Icon3" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/aic_3" android:roundIcon="@mipmap/aic_3">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias android:name=".Icon4" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/aic_4" android:roundIcon="@mipmap/aic_4">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias android:name=".Icon5" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/aic_5" android:roundIcon="@mipmap/aic_5">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias android:name=".Icon6" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/aic_6" android:roundIcon="@mipmap/aic_6">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias android:name=".Icon7" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/aic_7" android:roundIcon="@mipmap/aic_7">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias android:name=".Icon8" android:targetActivity=".MainActivity" android:exported="true" android:enabled="false" android:icon="@mipmap/aic_8" android:roundIcon="@mipmap/aic_8">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <receiver android:name=".AppIcon$Receiver" android:exported="false" />
 
+        <!-- Adhan screen: shown over the lock screen while the adhan plays. Own task, not in recents; Android decides when a full-screen intent may open it. -->
+        <activity
+            android:name=".AdhanActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode|density" />
+
+        <!-- «وسائط غلاف»: ورقة المعادل الصوتي تُفتح من أيقونة المعادل في الودجت، فوق الشاشة الحالية وبدون أن تفتح التطبيق -->
+        <activity android:name=".ImagePickerActivity" android:exported="false" android:theme="@style/EqSheet"
+            android:launchMode="singleTask" android:taskAffinity="" android:excludeFromRecents="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode|density" />
+        <provider android:name=".PickFileProvider" android:authorities="${applicationId}.pickfiles"
+            android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/rafiq_pick_paths" />
+        </provider>
+        <activity android:name=".EqActivity" android:exported="false" android:theme="@style/EqSheet"
+            android:launchMode="singleTask" android:taskAffinity="" android:excludeFromRecents="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode|density" />
+        <!-- «حارس النت»: نافذة شفافة تعرض طلب الاتصال (VPN) من أندرويد مرة واحدة ثم تحجب التطبيق الذي ضغطت عليه -->
+        <activity android:name=".NetConsentActivity" android:exported="false" android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:launchMode="singleTask" android:taskAffinity="" android:excludeFromRecents="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode|density" />
+        <!-- «حارس النت»: شبكة VPN محلية تحمل التطبيقات المحجوبة فقط وتتجاهل ما ترسله، فلا يصلها إنترنت، وبقية التطبيقات لا تتأثر ولا يخرج شيء من الهاتف -->
+        <service android:name=".NetBlockService" android:exported="true" android:permission="android.permission.BIND_VPN_SERVICE">
+            <intent-filter><action android:name="android.net.VpnService" /></intent-filter>
+        </service>
         <receiver android:name=".AdhanReceiver" android:exported="false" />
+        <receiver android:name=".WxNotify$Receiver" android:exported="false" />
+        <receiver android:name=".SleepTimer$Receiver" android:exported="false" />
+        <receiver android:name=".PrayerSilence$Receiver" android:exported="false" />
         <receiver android:name=".BootReceiver" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
@@ -46,6 +211,9 @@
             </intent-filter>
         </receiver>
         <service android:name=".AdhanService" android:exported="false" android:foregroundServiceType="mediaPlayback" />
+        <activity android:name=".WidgetConfigActivity" android:exported="true" android:excludeFromRecents="true" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" /></intent-filter>
+        </activity>
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider"
@@ -55,5 +223,70 @@
                 android:name="android.support.FILE_PROVIDER_PATHS"
                 android:resource="@xml/file_paths" />
         </provider>
+
+        <receiver android:name=".PrayerWidget" android:exported="false" android:label="@string/wl_prayer">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_prayer_info" />
+        </receiver>
+        <receiver android:name=".DateWidget" android:exported="false" android:label="@string/wl_date">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_date_info" />
+        </receiver>
+        <receiver android:name=".WeatherWidget" android:exported="false" android:label="@string/wl_weather">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_weather_info" />
+        </receiver>
+        <receiver android:name=".AdhkarWidget" android:exported="false" android:label="@string/wl_adhkar">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <intent-filter><action android:name="app.rafiq.muslim.WIDGET_ADHKAR_NEXT" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_adhkar_info" />
+        </receiver>
+        <receiver android:name=".TasbeehWidget" android:exported="false" android:label="@string/wl_tasbeeh">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <intent-filter><action android:name="app.rafiq.muslim.WIDGET_TB_TAP" /><action android:name="app.rafiq.muslim.WIDGET_TB_RESET" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_tasbeeh_info" />
+        </receiver>
+        <receiver android:name=".QuranWidget" android:exported="false" android:label="@string/wl_quran">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_quran_info" />
+        </receiver>
+        <receiver android:name=".TilawaWidget" android:exported="false" android:label="@string/wl_tilawa">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <intent-filter><action android:name="app.rafiq.muslim.WIDGET_TL_NEXT" /><action android:name="app.rafiq.muslim.WIDGET_TL_PREV" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_tilawa_info" />
+        </receiver>
+        <receiver android:name=".WxWidget" android:exported="false" android:label="@string/wl_wx">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_wx_info" />
+        </receiver>
+        <receiver android:name=".WidgetTickReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="app.rafiq.muslim.WIDGET_TICK" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <!-- «وسائط غلاف»: يرى جلسات الوسائط (اسم المقطع وغلافه وحالة التشغيل) بعد أن يفعّل المستخدم الوصول من إعدادات الهاتف؛ لا يقرأ نص الإشعارات -->
+        <service android:name=".MediaListener" android:exported="true" android:label="@string/wl_media"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter><action android:name="android.service.notification.NotificationListenerService" /></intent-filter>
+        </service>
+        <service android:name=".VoiceService" android:exported="false" android:foregroundServiceType="mediaPlayback" />
+        <service android:name=".SpeakService" android:exported="false" android:foregroundServiceType="mediaPlayback" />
+        <service android:name=".TilawaService" android:exported="false" android:foregroundServiceType="mediaPlayback" />
+        <service android:name=".RadioService" android:exported="false" android:foregroundServiceType="mediaPlayback" />
+
+        <!-- Firebase Cloud Messaging: receives pushes (foreground / Data-only in background); topic "all" -->
+        <service android:name=".RafiqMessagingService" android:exported="false">
+            <intent-filter><action android:name="com.google.firebase.MESSAGING_EVENT" /></intent-filter>
+        </service>
+        <!-- Defaults used by the SYSTEM when it draws a Notification-payload push while the app is in the background / closed -->
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_notify" />
+        <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@color/rafiq_fcm_green" />
+        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="rafiq_news_v2" />
     </application>
 </manifest>

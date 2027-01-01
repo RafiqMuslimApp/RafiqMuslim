@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wl_prayer">رفيق المسلم · مواقيت الصلاة</string>
+    <string name="wd_prayer">الصلاة القادمة مع عدّاد تنازلي ومواقيت اليوم</string>
+    <string name="wl_date">رفيق المسلم · اليوم والتاريخ</string>
+    <string name="wd_date">اليوم والتاريخ الميلادي والهجري</string>
+    <string name="wl_weather">رفيق المسلم · الطقس</string>
+    <string name="wd_weather">درجة الحرارة وحالة الطقس في موقعك</string>
+    <string name="wl_adhkar">رفيق المسلم · ذكر الساعة</string>
+    <string name="wd_adhkar">ذكر متجدد كل ساعة مع زر «التالي»</string>
+    <string name="wl_tasbeeh">رفيق المسلم · السبحة</string>
+    <string name="wd_tasbeeh">عدّاد تسبيح بلمسة واحدة من الشاشة الرئيسية</string>
+    <string name="wl_quran">رفيق المسلم · تابع القراءة</string>
+    <string name="wd_quran">آخر موضع قرأتَ فيه من المصحف، وتفتحه بلمسة</string>
+    <string name="wl_tilawa">رفيق المسلم · روضة التلاوة</string>
+    <string name="wd_tilawa">تشغيل التلاوة وإيقافها والتنقل بين السور</string>
+    <string name="wl_wx">رفيق المسلم · ودجت بأشكال متعددة</string>
+    <string name="wd_wx">ساعات وتقاويم ومواقيت واقتباسات بأي حجم تريده، اختر شكلها وإعداداتها من التطبيق</string>
+    <string name="wl_media">رفيق المسلم · وسائط غلاف</string>
+</resources>

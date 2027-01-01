@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- lock card: glass sheen on the top half (alpha set at run time) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle"><gradient android:angle="270" android:startColor="#FFFFFFFF" android:endColor="#00FFFFFF"/><corners android:radius="22dp"/></shape>

@@ -27,6 +27,9 @@ jobs:
           log-accepted-android-sdk-licenses: false
           packages: 'platform-tools platforms;android-34 build-tools;34.0.0'
 
+      - name: Prayer times test (the build stops here if the calculation drifted)
+        run: node tools/test-prayer-times.js
+
       - name: Decode release keystore
         env:
           RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
@@ -44,5 +47,5 @@ jobs:
       - name: Upload Release APK
         uses: actions/upload-artifact@v4
         with:
-          name: RafiqMuslim-v1.0.0-release
+          name: RafiqMuslim-v1.3.0-release
           path: app/build/outputs/apk/release/app-release.apk

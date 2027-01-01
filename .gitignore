@@ -8,3 +8,8 @@ gradle.properties
 *.jks
 *.keystore
 keystore.properties
+
+.wrangler/
+app/build.gradle.backup
+.env
+.env.*

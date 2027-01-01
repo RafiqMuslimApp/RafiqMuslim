@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Google Sign-In: the WEB application OAuth client ID (Google Cloud > APIs & Services > Credentials).
+        It is a public identifier, not a secret. Format: 1234567890-abcdefg.apps.googleusercontent.com
+        If this is ever emptied, the "Continue with Google" button shows a "not set up yet" message and nothing is sent anywhere.
+        Full steps: GOOGLE-SIGNIN-SETUP.md
+    -->
+    <string name="google_web_client_id" translatable="false">846706548110-usah12in5jaj8f0eb259qil3iqek4qld.apps.googleusercontent.com</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- white glyph on a round app-green background -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FF1F6B4D" android:pathData="M12 0 A12 12 0 1 1 12 24 A12 12 0 1 1 12 0 Z" />
+    <group android:scaleX="0.64" android:scaleY="0.64" android:translateX="4.32" android:translateY="4.32">
+        <path android:pathData="M12 2.6L14.75 5.36L18.65 5.35L18.64 9.25L21.4 12L18.64 14.75L18.65 18.65L14.75 18.64L12 21.4L9.25 18.64L5.35 18.65L5.36 14.75L2.6 12L5.36 9.25L5.35 5.35L9.25 5.36Z" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.6" android:strokeLineJoin="round" />
+        <path android:pathData="M8.6 15.8 V13.2 M12 15.8 V8.4 M15.4 15.8 V11.4" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.7" android:strokeLineCap="round" />
+    </group>
+</vector>

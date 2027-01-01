@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="rafiq_auth.xml" />
+    <exclude domain="sharedpref" path="rafiq_auth.xml.bak" />
+    <exclude domain="sharedpref" path="rafiq_auth_ui.xml" />
+    <exclude domain="sharedpref" path="rafiq_applock.xml" />
+</full-backup-content>

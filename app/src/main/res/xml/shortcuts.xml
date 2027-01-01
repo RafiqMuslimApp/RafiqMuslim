@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- اختصار ثابت يظهر أعلى قائمة الضغطة المطوّلة على أيقونة التطبيق في الشاشة الرئيسية للهاتف -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="please_keep_app"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_plead"
+        android:shortcutShortLabel="@string/shortcut_keep_short"
+        android:shortcutLongLabel="@string/shortcut_keep_long"
+        android:shortcutDisabledMessage="@string/shortcut_keep_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.rafiq.muslim"
+            android:targetClass="app.rafiq.muslim.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="group_chat"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_chat_line"
+        android:shortcutShortLabel="@string/shortcut_chat_short"
+        android:shortcutLongLabel="@string/shortcut_chat_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.rafiq.muslim"
+            android:targetClass="app.rafiq.muslim.MainActivity">
+            <extra android:name="route" android:value="chat" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="resume_reading"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_resume_line"
+        android:shortcutShortLabel="@string/shortcut_resume_short"
+        android:shortcutLongLabel="@string/shortcut_resume_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.rafiq.muslim"
+            android:targetClass="app.rafiq.muslim.MainActivity">
+            <extra android:name="route" android:value="resume" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="tilawa_garden"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_tilawa_line"
+        android:shortcutShortLabel="@string/shortcut_tilawa_short"
+        android:shortcutLongLabel="@string/shortcut_tilawa_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.rafiq.muslim"
+            android:targetClass="app.rafiq.muslim.MainActivity">
+            <extra android:name="route" android:value="tilawa" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="leaderboard"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_lb"
+        android:shortcutShortLabel="@string/shortcut_lb_short"
+        android:shortcutLongLabel="@string/shortcut_lb_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="app.rafiq.muslim"
+            android:targetClass="app.rafiq.muslim.MainActivity">
+            <extra android:name="route" android:value="lb" />
+        </intent>
+    </shortcut>
+</shortcuts>

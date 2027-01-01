@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#34a474"/><stop offset="1" stop-color="#0b2e20"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe7a8"/><stop offset="1" stop-color="#d49a35"/></linearGradient><radialGradient id="r"><stop stop-color="#ffe7a8" stop-opacity=".8"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient></defs>
+<rect width="1024" height="1024" rx="230" fill="url(#b)"/><circle cx="512" cy="500" r="430" fill="url(#r)"/>
+<path d="M190 520Q190 330 512 330T834 520Z" fill="#7a4a22" opacity=".9"/>
+<g font-family="sans-serif" font-weight="900" font-size="150" text-anchor="middle" fill="#173d2d">
+<g transform="rotate(-12 300 400)"><rect x="200" y="300" width="200" height="200" rx="50" fill="#fff8e6"/><text x="300" y="450">ز</text></g>
+<g transform="rotate(12 724 400)"><rect x="624" y="300" width="200" height="200" rx="50" fill="#fff8e6"/><text x="724" y="450">ك</text></g>
+<g><rect x="402" y="190" width="220" height="220" rx="56" fill="#fff8e6"/><text x="512" y="350">ن</text></g></g>
+<rect x="160" y="500" width="704" height="340" rx="80" fill="#8a5528"/><rect x="160" y="500" width="704" height="80" rx="40" fill="url(#g)"/><rect x="270" y="520" width="60" height="320" fill="url(#g)"/><rect x="694" y="520" width="60" height="320" fill="url(#g)"/>
+<circle cx="512" cy="660" r="82" fill="url(#g)"/><path d="M512 625a28 28 0 0 1 14 52l10 45h-48l10-45a28 28 0 0 1 14-52Z" fill="#4a2b10"/></svg>

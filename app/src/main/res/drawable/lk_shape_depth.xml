@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- lock card: soft depth, darker toward the bottom corner (independent of the chosen colour) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle"><gradient android:angle="315" android:startColor="#00000000" android:endColor="#52000000"/><corners android:radius="22dp"/></shape>

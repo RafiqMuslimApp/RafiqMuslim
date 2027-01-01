@@ -1,13 +1,26 @@
 plugins { id 'com.android.application' }
+// Firebase (FCM): the plugin needs the real google-services.json from the Firebase console (app/google-services.json).
+// Without it the app still builds and runs, with push notifications simply inactive (see FCM-SETUP.md).
+if (file('google-services.json').exists()) {
+    apply plugin: 'com.google.gms.google-services'
+} else {
+    logger.warn('WARNING: app/google-services.json not found - building WITHOUT Firebase push notifications.')
+}
 android {
     namespace 'app.rafiq.muslim'
+    buildFeatures { buildConfig true }
     compileSdk 34
     defaultConfig {
         applicationId "app.rafiq.muslim"
+        def communityOrigin = (project.findProperty('RAFIQ_COMMUNITY_ORIGIN') ?: '').toString()
+        if (communityOrigin && !(communityOrigin ==~ /https:\/\/[a-z0-9.\-]+\.workers\.dev/)) {
+            throw new GradleException('RAFIQ_COMMUNITY_ORIGIN must be the HTTPS workers.dev origin without a path')
+        }
+        buildConfigField 'String', 'COMMUNITY_ORIGIN', '"' + communityOrigin + '"'
         minSdk 26
         targetSdk 34
-        versionCode 4
-        versionName "1.3.0"
+        versionCode 21
+        versionName "v1.4.5-Oliver7"
     }
     signingConfigs {
         release {
@@ -37,4 +50,13 @@ dependencies {
     implementation 'androidx.webkit:webkit:1.10.0'
     implementation 'androidx.core:core:1.12.0'
     implementation 'androidx.work:work-runtime:2.9.1'
+    // Email suggestions picker (account hint) for the native login forms
+    implementation 'com.google.android.gms:play-services-auth:21.2.0'
+    // Sign in with Google: Android Credential Manager (the official, current API) returns a Google ID token that is exchanged with Supabase Auth.
+    implementation 'androidx.credentials:credentials:1.3.0'
+    implementation 'androidx.credentials:credentials-play-services-auth:1.3.0'
+    implementation 'com.google.android.libraries.identity.googleid:googleid:1.1.1'
+    // Firebase Cloud Messaging: BoM 33.1.2 (messaging 24.0.1) is built for compileSdk 34 / AGP 8.5, so it does not force a SDK bump
+    implementation platform('com.google.firebase:firebase-bom:33.1.2')
+    implementation 'com.google.firebase:firebase-messaging'
 }

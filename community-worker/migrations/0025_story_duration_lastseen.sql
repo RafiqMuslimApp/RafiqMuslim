@@ -1,0 +1,2 @@
+ALTER TABLE stories ADD COLUMN expires_at INTEGER;
+ALTER TABLE user_settings ADD COLUMN last_seen_vis INTEGER NOT NULL DEFAULT 1;

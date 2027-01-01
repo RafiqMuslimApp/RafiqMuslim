@@ -1,0 +1,12 @@
+/* ===== وضع التركيز في القراءة (يفعَّل بإضافة الصنف rdfocus على html) ===== */
+.rdfx,.rdfb{display:none}
+html.rdfocus #tbar,html.rdfocus #nav{display:none!important}
+html.rdfocus #view{padding-top:calc(env(safe-area-inset-top,0px) + 46px);padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
+html.rdfocus #rd>.row,html.rdfocus #rd .hzbar,html.rdfocus #rd .rd-f,html.rdfocus #rd .vact,html.rdfocus #rd #vsheet{display:none!important}
+html.rdfocus .rd-pg{border-color:transparent;background:transparent;box-shadow:none}
+html.rdfocus .rdfx{display:flex;position:fixed;z-index:30;top:max(10px,env(safe-area-inset-top,0px));inset-inline-start:12px;width:38px;height:38px;align-items:center;justify-content:center;padding:0;border-radius:50%;border:1px solid var(--ln);color:var(--mu);background:color-mix(in srgb,var(--sf) 70%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);opacity:.55;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:opacity .2s}
+html.rdfocus .rdfx:active,html.rdfocus .rdfx:focus-visible{opacity:1}
+html.rdfocus .rdfx svg{width:18px;height:18px}
+
+/* شارة وضع التركيز: اسم السورة ورقم الصفحة في أعلى الشاشة، خافتة ولا تستقبل اللمس */
+html.rdfocus .rdfb{display:block;position:fixed;z-index:29;top:calc(max(10px,env(safe-area-inset-top,0px)) + 5px);left:50%;transform:translateX(-50%);max-width:calc(100% - 130px);padding:4px 14px;border-radius:999px;border:1px solid var(--ln);color:var(--mu);background:color-mix(in srgb,var(--sf) 70%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-size:12.5px;line-height:1.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.7;pointer-events:none}

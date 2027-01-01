@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Same cloud mark as the weather icon inside the app (IC.cloud), filled so it reads clearly in the status bar. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.6" android:strokeLineJoin="round" android:strokeLineCap="round"
+        android:pathData="M7.2,18.5a4.2,4.2 0,0 1,-0.6 -8.3a5.6,5.6 0,0 1,10.6 -0.6a4.5,4.5 0,0 1,0.3 8.9z"/>
+</vector>

@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wx_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/wx_img"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:scaleType="fitXY" />
+    <!-- tap zones, shown only by styles that have buttons drawn in them (recitation remote): top = open app, bottom = prev | play | next -->
+    <LinearLayout
+        android:id="@+id/wx_zones"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <ImageView
+            android:id="@+id/wx_zt"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="4" />
+        <!-- media widget: the top zone is taller (text line + controls sit low), see WxRender.MEDIA_SPLIT -->
+        <ImageView
+            android:id="@+id/wx_mt"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="54"
+            android:visibility="gone" />
+        <LinearLayout
+            android:id="@+id/wx_zb"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="6"
+            android:layoutDirection="ltr"
+            android:orientation="horizontal">
+            <ImageView
+                android:id="@+id/wx_z1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1" />
+            <ImageView
+                android:id="@+id/wx_z2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1" />
+            <ImageView
+                android:id="@+id/wx_z3"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1" />
+        </LinearLayout>
+        <!-- media widget bottom row: previous | play / pause | next (m2 and m3 both = next; m3 alone is the play button in the single-button layout) (zone borders sit on the slot borders of the centred three-slot capsule in WxRender.mediaFront, CAPW = 0.345) -->
+        <LinearLayout
+            android:id="@+id/wx_zm"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="46"
+            android:layoutDirection="ltr"
+            android:orientation="horizontal"
+            android:visibility="gone">
+            <ImageView
+                android:id="@+id/wx_m0"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="44.25" />
+            <ImageView
+                android:id="@+id/wx_m1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="11.5" />
+            <ImageView
+                android:id="@+id/wx_m2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="22" />
+            <ImageView
+                android:id="@+id/wx_m3"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="22.25" />
+        </LinearLayout>
+        <!-- «حارس النت»: top 20 % = open this widget's settings, then up to 8 equal rows; in each row the END third (where the switch is drawn) blocks / unblocks that app and the rest opens the settings (WxRender.NET_HDR = 0.20) -->
+        <LinearLayout
+            android:id="@+id/wx_nz"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="100"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <ImageView
+                android:id="@+id/wx_nh"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="20" />
+            <LinearLayout
+                android:id="@+id/wx_nr"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="80"
+                android:orientation="vertical">
+            <LinearLayout
+                android:id="@+id/wx_n0"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layoutDirection="ltr"
+                android:orientation="horizontal">
+                <ImageView android:id="@+id/wx_n0a" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n0b" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n0c" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/wx_n1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layoutDirection="ltr"
+                android:orientation="horizontal">
+                <ImageView android:id="@+id/wx_n1a" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n1b" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n1c" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/wx_n2"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layoutDirection="ltr"
+                android:orientation="horizontal">
+                <ImageView android:id="@+id/wx_n2a" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n2b" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n2c" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/wx_n3"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layoutDirection="ltr"
+                android:orientation="horizontal">
+                <ImageView android:id="@+id/wx_n3a" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n3b" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n3c" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/wx_n4"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layoutDirection="ltr"
+                android:orientation="horizontal">
+                <ImageView android:id="@+id/wx_n4a" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n4b" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n4c" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/wx_n5"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layoutDirection="ltr"
+                android:orientation="horizontal">
+                <ImageView android:id="@+id/wx_n5a" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n5b" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n5c" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/wx_n6"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layoutDirection="ltr"
+                android:orientation="horizontal">
+                <ImageView android:id="@+id/wx_n6a" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n6b" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n6c" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/wx_n7"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layoutDirection="ltr"
+                android:orientation="horizontal">
+                <ImageView android:id="@+id/wx_n7a" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n7b" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                <ImageView android:id="@+id/wx_n7c" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+            </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,1418 @@
+@font-face{font-family:"RafiqEmoji";src:url("fonts/NotoColorEmoji-subset.ttf") format("truetype");font-display:swap}
+.rm-co{font-family:var(--font),"RafiqEmoji";--co-green:#1f6b4d;--co-gold:#e6c77c;min-width:0}
+.rm-co *{box-sizing:border-box}.rm-co h1{margin:0 0 10px}.rm-co h2{font-size:17px;margin:0}.rm-co p{margin:4px 0 0;line-height:1.65}.rm-co .card{margin:0 0 12px}.rm-co svg{width:20px;height:20px;flex:none}.co-head{position:relative;display:flex;align-items:center;gap:12px;justify-content:space-between}.co-head>div{min-width:0}.co-head h1{margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.co-hero{position:relative;overflow:hidden;border-radius:24px;padding:20px;background:radial-gradient(ellipse at 0 100%,#327c5b,transparent 70%),linear-gradient(125deg,#104631,#216d50);color:#fff;margin:12px 0}.co-hero:before{content:'';position:absolute;inset:auto auto -67px -60px;width:228px;height:228px;border-radius:50%;border:1px solid #e6c77c45;box-shadow:0 0 0 15px #e6c77c16,0 0 0 30px #e6c77c0e;pointer-events:none}.co-hero>*{position:relative}.co-hero h2{font-size:23px}.co-hero p{color:#e6f2eb}.co-kicker{color:var(--co-gold);font-size:12px;font-weight:700;margin:0 0 4px}.co-mark{width:52px;height:52px;display:grid;place-items:center;background:#ffffff18;color:var(--co-gold);border-radius:17px;flex:none}.co-mark svg{width:29px;height:29px}.co-row{display:flex;align-items:center;gap:10px;min-width:0}.co-between{justify-content:space-between}.co-row>div{min-width:0}.co-flex{flex:1}.co-trunc{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.co-title{font-weight:700;display:block}.co-meta{color:var(--mu);display:block;font-size:12px;line-height:1.45}.co-av{width:43px;height:43px;flex:none;border-radius:50%;background:var(--sf2);border:1px solid var(--ln);color:var(--gr);overflow:hidden;display:grid;place-items:center;font:700 18px var(--font);padding:0}.co-av img{width:100%;height:100%;object-fit:cover}.co-av.co-xl{width:83px;height:83px;font-size:31px}.co-av.co-mini{width:34px;height:34px;font-size:14px}.co-fld{display:grid;gap:6px;margin:10px 0}.co-fld label{font-size:13px;font-weight:600}.co-in,.co-text{width:100%;min-width:0;border-radius:13px;border:1px solid var(--ln);color:var(--tx);background:var(--sf2);font:inherit;padding:10px 12px}.co-text{min-height:44px;max-height:100px;resize:vertical}.co-in:focus,.co-text:focus{outline:2px solid var(--gr);outline-offset:1px}.co-b{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:7px 13px;border:1px solid var(--ln);border-radius:14px;background:var(--sf2);color:var(--tx);font:600 13px var(--font);cursor:pointer}.co-b:active{transform:scale(.96)}.co-b:disabled{opacity:.55;cursor:default}.co-b.co-primary{background:#1f6b4d;border-color:#1f6b4d;color:white}.co-b.co-danger{color:#c45f58}.co-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.co-full{width:100%}.co-pill{white-space:nowrap;border:1px solid var(--ln);border-radius:999px;padding:3px 8px;font-size:11px;color:var(--mu);font-weight:600;background:var(--sf2)}.co-section{margin:14px 0 7px!important}.co-item{padding:9px 0;border-bottom:1px solid var(--ln)}.co-item:last-child{border-bottom:0}.co-link{cursor:pointer}.co-bar{height:8px;border-radius:12px;overflow:hidden;background:#ffffff35;margin:12px 0 4px}.co-bar>i{height:100%;display:block;background:var(--co-gold);border-radius:12px}.co-part{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:10px}.co-part button{padding:6px 0;min-height:35px}.co-part button.done{background:#1f6b4d;color:#fff}.co-chat{border-radius:17px;border:1px solid var(--ln);background-color:var(--sf2);background-size:cover;background-position:center;margin:8px 0;min-height:240px;max-height:48vh;overflow:auto;scrollbar-width:none;padding:9px;overscroll-behavior:contain}.co-chat::-webkit-scrollbar{display:none}.co-msg{display:flex;align-items:flex-start;gap:7px;margin:6px 0 10px}.co-msg .co-card{border-radius:14px;border:1px solid var(--ln);background:var(--sf);min-width:0;max-width:87%;padding:7px 9px}.co-msg.mine .co-card{border-color:color-mix(in srgb,var(--gr) 35%,var(--ln))}.co-msg p{margin:2px 0;white-space:pre-wrap;overflow-wrap:anywhere}.co-msg .co-meta{font-size:11px}.co-msg .ai-pk{margin-top:5px}.co-msg .ai-pk button{width:33px;height:33px}.co-msg .ai-pk .rxi{width:23px;height:23px}.co-reacts{display:flex;align-items:center;flex-wrap:wrap;gap:3px;margin-top:5px}.co-rx{display:inline-flex;align-items:center;gap:3px;background:var(--sf2);border:1px solid var(--ln);border-radius:999px;padding:2px 5px;font:inherit;color:inherit;font-size:12px;cursor:pointer}.co-rx[aria-pressed=true]{border-color:var(--gr)}.co-rx .rxi{width:16px;height:16px}.co-compose{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:7px}.co-compose button{min-height:44px}.co-notice{padding:8px 11px;border-radius:12px;background:var(--sf2);color:var(--mu);font-size:13px;margin-bottom:9px}.co-empty{padding:22px 14px!important;text-align:center}.co-center{text-align:center;display:grid;justify-items:center;gap:7px}.co-settings{margin-top:9px}.co-settings button{width:100%}.co-pfile{display:none}.co-choice{margin:auto 0 0}.co-choice>summary{cursor:pointer;color:var(--mu);font-size:12px}.co-choice[open]{margin-top:4px}.co-rsheet{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+@media(max-width:350px){.co-hero{padding:15px}.co-msg .ai-pk button{width:28px;height:28px}.co-msg .ai-pk .rxi{width:20px;height:20px}}
+
+.rm-co .co-msg.mine{}.co-chat{max-height:51vh}.co-text{resize:none}
+/* Immersive chat uses the app's palette and font, with a chat-only header and composer. */
+body.co-chat-page #app{max-width:100%;padding:0!important;overflow:hidden}
+body.co-chat-page #tbar,body.co-chat-page #nav,body.co-chat-page #ck,body.co-chat-page #pg,body.co-chat-page #tlbar{display:none!important}
+body.co-chat-page main#view{padding:0!important;overflow:hidden;min-height:0}
+body.co-chat-page #co-root{position:relative;height:100%;min-height:0;overflow:hidden;display:flex;flex-direction:column;isolation:isolate;background:var(--bg);margin:0!important;padding:0!important}
+.co-chat-page .co-chathead{display:flex;align-items:center;gap:8px;min-height:64px;padding:calc(7px + var(--safe-top,0px)) 12px 7px;background:var(--sf);border-bottom:1px solid var(--ln);flex:none}
+.co-chat-page .co-chatwho{padding:0;text-align:start;line-height:1.25;color:var(--tx);font-family:inherit;border:0;background:transparent;min-width:0;flex:1;display:flex;align-items:center;gap:10px;cursor:pointer}
+.co-chat-page .co-chatname{font-size:18px;margin-bottom:3px}.co-chat-page .co-chatwho .co-meta{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mu)}
+.co-chat-page .co-chatwho .co-av{width:40px;height:40px}.co-chat-page .co-icon{border:0;min-height:40px;width:38px;padding:0;background:transparent;color:var(--gr)}
+.co-chat-page .co-icon svg{width:22px;height:22px}.co-chat-page .co-chathead .co-icon:first-child svg{transform:scaleX(-1)}[dir=rtl] .co-chat-page .co-chathead .co-icon:first-child svg{transform:none}
+.co-chat-page .co-chat{flex:1;min-height:0;max-height:none;margin:0;padding:12px clamp(8px,3vw,40px);border:0;border-radius:0;background-color:color-mix(in srgb,var(--gr) 10%,var(--bg));background-position:center;background-size:cover;background-repeat:no-repeat;overflow:auto;scrollbar-width:none;background-image:radial-gradient(ellipse at 100% 8%,color-mix(in srgb,var(--gd) 18%,transparent),transparent 70%),radial-gradient(ellipse at 15% 82%,color-mix(in srgb,var(--gr) 16%,transparent),transparent 72%),repeating-linear-gradient(48deg,transparent 0 33px,color-mix(in srgb,var(--gr) 5%,transparent) 34px 35px,transparent 36px 69px)}
+.co-chat-page .co-history{max-width:700px;min-height:100%;margin:auto;display:flex;flex-direction:column;justify-content:flex-end}
+.co-chat-page .co-chatempty{margin:auto;text-align:center;align-self:center;border-radius:999px;width:auto}.co-chat-page .co-msg{gap:8px;margin:4px 0 8px;align-items:flex-end}
+.co-chat-page .co-msg .co-av{width:31px;height:31px}.co-chat-page .co-msg.mine{}.co-chat-page .co-msg .co-card{border-radius:16px 16px 4px 16px;padding:6px 9px 5px;max-width:calc(83% - 12px);min-width:105px;box-shadow:0 1px 1px rgba(0,0,0,.13)}
+.co-chat-page .co-msg.mine .co-card{background:color-mix(in srgb,var(--gr) 15%,var(--sf));border-color:transparent;border-radius:16px 16px 16px 4px}
+[dir=ltr] .co-chat-page .co-msg .co-card{border-radius:16px 16px 16px 4px}[dir=ltr] .co-chat-page .co-msg.mine .co-card{border-radius:16px 16px 4px 16px}
+.co-chat-page .co-msg .co-sender{font-size:12px;color:var(--gr);line-height:1.4;font-weight:700}.co-chat-page .co-msg p{font-size:15px;line-height:1.55;margin:1px 0 2px}.co-chat-page .co-msgtime,.co-chat-page .co-choice summary{color:var(--mu);font-size:10px;justify-content:flex-end;display:flex;align-items:center;gap:7px;line-height:1.1}.co-chat-page .co-choice summary{min-height:20px;list-style:none}.co-chat-page .co-choice summary::-webkit-details-marker{display:none}.co-chat-page .co-more{font-size:15px;color:var(--gr);line-height:1}.co-chat-page .co-reacts{margin-top:3px}.co-chat-page .co-rx{min-height:21px}
+.co-chat-page .co-compose{display:flex;align-items:flex-end;gap:8px;flex:none;padding:8px 12px calc(8px + max(var(--safe-bottom,0px),env(safe-area-inset-bottom,0px)));background:var(--sf);border-top:1px solid var(--ln);margin:0}
+.co-chat-page .co-compose .co-text{flex:1;border-radius:25px;min-height:43px;margin:0;font-size:15px;padding:10px 15px;line-height:21px;font-family:inherit}
+.co-chat-page .co-compose .co-send{width:43px;height:43px;min-height:43px;border-radius:50%;flex:none;padding:0}.co-chat-page .co-send svg{width:20px;height:20px;margin-inline-end:2px}[dir=rtl] .co-chat-page .co-send svg{transform:scaleX(-1)}
+.co-chat-page .co-chatmute{border-radius:0;margin:0;padding-block:12px calc(12px + max(var(--safe-bottom,0px),env(safe-area-inset-bottom,0px)))}
+.co-chat-page .co-compose{padding-bottom:calc(18px + max(var(--safe-bottom,0px),env(safe-area-inset-bottom,0px)))}
+.co-khead{display:flex;align-items:center;gap:10px;padding:6px 2px 10px}.co-khead .co-kname{min-width:0;flex:1}.co-khead .co-kname b{font-size:18px;display:block}
+.co-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:4px;margin-bottom:12px;position:sticky;top:calc(var(--safe-top,0px) + 4px);z-index:5}
+.co-tab{display:grid;justify-items:center;gap:3px;padding:7px 2px;border:0;border-radius:12px;background:transparent;color:var(--mu);font:600 11px var(--font);cursor:pointer}
+.co-tab svg{width:19px;height:19px}.co-tab.on{background:color-mix(in srgb,var(--gr) 15%,transparent);color:var(--gr)}
+.co-kbody{min-width:0;padding-bottom:calc(118px + env(safe-area-inset-bottom,0px))}.co-plist{display:grid;gap:8px;margin-top:8px}
+.co-prow{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid var(--ln);padding-bottom:8px}.co-prow:last-child{border-bottom:0;padding-bottom:0}
+.co-seg{display:inline-flex;background:var(--sf2);border:1px solid var(--ln);border-radius:12px;padding:2px;gap:2px}
+.co-seg button{border:0;background:transparent;color:var(--mu);font:600 11px var(--font);padding:6px 7px;border-radius:10px;cursor:pointer;min-height:30px}
+.co-seg button.on{background:var(--gr);color:#fff}.co-kinds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.co-dua{font-family:"Amiri Quran",serif;font-size:16px;line-height:2;text-align:center;padding:6px 0 2px;margin:0}
+.co-badges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.co-badge{display:grid;justify-items:center;gap:4px;text-align:center;padding:12px 6px;border-radius:16px;border:1px dashed var(--ln);background:var(--sf);color:var(--mu);font:600 12px var(--font)}
+.co-badge.on{border-style:solid;border-color:color-mix(in srgb,var(--gd) 60%,var(--ln));color:var(--tx);background:linear-gradient(180deg,color-mix(in srgb,var(--gd) 14%,transparent),transparent),var(--sf)}
+.co-badge-ic svg{width:26px;height:26px;color:var(--gd)}.co-badge b{font-size:12px}.co-badge .co-meta{font-size:10px}
+.co-board{border-radius:26px;padding:2px;background:linear-gradient(160deg,#1f6b4d,#0f4a34 60%,#123f2d);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.co-board-in{border-radius:24px;padding:22px 18px;text-align:center;color:#fff;background:radial-gradient(ellipse at 50% 0%,rgba(230,199,124,.22),transparent 65%);border:1px solid rgba(230,199,124,.35)}
+.co-board h1{font-size:24px;margin:6px 0}.co-board-ded{color:#e6c77c;font-weight:600;margin:0 0 10px}
+.co-board-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.co-board-stats div{background:rgba(255,255,255,.10);border-radius:14px;padding:10px 4px}
+.co-board-stats b{display:block;font-size:18px}.co-board-stats span{font-size:11px;color:#d9e9e1}
+.co-board-dua{font-family:"Amiri Quran",serif;font-size:16px;line-height:2;margin:10px 4px}
+.co-board-foot{color:#e6c77c;font-weight:700;margin:8px 0 0}
+.co-chatrow{display:flex;align-items:center;gap:10px;width:100%;text-align:start;background:var(--sf);border:1px solid var(--ln);border-radius:18px;padding:10px 12px;margin-bottom:8px;color:var(--tx);font-family:inherit;cursor:pointer}
+.co-chatrow:active{transform:scale(.99)}.co-chatrow .co-flex{display:grid;gap:2px;min-width:0}
+.co-chatrow .co-meta{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.co-when{flex:none;color:var(--mu);font-size:11px;font-weight:600;align-self:flex-start;padding-top:3px}
+.co-mini-btn{border:1px solid var(--ln);background:var(--sf2);color:var(--mu);border-radius:10px;font:600 11px var(--font);padding:5px 8px;min-height:30px;cursor:pointer;margin-inline-end:6px}
+.co-mini-btn:active{transform:scale(.96)}
+.co-ok{color:var(--gr)}
+.co-pill.co-ok{background:color-mix(in srgb,var(--gr) 15%,transparent);color:var(--gr)}
+.co-total{font-size:38px;line-height:1.15;font-variant-numeric:tabular-nums}
+.co-days{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin-top:10px}
+.co-day{display:grid;place-items:center;height:26px;border-radius:8px;background:var(--sf2);color:var(--mu);font:600 11px var(--font);font-variant-numeric:tabular-nums}
+.co-day.on{background:color-mix(in srgb,var(--gr) 18%,transparent);color:var(--gr)}
+.co-tap{width:100%;margin-top:12px;padding:16px;border:0;border-radius:16px;background:var(--gr);color:#fff;font:700 17px var(--font);cursor:pointer}
+.co-tap:active{transform:scale(.98)}
+.co-msg .co-card{position:relative;transition:transform .12s ease;touch-action:pan-y}
+.co-msg .co-card.co-armed{transition:none;box-shadow:0 0 0 2px color-mix(in srgb,var(--gr) 35%,transparent)}
+.co-msg .co-card.co-armed::before{content:'↩';position:absolute;inset-inline-start:-24px;top:50%;transform:translateY(-50%);color:var(--gr);font-size:17px}
+.co-msg.co-flash .co-card{box-shadow:0 0 0 2px var(--gr)}
+.co-quote{display:block;width:100%;text-align:start;border:0;border-inline-start:3px solid var(--gr);background:color-mix(in srgb,var(--gr) 8%,transparent);border-radius:8px;padding:6px 8px;margin:2px 0 4px;font:600 12px var(--font);color:var(--mu);cursor:pointer}
+.co-quote b{display:block;color:var(--gr);font-size:12px}
+.co-quote .co-trunc{display:block;font-weight:500}
+.co-replybar{display:flex;align-items:center;gap:8px;background:var(--sf);border:1px solid var(--ln);border-inline-start:3px solid var(--gr);border-radius:12px;padding:6px 8px;margin:0 0 6px}
+.co-replybar .co-flex{min-width:0;display:flex;flex-direction:column}
+
+.co-hero .co-dua{color:#fff}
+.co-hero .co-meta{color:color-mix(in srgb,#fff 78%,transparent)}
+.co-gt{margin-top:2px}
+.co-gt-side{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.co-beads{margin:0 0 10px}
+.co-beads .tb{margin-inline:auto}
+.co-fadl{margin-top:6px;line-height:1.8;color:var(--tx)}
+.co-pinbar{display:flex;align-items:center;gap:8px;width:100%;border:0;border-inline-start:3px solid var(--gr);background:var(--sf);padding:6px 10px;margin:0;font:600 12px var(--font);color:var(--tx);cursor:pointer}
+.co-pinbar b{color:var(--gr);white-space:nowrap}
+.co-pick{border:1px solid var(--ln);border-radius:14px;background:var(--sf);padding:8px;margin:0 0 6px}
+.co-picklist{max-height:210px;overflow:auto;display:grid;gap:6px;margin-top:6px}
+.co-pickrow{display:grid;gap:2px;text-align:start;border:1px solid var(--ln);border-radius:10px;background:var(--bg);padding:7px 9px;font:500 13px var(--font);color:var(--tx);cursor:pointer}
+.co-pickrow i{font-style:normal;color:var(--mu);font-size:11px}
+
+/* Chat sides: own messages always on the right, others on the left (RTL and LTR). */
+.co-msg{direction:ltr;justify-content:flex-start;margin-left:0;margin-right:auto;width:100%}
+.co-msg.mine{margin-left:auto;margin-right:0}
+.co-msg .co-card{direction:rtl}
+html[lang="en"] .co-msg .co-card{direction:ltr}
+
+/* ===== Chat bubbles (final look) ===== */
+.co-chat .co-msg{flex-direction:row !important;justify-content:flex-start !important;width:100%;margin:7px 0;gap:8px;align-items:flex-end}
+.co-chat .co-msg.mine{flex-direction:row !important;justify-content:flex-end !important}
+.co-chat .co-msg .co-card{background:var(--sf);color:var(--tx);border:1px solid var(--ln);border-radius:18px;padding:9px 12px;max-width:84%;box-shadow:0 1px 2px rgba(0,0,0,.06);position:relative;direction:rtl;overflow-wrap:anywhere}
+html[lang="en"] .co-chat .co-msg .co-card{direction:ltr}
+.co-chat .co-msg.mine .co-card{background:var(--gr);color:#fff;border-color:transparent}
+.co-chat .co-msg .co-sender{font:700 12px var(--font);color:var(--gr);margin-bottom:2px;display:block}
+.co-chat .co-msg.mine .co-sender{color:#eaf5ee}
+.co-chat .co-msg.mine .co-meta,.co-chat .co-msg.mine .co-msgtime,.co-chat .co-msg.mine .co-more{color:rgba(255,255,255,.78)}
+.co-chat .co-msg .co-card p{font-size:15px;line-height:1.7;margin:2px 0}
+.co-chat .co-msg .co-card p.sp-q{font-size:17px;line-height:1.95}
+.co-chat .co-msg .co-card.co-holy{max-width:92%}
+.co-chat .co-msg .co-card::after{content:'';position:absolute;bottom:7px;width:9px;height:9px;background:inherit;transform:rotate(45deg);border-radius:2px}
+.co-chat .co-msg:not(.mine) .co-card::after{inset-inline-start:-5px}
+.co-chat .co-msg.mine .co-card::after{inset-inline-end:-5px}
+.co-chat .co-msg .co-quote{display:block;width:100%;text-align:start;border:0;border-inline-start:3px solid var(--gr);background:color-mix(in srgb,var(--gr) 10%,transparent);border-radius:10px;padding:6px 9px;margin:2px 0 6px;cursor:pointer;transition:background .12s}
+.co-chat .co-msg .co-quote:active{background:color-mix(in srgb,var(--gr) 20%,transparent)}
+.co-chat .co-msg .co-quote b{display:block;font:700 11px var(--font);color:var(--gr);margin-bottom:1px}
+.co-chat .co-msg .co-quote span{display:block;font:500 12px var(--font);color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.co-chat .co-msg.mine .co-quote{background:rgba(255,255,255,.16);border-inline-start-color:#fff}
+.co-chat .co-msg.mine .co-quote b{color:#fff}
+.co-chat .co-msg.mine .co-quote span{color:rgba(255,255,255,.85)}
+.co-chat .co-msg .co-reacts{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.co-chat .co-msg .co-rx{display:inline-flex;align-items:center;gap:3px;border:1px solid var(--ln);background:var(--bg);border-radius:999px;padding:2px 7px;font:600 11px var(--font);color:var(--tx);cursor:pointer}
+.co-chat .co-msg.mine .co-rx{background:rgba(255,255,255,.18);border-color:transparent;color:#fff}
+
+/* bubble polish: physical tails + readable text on the green bubble */
+.co-chat .co-msg:not(.mine) .co-card::after{left:-5px;right:auto;inset-inline-start:auto}
+.co-chat .co-msg.mine .co-card::after{right:-5px;left:auto;inset-inline-end:auto}
+.co-chat .co-msg.mine .co-sender{color:#f2fbf5 !important}
+.co-chat .co-msg.mine .co-msgtime,.co-chat .co-msg.mine .co-meta,.co-chat .co-msg.mine .co-more,.co-chat .co-msg.mine summary span{color:rgba(255,255,255,.85) !important}
+.co-chat .co-msg.mine .co-card p{color:#fff}
+
+/* symmetric edges: both sides flush, same inset */
+.co-chat .co-history{padding-inline:0}
+.co-chat .co-msg{margin:7px 0 !important}
+.co-chat .co-msg .co-av{margin:0}
+
+/* edges: mirror exactly - avatar at the outer edge on both sides */
+.co-chat .co-msg .co-av{flex:0 0 auto}
+.co-chat .co-msg .co-card{max-width:calc(100% - 39px)}
+/* typing indicator */
+.co-typing{padding:2px 12px 6px}
+.co-typing-row{display:flex;align-items:center;gap:6px}
+.co-typing-row .co-av{width:24px;height:24px;font-size:11px}
+.co-typing-txt{display:inline-flex;align-items:center;gap:5px;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:4px 10px;font:600 12px var(--font);color:var(--mu)}
+.co-dots{display:inline-flex;gap:3px;align-items:center}
+.co-dots b{width:4px;height:4px;border-radius:50%;background:var(--mu);display:block;animation:coDot 1.1s infinite}
+.co-dots b:nth-child(2){animation-delay:.15s}.co-dots b:nth-child(3){animation-delay:.3s}
+@keyframes coDot{0%,60%,100%{opacity:.25;transform:translateY(0)}30%{opacity:1;transform:translateY(-2px)}}
+/* user sheet */
+.co-sheetwrap{position:fixed;inset:0;background:rgba(0,0,0,.35);display:flex;align-items:flex-end;z-index:60}
+.co-sheet{width:100%;background:var(--bg);border-radius:18px 18px 0 0;padding:12px 12px calc(104px + env(safe-area-inset-bottom,0px));display:grid;gap:8px;box-shadow:0 -8px 30px rgba(0,0,0,.18)}
+.co-sheet .co-row{gap:8px;align-items:center;margin-bottom:4px}
+/* time alone in the bubble; no dots prefix, no own avatar */
+.co-chat .co-msg .co-more{display:none !important}
+.co-chat .co-msg.mine .co-av{display:grid}
+/* message send / delete animations: transform + opacity only, short, one-shot */
+@keyframes coIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes coOut{0%{opacity:1}55%{opacity:.35;transform:scale(.98)}100%{opacity:1;transform:none}}
+.co-chat .co-msg.co-in{animation:coIn .18s ease-out 1}
+.co-chat .co-msg.co-out .co-card{animation:coOut .26s ease-out 1}
+@media (prefers-reduced-motion:reduce){.co-chat .co-msg.co-in,.co-chat .co-msg.co-out .co-card{animation:none}}
+/* emoji picker + emoji-only messages */
+.co-emojis{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;max-height:190px;overflow:auto;border:1px solid var(--ln);border-radius:14px;background:var(--sf);padding:8px;margin:0 0 6px}
+.co-emoji-b{border:0;background:transparent;font-size:22px;line-height:1;padding:4px 0;cursor:pointer;border-radius:8px}
+.co-emoji-b:active{background:color-mix(in srgb,var(--gr) 14%,transparent)}
+.co-chat .co-msg .co-card.co-emoji{background:transparent !important;border:0 !important;box-shadow:none !important;padding:2px 4px}
+.co-chat .co-msg .co-card.co-emoji::after{display:none}
+.co-chat .co-msg .co-card.co-emoji p{font-size:38px;line-height:1.25}
+/* On khatma screens the app's top-bar ticker only shows the clock in an empty pill; hide it there. */
+
+/* emoji fallback: keep the app font for text, fall back to the system emoji font for pictographs */
+.co-chat .co-msg .co-card p,.co-chat .co-msg .co-card p.sp-q{font-family:var(--font),"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji","Android Emoji",sans-serif}
+.co-emojis,.co-emoji-b{font-family:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji","Android Emoji",sans-serif}
+.co-pill.co-warn{background:#f6e3c4;color:#8a5a12;border-color:#e8cfa4}
+.co-actions.co-col{flex-direction:column;align-items:stretch}
+.co-actions.co-col .co-b{width:100%;justify-content:flex-start}
+.co-modsheet .co-meta{margin-top:2px}
+.co-switch{width:46px;height:27px;flex:none;border-radius:999px;border:1px solid var(--ln);background:var(--sf2);padding:2px;display:flex;align-items:center;justify-content:flex-start;cursor:pointer;transition:background .18s}
+.co-switch i{width:21px;height:21px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .18s}
+.co-switch.on{background:#1f6b4d;border-color:#1f6b4d;justify-content:flex-end}
+.co-switch.on i{transform:none}
+@media (prefers-reduced-motion:reduce){.co-switch,.co-switch i{transition:none}}
+body.co-page .co-stickybar{position:sticky;top:66px;z-index:9;background:var(--bg);padding:6px 0;margin:0 0 6px;border-radius:14px}
+.co-viewer{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.94);display:grid;place-items:center;padding:16px}
+.co-viewer img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px}
+.co-viewclose{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);inset-inline-end:14px;width:42px;height:42px;border-radius:50%;border:0;background:#ffffff22;color:#fff;font-size:18px;cursor:pointer}
+
+/* صور البروفايل: كل صورة وخاناتها في شبكة واحدة بعرض واحد، فالأزرار التلاتة بتقسم عرض الصورة بالتساوي */
+.co-gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0;align-items:start}
+.co-galit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;min-width:0}
+.co-galit .co-galthumb{grid-column:1/-1;padding:0;border:1px solid var(--ln);border-radius:14px;overflow:hidden;background:var(--sf2);width:100%;aspect-ratio:1;cursor:pointer;display:block;line-height:0}
+.co-galit .co-galthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.co-galbadge{grid-column:1/-1;height:24px;display:flex;align-items:center;justify-content:center}
+.co-galit .co-mini-btn{min-width:0;width:100%;padding:2px 0;font-size:12px;min-height:28px}
+.co-galit .co-mini-btn[disabled]{opacity:.28;pointer-events:none}
+/* بانر البروفايل 3:1 + شاشة القص */
+.co-banner{position:relative;overflow:hidden;width:100%;aspect-ratio:3/1;border-radius:18px;background-image:var(--bn);background-size:cover;background-position:center;background-color:var(--sf2);border:1px solid var(--ln);display:grid;place-items:center;color:var(--mu);font-size:12px;margin-bottom:10px}
+.co-banner::after{content:'';position:absolute;inset-inline:0;bottom:-2px;height:44%;background-image:var(--bn);background-size:cover;background-position:center bottom;filter:blur(9px);-webkit-mask-image:linear-gradient(to top,#000,transparent);mask-image:linear-gradient(to top,#000,transparent);pointer-events:none}
+.co-edit{margin:0 0 12px}
+.co-edit .co-cover{margin-block-start:-6px}
+.co-hintline{margin:8px 2px 0;color:var(--mu);font-size:12px;line-height:1.5}
+.co-id{display:grid;gap:1px;padding:9px 4px 2px;text-align:start}
+.co-id h2{margin:0;font-size:19px;line-height:1.3}
+.co-lvi{display:inline-flex;align-items:center;vertical-align:middle;margin-inline-start:6px}
+.co-lvi svg{width:20px;height:20px;display:block}
+.co-id bdi{justify-self:start;color:var(--mu);font-size:13px}
+.co-seen{display:flex;align-items:center;gap:6px;padding:3px 4px 0;color:var(--mu);font:600 12px var(--font)}
+.co-seen.on{color:var(--gr)}
+.co-seen i{position:relative;width:8px;height:8px;border-radius:50%;background:var(--gr);display:block;flex:none}
+.co-seen i::after{content:'';position:absolute;inset:0;border-radius:50%;background:var(--gr);opacity:.5;animation:coGlow 2.2s ease-in-out infinite}
+@keyframes coGlow{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(2.4);opacity:0}}
+.co-cropwrap{position:fixed;inset:0;z-index:95;background:rgba(0,0,0,.9);display:grid;place-items:center;padding:16px}
+.co-cropbox{width:100%;max-width:520px;background:var(--bg);border-radius:20px;padding:14px}
+.co-cropframe{width:100%;overflow:hidden;border-radius:14px;background:#000;touch-action:none;cursor:grab}
+.co-cropframe img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* تعديل البروفايل بأسلوب تيك توك: بانر بمساحة صافية وكاميرا صغيرة عليه، أفاتار بكاميرا على حرفه، والاسم واليوزر صفوف نضيفة */
+.co-cover{position:relative;width:100vw;margin-inline:calc(50% - 50vw);margin-block:0}
+.co-cover .co-banner{margin-bottom:0;border-radius:0;border:0;border-bottom:1px solid var(--ln)}
+.co-cam{display:grid;place-items:center;padding:0;cursor:pointer;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(0,0,0,.42);color:#fff;width:34px;height:34px}
+.co-cam svg{width:18px;height:18px}
+.co-covercam{position:absolute;inset-block-end:9px;inset-inline-end:9px}
+.co-viewdel{position:absolute;inset-block-end:calc(env(safe-area-inset-bottom,0px) + 26px);left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.5);color:#fff;border-radius:999px;padding:9px 16px;font:600 13px var(--font);cursor:pointer}
+.co-viewdel svg{width:18px;height:18px}
+.co-head-sm h1{font-size:15px;line-height:1.2}
+.co-head-sm{margin-block-end:2px}
+.co-head-bare{justify-content:flex-end;min-height:0;margin-block-end:6px;position:relative;z-index:9}
+.co-head .co-b.co-bare{border:0;background:transparent;min-height:38px;width:34px;padding:0;color:var(--gr)}
+.co-morewrap{position:relative;display:flex;flex:none;z-index:9}
+.co-pmenu{position:absolute;inset-block-start:calc(100% + 4px);inset-inline-start:0;inset-inline-end:auto;z-index:40;display:grid;gap:1px;padding:4px;margin:0;min-width:172px;background:var(--sf);border:1px solid var(--ln);border-radius:15px;box-shadow:0 12px 28px rgba(15,40,30,.18)}
+.co-pmenu .co-b{width:100%;justify-content:flex-start;border:0;background:transparent;min-height:38px;border-radius:11px;font:700 13px var(--font);color:var(--tx);text-shadow:none}
+.co-pmenu .co-b.co-danger{color:#b8493f;text-shadow:none}
+.co-pmenu .co-b:active{background:var(--sf2)}
+.co-avwrap{position:relative;width:max-content;max-width:100%;margin:-46px 0 2px;padding-inline-start:14px;z-index:2;display:flex;align-items:flex-end;gap:8px}
+.co-avseen{align-self:flex-end;margin-block-end:3px;max-width:52vw}
+.co-avseen .co-seen{margin:0}
+.co-avwrap .co-av.co-xl{width:96px;height:96px;font-size:36px;border:0;box-shadow:0 4px 14px rgba(0,0,0,.16)}
+.co-avcam{position:absolute;inset-block-end:2px;inset-inline-end:0;width:32px;height:32px;background:var(--gr);border:0;color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.co-avcam svg{width:17px;height:17px}
+.co-trows{margin:10px 0 0}
+.co-trow{display:grid;gap:1px;padding:9px 2px 8px;border-bottom:1px solid var(--ln)}
+.co-trow label{font-size:12px;font-weight:600;color:var(--mu)}
+.co-tin{width:100%;min-width:0;border:0;background:transparent;color:var(--tx);font:600 16px var(--font);padding:2px 0;border-radius:0}
+.co-tin:focus{outline:0;box-shadow:0 1px 0 var(--gr)}
+.co-tin::placeholder{color:var(--mu);font-weight:500}
+.co-tin[dir=ltr]{text-align:end}
+/* ===== القصص ===== */
+.co-stories{display:flex;gap:12px;overflow-x:auto;padding:8px 2px 10px;margin:0 0 8px;scrollbar-width:none}
+.co-stories::-webkit-scrollbar{display:none}
+.co-st{display:grid;justify-items:center;gap:6px;background:transparent;border:0;padding:0;width:64px;flex:none;font:600 11px var(--font);color:var(--tx);cursor:pointer}
+.co-stav{position:relative;display:grid;place-items:center;width:56px;height:56px;border-radius:50%}
+.co-stav .co-av{width:50px;height:50px}
+.co-st:not(.seen):not(.add) .co-stav{box-shadow:0 0 0 2.5px var(--gr)}
+.co-st.add .co-stav{box-shadow:0 0 0 2.5px var(--ln)}
+.co-st.seen .co-stav{box-shadow:0 0 0 2.5px var(--mu)}
+.co-stbadge{position:absolute;inset-block-end:-2px;inset-inline-start:-2px;width:20px;height:20px;border-radius:50%;background:var(--gr);color:#fff;display:grid;place-items:center;font:700 13px var(--font);border:2px solid var(--bg);font-style:normal}
+.co-stn{max-width:62px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.co-av.co-hasstory{box-shadow:0 0 0 2.5px var(--gr)}
+body.co-story-page #tbar,body.co-story-page #nav,body.co-story-page #ck,body.co-story-page #pg,body.co-story-page #tlbar{display:none!important}
+body.co-story-page #app{max-width:100%;padding:0!important}
+body.co-story-page main#view{padding:0!important;overflow:hidden}
+body.co-story-page #co-root{position:fixed;inset:0;z-index:60;background:#08120e;margin:0!important;padding:0!important;display:flex;isolation:isolate}
+.co-stwrap{position:relative;flex:1;display:flex;flex-direction:column;min-height:0;color:#fff;padding:calc(10px + var(--safe-top,0px)) 12px calc(10px + max(var(--safe-bottom,0px),env(safe-area-inset-bottom,0px)))}
+.co-stbars{display:flex;gap:3px;margin:0 0 10px}
+.co-stbars i{flex:1;height:2.5px;border-radius:2px;background:#ffffff45;display:block}
+.co-stbars i.on{background:#fff}
+.co-stbars i.run{background:#fff;transform-origin:100% 50%;animation:co-strun 6s linear forwards}
+@keyframes co-strun{from{transform:scaleX(.02)}to{transform:scaleX(1)}}
+.co-sthead{flex:none}
+.co-sthead .co-row{gap:9px}
+.co-stname{font-size:14px;color:#fff}
+.co-sttime{font-size:11px;color:#ffffffb0}
+.co-stclose{background:transparent;border:0;color:#fff;min-height:36px;width:36px;padding:0}
+.co-stbody{position:relative;flex:1;min-height:0;display:grid;place-items:center;border-radius:18px;overflow:hidden;background:#0d1a15;margin-top:8px}
+.co-stimg{max-width:100%;max-height:100%;object-fit:contain}
+.co-stcap{position:absolute;inset-block-end:14px;inset-inline:14px;background:#00000070;border-radius:12px;padding:8px 10px;font-size:13px;color:#fff;margin:0}
+.co-stzone{position:absolute;inset-block:0;width:50%;background:transparent;border:0;padding:0}
+.co-stnext{inset-inline-end:0}
+.co-stprev{inset-inline-start:0}
+.co-stfoot{flex:none;display:flex;align-items:center;justify-content:center;gap:8px;padding-top:10px;color:#fff}
+.co-stfoot .co-b{background:#ffffff1f;border-color:#ffffff2e;color:#fff}
+.co-stfoot .co-meta{color:#ffffff9e}
+.co-stviews{flex:none;max-height:34vh;overflow:auto;background:#ffffff12;border-radius:16px;padding:10px;margin-top:8px;color:#fff}
+.co-stviews .co-item{border-color:#ffffff1f}
+.co-stviews .co-title,.co-stviews b{color:#fff}
+.co-stfail{display:grid;place-items:center;gap:10px;text-align:center}
+.co-spost{display:grid;gap:8px}
+.co-sframe{position:relative;aspect-ratio:9/14;max-height:44vh;border-radius:20px;background:var(--sf2);border:1px dashed var(--ln);display:grid;place-items:center;overflow:hidden;color:var(--mu);font:600 13px var(--font)}
+.co-sframe.on{border-style:solid}
+.co-sframe img{width:100%;height:100%;object-fit:cover}
+.co-seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:4px}
+.co-seg .co-b{width:100%}
+.co-seg .co-b.on{background:#1f6b4d;border-color:#1f6b4d;color:#fff}
+.co-chklist{display:grid;gap:1px;max-height:34vh;overflow:auto}
+.co-chk{display:flex;align-items:center;gap:9px;padding:6px 2px;font:600 13px var(--font);color:var(--tx);cursor:pointer}
+.co-chk input{width:19px;height:19px;accent-color:#1f6b4d;flex:none;margin:0}
+.co-chk-av .co-av{width:32px;height:32px}
+.co-ck-n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.co-chk-line{margin:10px 0 0;padding:10px 12px;border:1px solid var(--ln);border-radius:14px;background:var(--sf)}
+/* قصص البروفايل: ٣ في صف واحد */
+.co-pstories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:10px 0 0}
+.co-pstories.empty{grid-template-columns:78px}
+.co-pstile{position:relative;min-width:0}
+.co-pst{width:100%;aspect-ratio:9/14;border-radius:14px;border:1px solid var(--ln);background:var(--sf2);color:var(--mu);font:600 12px var(--font);overflow:hidden;display:grid;place-items:center;padding:0;cursor:pointer}
+.co-pst img{width:100%;height:100%;object-fit:cover;display:block}
+.co-pst.add{background:var(--sf2);color:var(--gr);font-size:26px;font-weight:400;border-style:dashed}
+.co-pst:active{transform:scale(.97)}
+.co-pin{position:absolute;inset-block-start:5px;inset-inline-start:5px;width:24px;height:24px;border-radius:50%;background:#00000066;color:#fff;display:grid;place-items:center;font-style:normal}
+.co-pin svg{width:14px;height:14px;stroke:currentColor;fill:none}
+.co-pstmore{position:absolute;inset-block-start:5px;inset-inline-end:5px;width:26px;height:26px;border-radius:50%;border:0;background:#00000066;color:#fff;font:700 15px var(--font);line-height:1;display:grid;place-items:center;padding:0;cursor:pointer}
+.co-sheet{position:fixed;inset:0;z-index:70;background:#0b1a1440;display:grid;align-items:end}
+.co-sheetin{background:var(--sf);border-radius:20px 20px 0 0;padding:14px 14px calc(14px + max(var(--safe-bottom,0px),env(safe-area-inset-bottom,0px)));display:grid;gap:7px;box-shadow:0 -10px 30px rgba(15,40,30,.18)}
+.co-sheetin .co-b{width:100%;justify-content:flex-start}
+.co-arch .co-row{gap:10px;align-items:center}
+.co-archimg{width:58px;height:88px;flex:none;border-radius:11px;border:1px solid var(--ln);background:var(--sf2);overflow:hidden;display:grid;place-items:center;padding:0;color:var(--mu);font:600 10px var(--font);cursor:pointer}
+.co-archimg img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Telegram-style settings: grouped rows, small leading icons, section headers */
+.co-tggroup{background:var(--cd);border:1px solid var(--ln);border-radius:14px;overflow:hidden;margin:0 0 6px}
+.co-tgrow{display:flex;align-items:center;gap:12px;padding:10px 14px;min-height:56px;border-bottom:1px solid var(--ln);position:relative}
+.co-tgrow:last-child{border-bottom:0}
+.co-tgico{width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex:none;color:#fff}
+.co-tgico svg{width:17px;height:17px;fill:currentColor}
+.co-tgtxt{flex:1;min-width:0}
+.co-tglab{font-size:15px;font-weight:600;line-height:1.35;color:var(--ink)}
+.co-tgsub{font-size:12.5px;color:var(--mut);margin-top:2px;line-height:1.45}
+.co-tgchev{width:18px;height:18px;flex:none;color:var(--mut);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.co-tgbtn{all:unset;cursor:pointer;display:flex;align-items:center;gap:12px;flex:1;min-width:0}
+
+.co-mention{color:#1f6b4d;font-weight:700}
+
+.co-seencnt{color:var(--gr);font-weight:700}
+.co-poll{margin:6px 0 2px;display:flex;flex-direction:column;gap:6px}
+.co-pollopt{position:relative;overflow:hidden;text-align:start;border:1px solid var(--ln);background:var(--sf2);border-radius:10px;padding:8px 10px;cursor:pointer;font:inherit;color:inherit}
+.co-pollopt.on{border-color:var(--gr)}
+.co-pollbar{position:absolute;inset-inline-start:0;top:0;bottom:0;background:rgba(31,107,77,.16)}
+.co-polltxt{position:relative;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.co-polltxt i{font-style:normal;font-size:12px;color:var(--mu);font-weight:600}
+.co-mpic{margin:2px 0 6px}
+.co-mpic img{display:block;width:100%;max-width:260px;max-height:280px;object-fit:cover;border-radius:10px}
+.co-mpicbtn{display:block;padding:0;border:0;background:none;max-width:260px;text-align:start;cursor:pointer}
+.co-lightbox{position:fixed;inset:0;z-index:900;background:rgba(0,0,0,.94);display:grid;place-items:center;padding:14px}
+.co-lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px}
+.co-lightbox button{position:absolute;top:calc(12px + var(--safe-top,0px));inset-inline-end:12px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;display:grid;place-items:center}
+.co-mpic figcaption{font:600 11.5px var(--font);color:var(--mu);margin-top:4px}
+.co-hdon{color:var(--gr)!important;font:700 12px var(--font)}
+.co-mvid video{display:block;width:100%;max-width:260px;border-radius:10px;background:#000}
+.co-mvid figcaption{font:600 11.5px var(--font);color:var(--mu);margin-top:4px}
+.co-recon{color:#b3261e!important}
+.co-mstick img{display:block;width:120px;height:120px}
+.co-mvoice audio{width:220px;max-width:100%;height:34px}
+.co-mvoice figcaption{font:600 11.5px var(--font);color:var(--mu);margin-top:2px}
+
+/* ===== تصميم الختمة: أشرطة عائمة بنفس أسلوب شريط التطبيق ===== */
+.rm-co{--pill:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);--lift:0 8px 24px rgba(0,0,0,.14)}
+.rm-co .card{border-radius:22px}
+.rm-co .co-head h1{font-size:24px}
+.rm-co .co-hero{border-radius:26px;padding:20px;color:#fff;border:0;background:linear-gradient(150deg,color-mix(in srgb,var(--gr) 72%,#04241c),color-mix(in srgb,var(--gr) 34%,#04140f));box-shadow:var(--lift)}
+.rm-co .co-hero :is(h2,p,b,.co-kicker,.co-meta){color:#fff}
+.rm-co .co-hero .co-bar{height:16px;border-radius:6px;background:rgba(255,255,255,.2);overflow:hidden;-webkit-mask:repeating-linear-gradient(90deg,#000 0 calc(100%/30 - 2px),transparent 0 calc(100%/30));mask:repeating-linear-gradient(90deg,#000 0 calc(100%/30 - 2px),transparent 0 calc(100%/30))}
+.rm-co .co-hero .co-bar i{background:#f2cf7a;border-radius:0}
+.rm-co .co-chatrow{border-radius:20px;padding:12px;margin-bottom:8px;background:var(--sf);border:1px solid var(--ln)}
+.rm-co .co-tabs{display:flex;gap:4px;padding:4px;border-radius:26px;border:var(--pill);background:var(--sf);box-shadow:var(--lift);position:sticky;top:8px;z-index:5;margin:10px 0 14px}
+.rm-co .co-tab{flex:1;min-width:0;min-height:50px;border:0;border-radius:22px;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:600 11px/1.2 inherit;font-family:inherit;color:color-mix(in srgb,var(--tx) 78%,transparent)}
+.rm-co .co-tab svg{width:22px;height:22px}
+.rm-co .co-tab.on{background:color-mix(in srgb,var(--gr) 20%,transparent);color:var(--gr)}
+.co-chat-page .co-chathead{margin:calc(8px + var(--safe-top,0px)) 12px 6px;padding:5px 8px;min-height:58px;border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.14)}
+.co-chat-page .co-chathead .co-icon{width:42px;min-height:42px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--gr) 13%,transparent);flex:none}
+.co-chat-page .co-chatname{font-size:16px}
+.co-chat-page #co-compose{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:6px 12px calc(10px + env(safe-area-inset-bottom,0px));padding:6px;border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);border-radius:28px;background:var(--sf);box-shadow:0 8px 24px rgba(0,0,0,.14);flex:none}
+.co-chat-page #co-compose #co-draft{order:1;flex:1 1 calc(100% - 54px);width:auto;min-width:0;min-height:44px;border:0;border-radius:22px;background:color-mix(in srgb,var(--tx) 6%,transparent);padding:10px 14px}
+.co-chat-page #co-compose .co-send{order:2;width:46px;min-width:46px;height:46px;padding:0;border-radius:50%;display:grid;place-items:center}
+[dir=rtl] .co-chat-page .co-send svg{transform:scaleX(-1)}
+.co-chat-page #co-compose .co-icon{order:3;flex:1;width:auto;min-height:38px;border:0;border-radius:19px;display:grid;place-items:center;background:transparent;color:var(--gr)}
+.co-chat-page #co-compose .co-icon svg{width:23px;height:23px}
+.co-chat-page #co-compose :is(.co-hdon,.co-recon){background:color-mix(in srgb,var(--gr) 20%,transparent)}
+.co-chat-page .co-chatwho .co-flex{display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.co-chat-page .co-chatwho :is(.co-meta,.co-chatname){display:block;width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.co-radio{width:22px;height:22px;border-radius:50%;border:2px solid var(--mu);flex:none;box-sizing:border-box}
+.co-radio.on{border:7px solid var(--gr)}
+.rm-co .co-tggroup{border-radius:22px;overflow:hidden}
+/* الشريط العلوي الكامل (الوقت والاسم والمستوى) في صفحات الختمة */
+body.co-page:not(.co-chat-page):not(.sub-pg) :is(.tmain,#tbar .tc,#pg,#ck){visibility:visible!important}
+/* المحادثة: عناصر طايرة فوق الخلفية */
+.co-chat-page .co-chathead,.co-chat-page .co-chathead{background:transparent;border:0;box-shadow:none;position:relative;z-index:6}
+.co-chat-page .co-chathead:has(~.co-chat){margin-bottom:-70px}
+.co-chat-page .co-chathead+.co-chat{padding-top:calc(var(--safe-top,0px) + 80px)}
+.co-chat-page .co-chat+#co-compose{position:relative;z-index:6;margin-top:-112px}
+.co-chat-page .co-chat:has(+#co-compose){padding-bottom:124px}
+.co-chat-page .co-chathead .co-icon,.co-chat-page .co-chatwho .co-av{background-color:var(--sf);border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);box-shadow:0 6px 18px rgba(0,0,0,.18);box-sizing:border-box}
+.co-chat-page .co-chatwho .co-av{width:46px;height:46px;border-radius:50%}
+.co-chat-page .co-chatname,.co-chat-page .co-chatwho .co-meta{text-shadow:0 1px 6px var(--bg),0 0 2px var(--bg)}
+.co-chat-page .co-msg .co-card{width:fit-content;min-width:0}
+.co-chat-page .co-msg .co-card p:empty{display:none}
+.co-chat-page .co-msg .co-card.co-k-voice audio{width:220px;max-width:100%}
+.co-chat-page .co-msg .co-card:is(.co-k-photo,.co-k-video,.co-k-sticker){background:transparent;border:0;box-shadow:none;padding:0}
+.co-chat-page .co-msg .co-card:is(.co-k-photo,.co-k-video,.co-k-sticker) figure{margin:0;padding:0;border:0;background:transparent}
+.co-chat-page .co-msg .co-card:is(.co-k-photo,.co-k-video) :is(img,video){display:block;width:min(240px,64vw);border-radius:18px}
+.co-chat-page .co-msg .co-card:is(.co-k-photo,.co-k-video)>p{width:fit-content;max-width:min(240px,64vw);margin:4px 0;padding:6px 12px;border-radius:16px;background:var(--sf)}
+.co-hours button{flex:1}
+.rm-co .co-tgico svg{width:19px;height:19px}
+.rm-co .co-tgico svg,.rm-co .co-tgico svg *{fill:none!important;stroke:#fff!important}
+.co-chat-page .co-msg .co-card figure{margin:2px 0;width:fit-content}
+.co-chat-page .co-msg .co-card.co-k-voice audio{display:block;height:40px}
+.co-chat-page #co-compose{background:transparent;border:0;box-shadow:none;padding:0;gap:8px;flex-wrap:nowrap;align-items:flex-end}
+.co-chat-page #co-compose .co-cb{flex:none;width:48px;height:48px;border-radius:50%;padding:0;display:grid;place-items:center;border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);background:var(--sf);color:var(--gr);box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.co-chat-page #co-compose .co-cb svg{width:24px;height:24px;transform:none}
+.co-chat-page #co-compose .co-send{background:var(--gr);color:#fff;display:none}
+.co-chat-page #co-compose.typing .co-send{display:grid}
+.co-chat-page #co-compose.typing .co-mic{display:none}
+.co-chat-page #co-compose #co-draft{order:0;flex:1;min-height:48px;border-radius:24px;background:var(--sf);border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);box-shadow:0 6px 18px rgba(0,0,0,.18);padding:12px 16px}
+.co-chat-page .co-chat+#co-compose{margin-top:-68px}
+.co-chat-page .co-chat:has(+#co-compose){padding-bottom:78px}
+.co-pop{position:relative;z-index:8;align-self:flex-start;display:flex;gap:4px;margin:0 12px 6px;padding:6px;border-radius:26px;background:var(--sf);border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.co-pop button{border:0;background:transparent;color:var(--gr);font:600 11px inherit;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 10px;min-width:76px}
+.co-pop svg{width:24px;height:24px}
+body:has(.co-ed) nav,body:has(.co-ed) #tbar,body:has(.co-ed) #pg,body:has(.co-ed) #ck{display:none!important}
+.co-ed{position:fixed;inset:0;z-index:300;background:#000;color:#fff}
+.co-edstage{position:absolute;inset:0 0 calc(76px + env(safe-area-inset-bottom,0px));display:grid;place-items:center}
+.co-edstage>:is(img,video){width:100%;height:100%;object-fit:contain;min-height:0;position:absolute;inset:0}
+.co-edstage textarea{position:relative;z-index:2;width:86%;margin-top:40%;text-align:center;font:700 22px/1.5 inherit;color:#fff;background:rgba(0,0,0,.42);border:0;border-radius:16px;padding:10px;resize:none}
+.co-edstage textarea::placeholder{color:#ffffffcc}
+.co-edpick{border:0;background:none;color:#fff;font-size:44px;display:flex;flex-direction:column;align-items:center}.co-edpick span{font-size:15px}
+.co-edx,.co-edtools button,.co-hdchip{border:0;border-radius:22px;min-width:44px;height:44px;background:rgba(0,0,0,.5);color:#fff;font:700 15px inherit;padding:0 12px}
+.co-edx{position:absolute;top:calc(12px + var(--safe-top,0px));right:12px}
+.co-edtools{position:absolute;top:calc(12px + var(--safe-top,0px));left:12px;display:flex;gap:8px}
+.co-hdchip{position:absolute;top:calc(12px + var(--safe-top,0px));left:12px}.co-hdchip.on{background:#fff;color:#000}
+.co-edbar{position:absolute;inset:auto 12px calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;align-items:center;justify-content:space-between}
+.co-edbar input{flex:1;min-width:0;height:48px;border-radius:24px;border:0;background:#222;color:#fff;padding:0 16px;font:inherit}
+.co-edchip{height:48px;border:0;border-radius:24px;background:#222;color:#fff;padding:0 16px;font:600 14px inherit}
+.co-edgo{height:48px;border:0;border-radius:24px;background:var(--gr);color:#fff;padding:0 28px;font:700 15px inherit}.co-wide{width:100%;margin-top:10px}
+.co-edshade{position:absolute;inset:0;background:#0007;z-index:3}
+.co-edsheet{position:absolute;z-index:4;inset:auto 0 0;max-height:80%;overflow:auto;background:var(--sf);color:var(--tx);border-radius:28px 28px 0 0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px))}
+.co-edsheet h3{font-size:14px;color:var(--mu);margin:12px 0 4px}
+.co-opt{width:100%;display:flex;align-items:center;justify-content:space-between;min-height:52px;border:0;border-bottom:1px solid var(--ln);background:none;color:var(--tx);font:600 15px inherit;padding:0 4px;text-align:start}
+.co-del{color:#d9534f}
+.co-secs{background:var(--sf);border:1px solid var(--ln);border-radius:22px;padding:4px 12px;margin:12px 0}
+.co-chat-page .co-chat+.co-pop{margin-top:-140px}
+.co-chat-page .co-chat:has(+.co-pop){padding-bottom:146px}
+.co-chat-page .co-pop+#co-compose{position:relative;z-index:6}
+
+/* ===== حواف ناعمة في كل قسم الختمة ===== */
+body.co-page svg,body.co-page svg *{stroke-linecap:round;stroke-linejoin:round}
+.co-chat .co-msg .co-card::after{display:none}
+.co-chat-page .co-msg .co-card,.co-chat-page .co-msg.mine .co-card,[dir=ltr] .co-chat-page .co-msg .co-card,[dir=ltr] .co-chat-page .co-msg.mine .co-card{border-radius:20px}
+
+/* البروفايل: صاحب الحساب والزائر بنفس التصميم */
+.co-prof .co-procard{background:var(--bg);border:1px solid var(--ln);border-radius:26px;padding:8px 8px 16px;text-align:center}
+.co-prof .co-cover{width:100%;margin:0}
+.co-prof .co-cover .co-banner{border-radius:20px;border:0;margin:0}
+.co-prof .co-banner-empty{background:radial-gradient(ellipse at 0 100%,#327c5b,transparent 70%),linear-gradient(125deg,#104631,#216d50)}
+.co-prof .co-morewrap{position:absolute;top:8px;inset-inline-end:8px}
+.rm-co .co-prof .co-morebtn{width:38px;height:38px;min-height:38px;padding:0;display:grid;place-items:center;border-radius:50%;border:0;background:#0007;color:#fff}
+.co-prof .co-pmenu{inset-inline:auto 0;text-align:start}
+.co-prof .co-avwrap{margin:-48px auto 0;padding:0;width:max-content}
+.co-prof .co-avwrap .co-av.co-xl{width:96px;height:96px;border:4px solid var(--sf)}
+.co-prof .co-avwrap .co-av.co-hasstory{box-shadow:0 0 0 3px var(--gr)}
+.co-prof .co-id{justify-items:center;text-align:center;padding:8px 8px 0}
+.co-prof .co-id bdi{justify-self:center}
+.co-prof .co-seen{justify-content:center}
+.co-prof .co-actions{justify-content:center;flex-wrap:wrap;margin-top:12px}
+.co-prof h3.co-section{font-size:15px;margin:16px 4px 8px}
+.co-prof .co-pstories{display:flex;gap:8px;overflow-x:auto;margin:0;padding:2px}
+.co-prof .co-pstile{flex:0 0 96px}
+.co-prof .co-pst{border-radius:18px}
+.co-pst.add svg{width:26px;height:26px}
+.co-profend{margin-top:20px}
+
+/* الكابشن لازق في الصورة */
+.co-chat-page .co-msg .co-card.co-capt{background:var(--sf);border:1px solid var(--ln);padding:4px;border-radius:20px;width:min(250px,66vw);box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.co-chat-page .co-msg.mine .co-card.co-capt{background:var(--gr);border-color:transparent}
+.co-chat-page .co-msg .co-card.co-capt figure{width:100%;margin:0}
+.co-chat-page .co-msg .co-card.co-capt figure :is(img,video){width:100%;max-width:none;border-radius:16px 16px 8px 8px}
+.co-chat-page .co-msg .co-card.co-capt figcaption{display:none}
+.co-chat-page .co-msg .co-card.co-capt>p{width:auto;max-width:none;margin:0;padding:6px 9px 2px;background:transparent;border-radius:0}
+.co-chat-page .co-msg .co-card.co-capt>:is(.co-sender,.co-quote,.co-choice,.co-msgtime,.co-reacts){margin-inline:8px}
+.co-chat-page .co-msg .co-card.co-capt>.co-quote{width:auto}
+
+/* الريكورد من غير كبسولة */
+.co-chat-page .co-msg .co-card.co-k-voice,.co-chat-page .co-msg.mine .co-card.co-k-voice{background:transparent;border:0;box-shadow:none;padding:0}
+.co-chat-page .co-msg .co-card.co-k-voice audio{border-radius:999px}
+/* النص والتفاعلات فوق خلفية شفافة تفضل مقروءة */
+.co-chat-page .co-msg.mine .co-card:is(.co-k-voice,.co-k-photo,.co-k-video,.co-k-sticker):not(.co-capt) :is(.co-meta,.co-msgtime,summary span,figcaption){color:var(--mu)!important}
+.co-chat-page .co-msg.mine .co-card:is(.co-k-voice,.co-k-photo,.co-k-video,.co-k-sticker):not(.co-capt) .co-rx{background:var(--sf);border-color:var(--ln);color:var(--tx)}
+
+/* القصص */
+.co-stown{position:relative;flex:none}
+.rm-co .co-stadd{position:absolute;inset-inline-end:0;top:40px;width:24px;height:24px;padding:0;border-radius:50%;border:2px solid var(--bg);background:var(--gr);color:#fff;display:grid;place-items:center;cursor:pointer}
+.rm-co .co-stadd svg{width:13px;height:13px}
+.co-stimg,.co-stbody{border-radius:22px}
+.co-stbars i{border-radius:999px}
+.co-stfoot{flex-wrap:wrap}
+.rm-co .co-stfoot .co-b{border-radius:999px}
+.rm-co .co-heart{width:52px;height:52px;padding:0;display:grid;place-items:center;border-radius:50%}
+.co-heart .rxi{width:30px;height:30px;filter:grayscale(1) brightness(1.7)}
+.co-heart.on{background:#fff!important}
+.co-heart.on .rxi{filter:none}
+.co-likes{display:inline-flex;align-items:center;gap:3px;margin-inline-start:6px}
+.co-likes .rxi{width:18px;height:18px}
+.co-liked .rxi{width:24px;height:24px}
+.co-stviews{border-radius:22px}
+.co-mini-btn svg{width:16px;height:16px}
+
+/* رأس المحادثة: اسم المجموعة في المنتصف بين الأيقونات */
+.co-chat-page .co-chathead:has(.co-chatacts){display:grid;grid-template-columns:92px minmax(0,1fr) 92px;gap:4px}
+.co-chat-page .co-chathead:has(.co-chatacts)>.co-icon{justify-self:start}
+.co-chat-page .co-chatacts{display:flex;justify-content:flex-end;gap:8px}
+.co-chat-page .co-chathead .co-chatwho{justify-content:center;gap:8px}
+.co-chat-page .co-chathead .co-chatwho .co-flex{flex:0 1 auto;text-align:center}
+.co-chat-page .co-chathead .co-chatwho{position:relative;overflow:visible}
+.co-chat-page .co-chathead .co-chatwho .co-av{width:42px;height:42px;position:absolute;inset-inline-start:-46px;top:50%;transform:translateY(-50%)}
+
+.co-trow{position:relative}.co-trow .co-rowsave{position:absolute;left:0;bottom:10px;min-height:34px}
+.co-cropwrap{z-index:10000!important}.co-cropframe{overflow:hidden}#co-zoom{width:100%;margin-top:10px}
+.co-avlist{display:flex;gap:8px;overflow-x:auto;margin-top:10px}.co-avlist>div{display:grid;gap:4px;justify-items:center;flex:none}.co-avlist>div>button:first-child{padding:0;border:0;background:none}.co-avlist img{width:72px;height:72px;border-radius:50%;object-fit:cover}
+.rm-co .co-prow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.rm-co .co-prow>b{flex:1;white-space:nowrap}.rm-co .co-prow .co-b,.rm-co .co-prow .co-mini-btn{white-space:nowrap}.rm-co .co-prow .co-seg{flex:0 0 100%;display:flex}.rm-co .co-prow .co-seg button{flex:1;white-space:nowrap}
+.rm-co .co-tabs{box-sizing:border-box;width:100%!important;max-width:100%!important;margin:0 auto 12px!important;left:0!important;right:0!important;transform:none!important}
+/* المحادثة تملأ المساحة المتاحة بالضبط: بلا فاصل علوي يدفع شريط الكتابة خارج الشاشة */
+html body.co-chat-page #app{margin-top:0!important;height:100%!important;padding:0!important}
+html body.co-chat-page main#view{flex:1 1 0;min-height:0;height:auto}
+html body.co-chat-page main#view::before{display:none!important}
+.co-cropchip{position:absolute;top:calc(var(--safe-top,0px) + 14px);left:50%;transform:translateX(-50%);z-index:5;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.55);color:#fff;border-radius:999px;padding:8px 22px;font:700 14px var(--font);cursor:pointer}
+
+/* قوايم صغيرة طولية */
+.co-shade{position:fixed;inset:0;z-index:80;background:transparent}
+.co-shade.dim{background:rgba(0,0,0,.28)}
+.co-float{position:fixed;z-index:81;width:max-content;min-width:158px;max-width:min(232px,calc(100vw - 16px));overflow:auto;display:flex;flex-direction:column;gap:1px;padding:5px;background:var(--sf);border:1px solid var(--ln);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.26);animation:coFloat .12s ease-out}
+@keyframes coFloat{from{opacity:0;transform:scale(.94)}}
+.rm-co .co-mi{display:flex;align-items:center;gap:11px;width:100%;min-height:40px;flex:none;padding:7px 11px;margin:0;border:0;border-radius:12px;background:transparent;color:var(--tx);font:600 13.5px var(--font);text-align:start;cursor:pointer}
+.rm-co .co-mi svg{width:20px;height:20px;color:var(--gr)}
+.rm-co .co-mi:active{background:var(--sf2)}
+.rm-co .co-mi.co-danger,.rm-co .co-mi.co-danger svg{color:#c4574e}
+.co-msgmenu{padding:0;background:transparent;border:0;box-shadow:none;gap:6px;max-width:calc(100vw - 16px)}
+.co-mrx,.co-mlist{background:var(--sf);border:1px solid var(--ln);box-shadow:0 10px 30px rgba(0,0,0,.26)}
+.co-mrx{display:flex;gap:1px;padding:4px;border-radius:26px;width:max-content;flex:none}
+.co-mrx button{width:40px;height:40px;border:0;border-radius:50%;background:none;padding:0;display:grid;place-items:center;font-size:23px;line-height:1}
+.co-mrx button.on{background:color-mix(in srgb,var(--gr) 22%,transparent)}
+.co-mrx .rxi{width:28px;height:28px}
+.co-mlist{display:flex;flex-direction:column;padding:5px;border-radius:18px;min-width:168px;align-self:flex-start}
+.co-msg.co-sel .co-card{position:relative;z-index:81}
+.co-chat-page .co-msgtime .co-more{border:0;background:transparent;padding:2px 6px;margin:-2px -6px;min-height:22px;cursor:pointer}
+.co-chat-page .co-msg .co-card{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:pointer}
+.co-chat-page #co-compose{transform:translateZ(0)}
+/* معلومات المجموعة */
+.co-ihead{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:17px}
+.co-ihead .co-icon{width:42px;min-height:42px;border-radius:50%;padding:0}
+.co-ihead .co-icon svg{transform:scaleX(-1)}[dir=rtl] .co-ihead .co-icon svg{transform:none}
+.co-itop{display:grid;justify-items:center;gap:6px;text-align:center;padding:4px 0 14px}
+.co-ipic{position:relative;display:grid;place-items:center;width:112px;height:112px;padding:0;border-radius:50%;border:1px solid var(--ln);background:var(--sf2);color:var(--gr);font:700 42px var(--font)}
+.co-ipic img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.co-ipic i{position:absolute;inset-inline-end:0;bottom:2px;width:36px;height:36px;border-radius:50%;background:var(--gr);color:#fff;display:grid;place-items:center;border:2px solid var(--bg)}
+.rm-co .co-ipic i svg{width:18px;height:18px}
+.co-iname{display:flex;align-items:center;justify-content:center;gap:6px;max-width:100%;overflow-wrap:anywhere}
+.co-iname h2{margin:0;font-size:21px}
+.co-iname button{border:0;background:none;color:var(--gr);width:38px;height:38px;display:grid;place-items:center;padding:0}
+.co-iren{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;width:100%}
+.co-iren .co-in{flex:1 1 100%;text-align:center}
+.rm-co .co-irows{padding:5px}
+.rm-co .co-irows .co-mi{min-height:46px;font-size:14px}
+
+/* فاصل التاريخ داخل المحادثة */
+.co-date{display:flex;justify-content:center;margin:12px 0 8px}
+.co-date span{font:600 11.5px var(--font);color:var(--mu);background:var(--sf);border:1px solid var(--ln);border-radius:999px;padding:4px 12px}
+/* قائمة اختيار الصورة: لا ترث تنسيق .co-sheet الخاص بقائمة الرسائل (كان يفرّق الأزرار على الشاشة كلها) */
+.co-sheetwrap>.co-sheet{position:static;inset:auto;z-index:auto;background:var(--bg);align-content:end;max-height:100%;overflow-y:auto}
+.co-trow>.co-tin{padding-left:104px}.rm-co .co-trow .co-rowsave{white-space:nowrap}
+
+/* شاشة الختمة الرئيسية */
+.rm-co .co-hub{display:flex;flex-direction:column}
+.rm-co .hub-top{display:flex;align-items:center;justify-content:space-between;margin:4px 2px 16px}
+.rm-co .hub-top h1{font-size:28px;margin:0}
+.hub-me{border:0;background:none;padding:0;cursor:pointer}
+.rm-co .hub-hero{border-radius:24px;padding:22px 20px 20px;background:linear-gradient(145deg,#1d6b4c,#0f3d2d);color:#fff}
+.rm-co .hub-hero h2{font-size:24px;color:#fff}.rm-co .hub-hero p{color:#cfe5da;font-size:14px;margin:6px 0 18px}
+.rm-co .hub-hero .hub-cta{width:100%;min-height:48px;border:0;border-radius:14px;background:#fff;color:#0f3d2d;font:700 15px var(--font);text-shadow:none;box-shadow:none}
+.rm-co .co-hub .co-section{font-size:15px;color:var(--mu);margin:24px 4px 10px}
+.rm-co .co-hub .co-chatrow{padding:14px;gap:12px}.rm-co .co-hub .co-chatrow .co-av{width:52px;height:52px}
+.rm-co .co-hub .co-chatrow .co-title{color:var(--tx);font-size:16px}
+.rm-co .hub-links{margin-top:20px;background:var(--sf);border:1px solid var(--ln);border-radius:20px;overflow:hidden}
+.hub-link{display:flex;align-items:center;gap:12px;width:100%;min-height:54px;padding:0 16px;border:0;background:none;color:var(--tx);font:600 15px var(--font);text-align:start;cursor:pointer}
+.hub-link+.hub-link{border-top:1px solid var(--ln)}.hub-link svg{color:var(--gr)}.hub-link span{flex:1}
+.hub-link i{width:7px;height:7px;border:solid var(--mu);border-width:0 0 2px 2px;transform:rotate(45deg)}
+
+/* تعديل الملف الشخصي */
+.rm-co .pf{padding-bottom:12px}
+.rm-co .pf-group{background:var(--sf);border:1px solid var(--ln);border-radius:18px;overflow:hidden;margin-top:18px}
+.rm-co .pf-row{padding:11px 16px}.rm-co .pf-row+.pf-row{border-top:1px solid var(--ln)}
+.rm-co .pf-row label{display:block;font-size:12px;color:var(--mu);margin-bottom:3px}
+.rm-co .pf-in{display:flex;align-items:center;gap:3px;color:var(--mu)}
+.rm-co .pf-in input{flex:1;min-width:0;border:0;outline:0;background:none;padding:2px 0;color:var(--tx);font:600 16px var(--font);text-align:start}
+.rm-co .pf-row:focus-within{box-shadow:inset 0 0 0 1.5px var(--gr)}
+.rm-co .pf-note,.rm-co .pf #co-unhint{font-size:12px;line-height:1.7;margin:8px 6px 0}.rm-co .pf-note{color:var(--mu)}
+.rm-co .pf .pf-save{width:100%;min-height:50px;border-radius:14px;margin-top:16px;font-size:15px}
+.rm-co .pf .co-secs{margin:20px 0 0;border-radius:18px;padding:0 16px}.rm-co .pf .co-secs .co-opt:last-child{border-bottom:0}
+.rm-co .pf-title{font-size:14px;color:var(--mu);margin:24px 6px 0}.rm-co .pf-title+.pf-group{margin-top:10px}
+.rm-co .pf-action{width:100%;min-height:48px;border:0;border-top:1px solid var(--ln);background:none;color:var(--gr);font:700 15px var(--font);cursor:pointer}
+.rm-co .pf .co-banner{border-radius:20px;border:0}.rm-co .pf .co-avwrap{display:flex;width:max-content;margin:-48px auto 0;padding:0}
+
+/* الختمة قبل اكتمال العدد */
+.rm-co .kw-top{display:flex;align-items:center;gap:12px;margin:2px 0 16px}.rm-co .kw-top>div{min-width:0}
+.rm-co .kw-top h1{font-size:21px;margin:0}.rm-co .kw-top p{margin:0;font-size:12px;color:var(--mu)}
+.rm-co .kw-top .co-b{width:42px;height:42px;min-height:42px;padding:0;border-radius:50%}
+.rm-co .kw-card{background:var(--sf);border:1px solid var(--ln);border-radius:24px;padding:24px 18px 18px;text-align:center}
+.kw-ring{width:136px;height:136px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gr) calc(var(--p)*1%),var(--sf2) 0)}
+.kw-ring>div{width:114px;height:114px;border-radius:50%;background:var(--sf);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.kw-ring b{font-size:26px}.kw-ring span{font-size:12px;color:var(--mu)}
+.rm-co .kw-card h2{font-size:18px}.rm-co .kw-card p{font-size:13px;color:var(--mu);margin:6px 0 0}
+.kw-avs{display:flex;justify-content:center;gap:8px;margin:18px 0 4px}.rm-co .kw-avs .co-av,.kw-slot{width:42px;height:42px}
+.kw-slot{display:grid;place-items:center;border-radius:50%;border:1.5px dashed var(--mu);color:var(--mu)}
+.rm-co .kw-card .kw-cta{width:100%;min-height:48px;border-radius:14px;margin-top:16px}
+.rm-co .kw-card .kw-link{overflow-wrap:anywhere;margin-top:14px}
+
+/* صفحة المجموعة وكبسولة الدعوة */
+.rm-co .gp-head{display:flex;flex-direction:column;align-items:center;text-align:center;margin:6px 0 18px}
+.rm-co .gp-head .co-av{width:96px;height:96px}.rm-co .gp-head h1{font-size:23px;margin:12px 0 0}
+.rm-co .gp-head p,.rm-co .gp-head small{font-size:12px;color:var(--mu);margin:2px 0 0}
+.gp-bar{width:160px;height:6px;border-radius:9px;background:var(--sf2);margin:10px 0 4px;overflow:hidden}.gp-bar i{display:block;height:100%;background:var(--gr)}
+.gp-tiles{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
+.gp-tile{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border:1px solid var(--ln);border-radius:18px;background:var(--sf);color:var(--tx);font:600 12px var(--font);cursor:pointer}
+.rm-co .gp-tile i{color:var(--gr)}.rm-co .gp-tile svg{width:24px;height:24px}
+.rm-co .gp-title{font-size:14px;color:var(--mu);margin:24px 6px 10px}
+.rm-co .gp-list{background:var(--sf);border:1px solid var(--ln);border-radius:18px;padding:6px 14px}
+.gp-leave{width:100%;min-height:50px;margin-top:20px;border:1px solid var(--ln);border-radius:16px;background:var(--sf);color:#e0736a;font:700 14px var(--font);cursor:pointer}
+.rm-co .co-sheet.inv h3{margin:2px 4px 6px;font-size:16px}
+.inv-pill{display:flex;align-items:center;gap:4px;background:var(--sf2);border-radius:999px;padding:4px 4px 4px 4px;padding-left:16px;color:var(--mu)}
+.rm-co .inv-pill input{flex:1;min-width:0;border:0;outline:0;background:none;color:var(--tx);font:600 16px var(--font);padding:8px 0}
+.inv-pill button{border:0;border-radius:999px;min-height:40px;padding:0 20px;background:var(--gr);color:#fff;font:700 13px var(--font);cursor:pointer}
+.inv-acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}.rm-co .inv-link{overflow-wrap:anywhere}
+.rm-co .co-sheetwrap>.co-sheet.inv{grid-template-columns:minmax(0,1fr)}.rm-co .inv-pill input{width:0}
+.gp-photo{position:relative;border:0;background:none;padding:0;cursor:pointer}
+.gp-photo>i{position:absolute;bottom:0;inset-inline-end:0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--gr);color:#fff;border:3px solid var(--bg)}
+.rm-co .gp-photo>i svg{width:16px;height:16px}
+
+/* أجزاء الختمة */
+.rm-co .kj{background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:14px;margin-bottom:10px}.rm-co .kj.done{border-color:var(--gr)}
+.kj-top{display:flex;align-items:center;gap:12px}.kj-top>div{flex:1;min-width:0}.rm-co .kj h3{margin:0;font-size:16px}.kj-top span{font-size:12px;color:var(--mu)}
+.kj-num{width:46px;height:46px;flex:none;border-radius:14px;display:grid;place-items:center;background:var(--sf2);color:var(--gr);font-size:18px}
+.kj-read{border:0;border-radius:999px;min-height:40px;padding:0 20px;background:var(--gr);color:#fff;font:700 14px var(--font);cursor:pointer}
+.kj-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--sf2);border-radius:14px;padding:4px;margin-top:12px}
+.kj-seg button{border:0;border-radius:11px;min-height:38px;background:none;color:var(--mu);font:600 12px var(--font);cursor:pointer}.kj-seg button[aria-pressed=true]{background:var(--gr);color:#fff}
+.kj-help{width:100%;min-height:36px;border:0;background:none;color:var(--mu);font:600 12px var(--font);margin-top:6px;cursor:pointer}
+.kj-hrow{display:flex;align-items:center;gap:8px;padding:8px 0}.kj-hrow b{flex:1}
+/* شريط المثبّت كبسولة طايرة فوق المحادثة، من غير ما ياخد مساحة تحت الشريط العلوي */
+body.co-chat-page #co-root{position:relative}
+.co-chat-page .co-pinbar{position:absolute;z-index:6;top:calc(var(--safe-top,0px) + 74px);left:16px;right:16px;width:auto;height:38px;box-sizing:border-box;border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);border-radius:19px;padding:0 14px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.co-chat-page .co-pinbar span{flex:1;min-width:0;text-align:start}
+.co-chview .co-pinbar{display:flex;align-items:center;gap:8px;position:absolute;z-index:6;top:calc(var(--safe-top,0px) + 72px);left:16px;right:16px;width:auto;height:38px;box-sizing:border-box;border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);border-radius:19px;padding:0 14px;box-shadow:0 6px 18px rgba(0,0,0,.18);background:var(--sf);overflow:hidden}
+.co-chview .co-pinbar span{flex:1;min-width:0;text-align:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.co-chview .co-pinbar~main{padding-top:calc(130px + var(--safe-top,0px))}
+.co-chat-page .co-pinbar+.co-chat{padding-top:calc(var(--safe-top,0px) + 122px)}
+/* إيموجي جوجل (Noto Color Emoji): نسخة مصغرة فيها إيموجي اللوحة بس */
+
+.co-emoji-b{font-family:var(--font),"RafiqEmoji",sans-serif}
+.co-chat .co-msg .co-card p,.co-chat .co-msg .co-card p.sp-q,.co-chat-page #co-compose #co-draft{font-family:var(--font),"RafiqEmoji",sans-serif}
+/* السحب للرد */
+.co-chat-page .co-msg,.co-chat-page .co-msg *{touch-action:pan-y}
+.co-chat-page .co-msg img{-webkit-user-drag:none}
+.co-chat-page .co-chat{overflow-x:hidden}
+/* شريط الرد طاير فوق خانة الكتابة من غير مستطيل تحته */
+.co-chat-page .co-chat+.co-replybar{position:relative;z-index:6;flex:none;margin:calc(-132px - env(safe-area-inset-bottom,0px)) 12px 2px;border-radius:18px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.co-chat-page .co-chat:has(+.co-replybar){padding-bottom:144px}
+.co-chat-page .co-replybar+#co-compose{position:relative;z-index:6}
+/* شريط التفاعلات: الخمسة وبعدهم إيموجي لوحة الكتابة، بالسحب يمين وشمال */
+.co-msgmenu .co-mrx{width:auto;max-width:min(330px,calc(100vw - 16px));overflow-x:auto;scrollbar-width:none;overscroll-behavior:contain;touch-action:pan-x}
+.co-msgmenu .co-mrx::-webkit-scrollbar{display:none}
+.co-msgmenu .co-mrx button{flex:none;touch-action:pan-x;font-family:var(--font),"RafiqEmoji",sans-serif}
+.co-chat .co-msg .co-rx{font-family:var(--font),"RafiqEmoji",sans-serif}
+/* المستطيل حوالين الرسالة الجديدة: كلاس co-in بتاع خانات الإدخال كان بينطبق عليها */
+.co-chat .co-msg.co-in{background:transparent;border:0;border-radius:0;padding:0}
+/* فقاعة الرسالة الصوتية */
+.co-chat-page .co-msg .co-card.co-k-voice{background:var(--sf);border:1px solid var(--ln);border-radius:22px;padding:8px 10px 6px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.co-chat-page .co-msg.mine .co-card.co-k-voice{background:var(--gr);border-color:transparent}
+.co-chat-page .co-msg.mine .co-card.co-k-voice .co-msgtime{color:rgba(255,255,255,.85)!important}
+.co-vp{display:flex;align-items:center;gap:9px;width:min(250px,62vw);--vc:var(--gr);--vb:#fff}
+.co-msg.mine .co-vp{--vc:#fff;--vb:var(--gr)}
+.co-vp button{border:0;padding:0;cursor:pointer;background:none;font-family:var(--font),"RafiqEmoji"}
+.co-vp .co-vplay{width:42px;height:42px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--vc);color:var(--vb)}
+.co-vp .co-vplay svg{width:22px;height:22px;fill:currentColor;stroke:none}
+.co-vp .s,.co-vp.playing .p{display:none}
+.co-vp.playing .s{display:block}
+.co-vmid{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.co-vp .co-vwave{display:flex;align-items:center;justify-content:space-between;height:28px;width:100%}
+.co-vwave i{display:block;width:2.5px;min-height:4px;border-radius:3px;background:var(--vc);opacity:.35}
+.co-vwave i.on{opacity:1}
+.co-vtime{font:600 11px var(--font);color:var(--vc);text-align:left}
+.co-vp .co-vrate{flex:none;min-width:34px;height:24px;border-radius:12px;font-size:11px;font-weight:700;color:var(--vc);background:color-mix(in srgb,var(--vc) 16%,transparent)}
+
+.co-chat-page .co-msg .co-card.co-k-voice,.co-chat-page .co-msg.mine .co-card.co-k-voice{padding:8px 10px 7px}
+.co-chat-page .co-msg.mine .co-card.co-k-voice:not(.co-capt) span.co-msgtime{color:rgba(255,255,255,.85)!important}
+
+/* stories v2 */
+.co-stbody{touch-action:none;user-select:none;-webkit-user-select:none;margin-top:0;border-radius:14px;background:#000}
+.co-stblur{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);object-fit:cover;filter:blur(28px) brightness(.55)}
+.co-stimg{position:relative;width:100%;height:100%;-webkit-touch-callout:none;pointer-events:none}
+.co-stcap{z-index:1;background:#0009;text-align:center;font-size:16px;line-height:1.6;pointer-events:none}
+.co-stzone{z-index:2}.co-stnext{width:68%}.co-stprev{width:32%}
+.co-stwrap.hold .co-stbars i.run{animation-play-state:paused}
+.co-stwrap .co-sthead,.co-stwrap .co-stfoot,.co-stcap{transition:opacity .2s .2s}
+.co-stwrap.hold .co-sthead,.co-stwrap.hold .co-stfoot,.co-stwrap.hold .co-stcap{opacity:0}
+.co-heart.on{animation:co-pop .35s}@keyframes co-pop{50%{transform:scale(1.4)}}
+.rm-co .co-sp2,.co-sp2{display:flex;flex-direction:column;gap:10px;background:#000;color:#fff;padding:calc(10px + var(--safe-top,0px)) 12px calc(12px + var(--safe-bottom,0px))}
+.co-sptop,.co-spfoot{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.co-sp2 .co-spround{width:40px;height:40px;border-radius:50%;border:0;background:#ffffff1f;color:#fff;display:grid;place-items:center;padding:0}
+.co-sp2 span.co-spround{visibility:hidden}.co-spround svg{width:20px;height:20px}
+.co-sp2 .co-spmode{display:flex;background:#ffffff1a;border-radius:20px;padding:3px}
+.co-sp2 .co-spmode button{border:0;border-radius:18px;padding:7px 20px;background:none;color:#fff;font:700 13px var(--font)}
+.co-sp2 .co-spmode button.on{background:#fff;color:#000}
+.co-spstage{flex:1;min-height:0;border-radius:18px;overflow:hidden;background:#151918;display:grid;place-items:center}
+.co-spstage>img{width:100%;height:100%;object-fit:contain;min-height:0}
+.co-sp2 .co-spstage textarea{width:90%;background:none;border:0;outline:0;resize:none;text-align:center;color:#fff;font:700 24px/1.7 var(--font)}
+.co-spstage textarea::placeholder{color:#fff9}
+.co-sprow{display:flex;gap:10px;overflow-x:auto;justify-content:safe center;flex:none;padding:3px}
+.co-sp2 .co-spdot{width:34px;height:34px;flex:none;border-radius:50%;border:2px solid #ffffff55}.co-sp2 .co-spdot.on{border:3px solid #fff;transform:scale(1.12)}
+.co-sp2 .co-spfx{flex:none;border:0;background:none;color:#fff9;padding:0;font:600 11px var(--font);display:grid;gap:4px;justify-items:center}
+.co-spfx img{width:52px;height:52px;object-fit:cover;border-radius:12px;border:2px solid transparent}
+.co-sp2 .co-spfx.on{color:#fff}.co-spfx.on img{border-color:#fff}
+.co-sp2 .co-spcapbar textarea{width:100%;box-sizing:border-box;background:#ffffff1a;border:0;border-radius:22px;padding:11px 16px;color:#fff;font:400 14px var(--font);resize:none}
+.co-spfoot .co-edchip,.co-spfoot .co-edgo{position:static;margin:0}
+
+.co-up{display:flex;justify-content:flex-end;direction:ltr;margin:6px 0}
+.co-upbox{width:min(70%,260px);direction:rtl;background:var(--sf);color:var(--tx);border-radius:16px;padding:6px;border:1px solid var(--ln)}
+.co-upbox img,.co-upbox video{display:block;width:100%;max-height:260px;object-fit:cover;border-radius:12px;opacity:.65}
+.co-upbox p{margin:6px}.co-uprow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:6px;font-size:12px}.co-uprow.err{color:#d9443f}
+.co-spin{width:14px;height:14px;border-radius:50%;border:2px solid var(--gr);border-top-color:transparent;animation:co-turn .8s linear infinite}@keyframes co-turn{to{transform:rotate(360deg)}}
+.rm-co .co-hold,.co-hold{display:grid;justify-items:center;gap:4px;width:220px;max-width:100%;padding:28px 10px;border:1px dashed var(--ln);border-radius:12px;background:#8882;color:inherit;font:inherit}
+.co-hold span{font-size:22px}
+.co-dlrows{padding:4px 14px}.co-dlrows .co-opt{display:flex;justify-content:space-between;align-items:center;padding:10px 0}
+
+.co-vd{position:relative;display:block;width:240px;max-width:100%;aspect-ratio:4/5;padding:0;border:0;border-radius:12px;overflow:hidden;background:#000;color:#fff}
+.co-vd video{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.co-vdplay{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:#0009;display:grid;place-items:center}.co-vdplay svg{width:28px;height:28px}
+.co-vdmeta{position:absolute;bottom:6px;left:6px;background:#0009;border-radius:8px;padding:2px 7px;font:600 11px var(--font)}
+.co-vdfull{position:fixed;inset:0;z-index:400;background:#000;color:#fff}.co-vdfull video{width:100%;height:100%;object-fit:contain}
+.co-vdfull button{background:#ffffff26;border:0;color:#fff;width:42px;height:42px;flex:none;border-radius:50%;display:grid;place-items:center;padding:0}.co-vdfull svg{width:22px;height:22px}
+.co-vdfull .x{position:absolute;top:calc(12px + var(--safe-top,0px));left:12px}
+.co-vdfull .bar{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:10px;padding:14px 14px calc(16px + var(--safe-bottom,0px));background:linear-gradient(transparent,#000c);font:600 12px var(--font)}
+.co-vdfull input{flex:1;min-width:0;accent-color:#2bbf85}
+.co-delwrap{position:fixed;inset:0;z-index:410;background:#0009;display:grid;place-items:center;padding:24px}
+.co-delbox{width:min(100%,320px);background:var(--sf);color:var(--tx);border-radius:22px;padding:18px;display:grid;gap:4px}.co-delbox b{font-size:16px;margin-bottom:8px}
+.co-delbox button{border:0;background:none;color:var(--gr);font:700 15px var(--font);padding:12px;text-align:start}.co-delbox button.red{color:#e0453f}
+
+.co-delbox p{margin:0 0 10px;font:600 15px/1.7 var(--font);white-space:pre-line}
+
+/* حواف ناعمة وتمرير أخف */
+.co-vd{border-radius:22px;isolation:isolate;transform:translateZ(0)}.co-vd video{border-radius:inherit}
+.co-vdplay{background:#0007;border:1.5px solid #fff6}.co-vdmeta{border-radius:20px;bottom:10px;left:10px;padding:3px 9px}
+.co-upbox video,.co-upbox img{border-radius:18px}.co-upbox{border-radius:22px}
+body.co-chat-page *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.co-chatlog,#co-chatlog{overscroll-behavior:contain}
+
+.co-chat-page #co-compose .co-mic{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.co-holdbar{position:fixed;z-index:90;left:70px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:10px;padding:14px 16px;border-radius:26px;background:var(--sf);color:var(--tx);border:1px solid var(--ln);pointer-events:none;font:600 13px var(--font)}
+.co-holdbar i{width:10px;height:10px;border-radius:50%;background:#e5484d;flex:none}.co-holdbar span{font-size:11px;opacity:.7}
+.co-upq{border-inline-start:3px solid var(--gr);padding:2px 8px;margin:4px;font-size:12px;display:grid}.co-upq span{opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* خلفية المحادثة المختارة */
+.co-chat-page .co-chat[style*="--bn"]{background-image:linear-gradient(rgba(0,0,0,.12),rgba(0,0,0,.12)),var(--bn)!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
+
+.co-chat .co-msg .co-quote b{color:var(--nc,var(--gr))}
+.co-chat .co-msg.mine .co-quote b{color:color-mix(in srgb,var(--nc,#fff) 30%,#fff)}
+.co-tick{display:flex;justify-content:flex-end;direction:ltr;margin-top:2px;height:12px;color:#ffffffb0}
+.co-tick svg{width:18px!important;height:12px!important}.co-tick.all{color:#53d8ff}
+
+.co-verified{width:.9em;height:.9em;vertical-align:middle;margin-inline-start:.2em;display:inline-block}
+.co-chrow{display:flex;gap:12px;align-items:center;width:100%;text-align:start;font:inherit;color:var(--tx)}.co-chrow span{display:grid;min-width:0}.co-chrow small{opacity:.65;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.co-chav{width:44px;height:44px;flex:none;border-radius:50%;object-fit:cover;display:grid;place-items:center;background:var(--gr);color:#fff;font-size:22px}
+.co-chview{position:fixed;inset:0;z-index:380;background:var(--bg);color:var(--tx);font-family:var(--font),"RafiqEmoji"}
+.co-chview header,.co-chview footer{position:absolute;z-index:2;left:12px;right:12px;background:var(--sf);border:1px solid var(--ln);box-shadow:0 8px 24px #0003;border-radius:28px}
+.co-chview header{top:calc(10px + var(--safe-top,0px));display:flex;gap:10px;align-items:center;padding:7px 8px}.co-chview header span:not(.co-chav){display:grid;flex:1;min-width:0}
+.co-chview footer{bottom:calc(12px + var(--safe-bottom,0px));padding:7px}
+.co-chview footer.read{display:flex;gap:10px;align-items:center;justify-content:center;padding:14px 16px;font-size:12px;line-height:1.6}
+.co-chview footer.write>div{display:flex;gap:6px;align-items:center}.co-chview .extra{padding:0 4px 7px;font-size:12px}.co-chview .extra span{flex:1}.co-chview .extra img{width:48px;height:48px;object-fit:cover;border-radius:12px}
+.co-chview main{position:absolute;inset:0;overflow:auto;padding:calc(86px + var(--safe-top,0px)) 14px calc(140px + var(--safe-bottom,0px))}
+.co-chview article,.co-chview .about{position:relative;background:var(--sf);border:1px solid var(--ln);border-radius:20px;padding:12px;margin:0 0 10px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere}.co-chview article p{margin:0}.co-chview article img{display:block;width:100%;max-height:320px;object-fit:cover;border-radius:14px;margin-bottom:6px}
+.co-chview article .chpbtn{display:block;width:100%;height:auto;padding:0;border:0;background:none;cursor:pointer}.co-chview small{opacity:.6;font-size:11px;flex:1}
+.co-chview article>div{display:flex;gap:6px;align-items:center}
+.co-chview button{width:40px;height:40px;flex:none;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:color-mix(in srgb,var(--gr) 12%,transparent);color:var(--gr)}
+.co-chview button.go{background:var(--gr);color:#fff}.co-chview button.red{color:#e0453f;background:#e0453f1f}.co-chview svg{width:20px;height:20px;flex:none}.co-chview article button{width:34px;height:34px}
+.co-chview textarea{border:0!important;background:transparent!important;resize:none;outline:0}
+.co-chview textarea,.co-delbox input,.co-delbox textarea{flex:1;min-width:0;border:1px solid var(--ln);border-radius:16px;padding:10px;background:var(--bg);color:var(--tx);font:400 14px var(--font)}
+
+.co-tick{justify-content:flex-start}
+
+.co-chview header{background:none;border:0;box-shadow:none;padding:0;gap:5px}
+.co-chview header button{width:46px;height:46px;background:var(--sf);border:1px solid var(--ln);box-shadow:0 8px 22px #0003}
+.co-chview header button.pic{overflow:hidden;padding:0}.co-chview header .co-chav{width:100%;height:100%}
+.co-chview header span:not(.co-chav){justify-items:center;text-align:center;text-shadow:0 0 8px var(--bg),0 0 8px var(--bg)}
+.co-chview main{background-size:cover;background-position:center}
+
+/* زر الصورة في الملف الشخصي: يفتح القصة بدون شكل الزر الافتراضي */
+.co-avbtn{background:none;border:0;padding:0;margin:0;display:block;line-height:0;color:inherit;font:inherit;cursor:pointer}
+.co-av.co-hasstory-seen{box-shadow:0 0 0 2.5px var(--mu)}
+.co-prof .co-avwrap .co-av.co-hasstory-seen{box-shadow:0 0 0 3px var(--mu)}
+
+/* ===== معلومات القناة: نافذة فوق القناة ===== */
+.co-chinfo{position:fixed;inset:0;z-index:390;background:var(--bg);color:var(--tx);overflow:auto;-webkit-overflow-scrolling:touch;padding:calc(14px + var(--safe-top,0px)) 16px calc(28px + var(--safe-bottom,0px))}
+.co-chinfo .co-ihead{margin-bottom:12px}
+.co-chinfo .co-ipic{border:0}
+.co-chinfo .co-inv .co-av{width:52px;height:52px;font-size:20px}
+.co-chinfo .co-inv .co-actions .co-b{flex:1;min-width:0}
+
+/* ===== ستوري القناة ===== */
+.co-chstory{position:fixed;left:0;right:0;bottom:0;top:calc(54px + var(--safe-top,0px));z-index:395;background:#0d1a15;display:flex;flex-direction:column;border-radius:18px 18px 0 0}
+.co-chstory .co-stwrap{flex:1;padding-top:10px}
+.co-chview header button.pic.chring{box-shadow:0 0 0 3px var(--gr),0 8px 22px #0003}
+.co-chrow.chring .co-chav{box-shadow:0 0 0 3px var(--gr)}
+
+/* Delivery ticks sit next to the time, on the same line. */
+.co-chat-page .co-msg .co-msgtime .co-tick{display:inline-flex;align-items:center;justify-content:center;height:11px;margin:0;margin-inline-start:4px;vertical-align:-1px;flex:none}
+.co-chat-page .co-msg .co-msgtime .co-tick svg{width:16px!important;height:11px!important}
+.co-chat-page .co-msg .co-msgtime .co-tick svg *{stroke-width:2.4}
+.co-chat-page .co-msg .co-msgtime{font-size:10.5px;letter-spacing:.2px}
+.co-mread{padding:2px 14px 7px;font-size:11px;color:var(--mu);direction:rtl;text-align:start}
+.co-chat .co-msg.mine .co-msgtime .co-tick{color:#ffffffd2}
+.co-chat .co-msg.mine .co-msgtime .co-tick.all{color:#37b6f0}
+
+/* His call: only the group name and the line under it sit in a capsule; the rest of the bar stays clear. */
+.co-chat-page .co-chathead .co-chatwho .co-flex{
+  background:var(--sf);
+  border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);
+  box-shadow:0 6px 18px rgba(0,0,0,.16);
+  border-radius:22px;
+  padding:3px 12px;
+  width:max-content;
+  min-width:0;
+  max-width:100%;
+  overflow:hidden;
+  position:relative;
+  z-index:1;
+}
+.co-chat-page .co-chathead .co-chatwho .co-flex .co-meta{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* His reference: the sent bubble is a deeper green than the app green. */
+.co-chat .co-msg.mine .co-card{background:#134d37}
+.co-chat .co-msg.mine .co-card.co-k-photo,.co-chat .co-msg.mine .co-card.co-k-video,.co-chat .co-msg.mine .co-card.co-k-voice{background:#134d37}
+.co-sheet .co-row.co-item .co-flex{align-items:flex-start;text-align:start}
+.co-sheet .co-row.co-item .co-flex .co-meta{opacity:.75}
+
+/* Each person's colour: the quote bar and the name inside it carry that person's colour. */
+.co-chat .co-msg .co-quote{border-inline-start-color:var(--nc,var(--gr))}
+.co-chat .co-msg.mine .co-quote{border-inline-start-color:color-mix(in srgb,var(--nc,#fff) 62%,#fff)}
+.co-chat .co-msg.mine .co-quote b{color:color-mix(in srgb,var(--nc,#fff) 55%,#fff)}
+/* Readers: a small floating panel like the message menu, not a bottom sheet. */
+.co-readers{min-width:196px;max-width:280px;padding:8px 6px;background:var(--sf);border:1px solid var(--ln);border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.24)}
+.co-readers .co-rdhead{display:block;font:700 12px var(--font);color:var(--mu);padding:2px 10px 6px}
+.co-readers .co-rdrow{display:flex;align-items:center;gap:8px;padding:4px 10px}
+.co-readers .co-rdrow .co-flex{min-width:0;text-align:start}
+.co-readers .co-rdrow b{display:block;font:700 12px var(--font);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.co-readers .co-rdrow span{display:block;font:500 11px var(--font);color:var(--mu)}
+.co-readers .co-rdrow .co-av{width:28px;height:28px;flex:none}
+.co-readers .co-rdnone{margin:0;padding:4px 10px 8px}
+.co-chat .co-msg.mine .co-msgtime .co-tick{color:#ffffff7a}
+
+/* His ask: the channel header name sits in the same capsule as the group chat header. */
+.co-chview header>span:not(.co-chav){flex:0 1 auto;background:var(--sf);border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);box-shadow:0 6px 18px rgba(0,0,0,.16);border-radius:22px;padding:3px 14px;min-width:0;max-width:100%;overflow:hidden;text-shadow:none}
+.co-chview header>span:not(.co-chav) b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.co-chview header>span:not(.co-chav) small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+
+/* ===== مكتبة الملصقات ===== */
+.co-stksheet{gap:10px}
+.co-stktabs{display:flex;gap:6px;overflow:auto;scrollbar-width:none;padding:2px 0}
+.co-stktabs::-webkit-scrollbar{display:none}
+.co-stktab{flex:0 0 auto;border:1px solid var(--ln);background:var(--sf2);color:var(--tx);border-radius:999px;padding:6px 12px;font:600 12.5px var(--font);cursor:pointer}
+.co-stktab.on{background:var(--gr);border-color:var(--gr);color:#fff}
+.co-stknew{color:var(--gr);border-style:dashed}
+.co-stkgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-height:44vh;overflow:auto;padding:2px}
+.co-stkgrid>p{grid-column:1/-1}
+.co-stk{padding:6px;border:1px solid var(--ln);border-radius:14px;background:var(--sf);cursor:pointer;display:grid;place-items:center;min-height:0}
+.co-stk img{width:100%;aspect-ratio:1;object-fit:contain;display:block}
+.co-stk:active{transform:scale(.96)}
+
+/* media-only messages (sticker / photo without a caption): the picture shows whole and the time + ticks
+   sit in their own small green capsule over it, like the reference */
+.co-chat-page .co-card.co-mediaonly{padding:0;border:0;background:transparent;box-shadow:none;position:relative;overflow:visible;min-width:0}
+.co-chat-page .co-msg.mine .co-card.co-mediaonly{background:transparent;border:0;box-shadow:none}
+.co-chat-page .co-mediaonly .co-mstick{margin:0}
+.co-chat-page .co-mediaonly .co-mstick img{width:160px;height:160px;object-fit:contain;display:block}
+.co-chat-page .co-mediaonly .co-mpic{margin:0}
+.co-chat-page .co-mediaonly .co-mpic img{border-radius:16px}
+.co-chat-page .co-mediaonly .co-mpic figcaption{display:none}
+.co-chat-page .co-mcap{position:absolute;bottom:6px;inset-inline-start:6px;z-index:2;display:inline-flex;align-items:center;gap:5px;
+  background:rgba(20,80,58,.92);color:#fff;border-radius:999px;padding:2px 8px;font-size:10px;line-height:1.5;
+  box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.co-chat-page .co-mcap .co-tick{color:#ffffffd2}
+.co-chat-page .co-mcap .co-tick.all{color:#53d8ff}
+.co-chat-page .co-more-media{position:absolute;top:4px;inset-inline-end:4px;z-index:2;min-height:20px;padding:0 6px;
+  border-radius:999px;background:rgba(0,0,0,.34);color:#fff;line-height:1;font-size:13px}
+
+/* channel header: the photo and the name share one capsule, the bell sits at the far left */
+.co-chview .co-chcap{display:flex;align-items:center;gap:4px;flex:1;min-width:0;padding:4px 5px 4px 5px;
+  border:1px solid var(--ln);border-radius:999px;background:color-mix(in srgb,var(--gr) 9%,var(--sf2));
+  color:var(--tx);font-family:inherit;text-align:start;cursor:pointer}
+.co-chview .co-chcap span{display:grid;min-width:0;flex:1;text-align:center;justify-items:stretch;line-height:1.25}
+.co-chview .co-chcap b{display:flex;align-items:center;justify-content:flex-start;gap:6px;min-width:0;overflow:visible;white-space:nowrap}
+.co-chcap .co-chnm{max-width:calc(100% - 22px);white-space:nowrap}
+.co-chview .co-chcap .co-chav{width:38px;height:38px;flex:none}
+.co-chview header>.co-icon:last-child{margin-inline-start:2px}
+.co-tick.wait{opacity:.55}
+.co-tick.fail{color:#c0392b;opacity:.95}
+.co-msg.co-pending .co-card{opacity:.92}
+.co-unread{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:10px;background:var(--g);color:#fff;font-size:11px;font-weight:700;padding:0 6px;margin-inline-start:6px}
+.co-mention{color:var(--g);font-weight:700}
+.co-callwrap{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;overflow:hidden;background:#0b0f10}
+.co-callbg{position:absolute;inset:-60px;background-size:cover;background-position:center;filter:blur(46px) saturate(115%) brightness(.7);transform:scale(1.25)}
+.co-callshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.42),rgba(0,0,0,.62))}
+.co-callcard{position:relative;z-index:2;display:grid;justify-items:center;width:100%;max-width:360px;padding:28px 24px 34px;color:#fff;text-align:center}
+.co-callav{width:124px;height:124px;border-radius:50%;overflow:hidden;box-shadow:0 8px 26px rgba(0,0,0,.35)}
+.co-callav .co-av{width:100%;height:100%;font-size:40px;border-radius:50%}
+.co-callav .co-av img{width:100%;height:100%;object-fit:cover}
+.co-callpulse{animation:coCallBreathe 2.4s ease-in-out infinite}
+@keyframes coCallBreathe{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+.co-callname{font-size:30px;font-weight:600;color:#fff;margin-top:26px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;letter-spacing:.2px}
+.co-callsub{font-size:15px;color:rgba(235,235,245,.7);margin-top:8px}
+.co-calltime{font-size:16px;color:rgba(235,235,245,.85);margin-top:10px;font-variant-numeric:tabular-nums;letter-spacing:.6px}
+.co-calldots{opacity:.35}
+.co-callact{display:flex;justify-content:center;gap:34px;margin-top:56px;width:100%}
+.co-callcell{display:grid;justify-items:center;gap:9px}
+.co-callbtn{width:72px;height:72px;border-radius:50%;border:1px solid rgba(255,255,255,.14);display:grid;place-items:center;cursor:pointer;color:#fff;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.34),inset 0 -1px 0 rgba(0,0,0,.10),0 10px 22px rgba(0,0,0,.26);transition:transform .12s,background .15s}
+.co-callbtn:active{transform:scale(.93)}
+.co-callbtn svg{width:30px;height:30px}
+.co-callbtn.no{background:linear-gradient(180deg,#ff6157,#e02b21);box-shadow:inset 0 1px 0 rgba(255,255,255,.38),0 10px 22px rgba(224,43,33,.30)}
+.co-callbtn.ok{background:linear-gradient(180deg,#4cd964,#25a244);box-shadow:inset 0 1px 0 rgba(255,255,255,.38),0 10px 22px rgba(37,162,68,.30)}
+.co-callbtn.on{background:linear-gradient(180deg,#fff,#e9e9ee);color:#111;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 10px 22px rgba(0,0,0,.24)}
+.co-calllb{font-size:11px;color:rgba(235,235,245,.85);white-space:nowrap;max-width:80px;overflow:hidden;text-overflow:ellipsis;line-height:1.2}
+.co-ownbadge{width:.72em;height:.72em;border-radius:.22em;object-fit:cover;vertical-align:-.1em;margin-inline-start:.18em;box-shadow:0 1px 2px rgba(0,0,0,.14)}
+
+/* النبذة: سطرين كحد أقصى مع نقط في الآخر، زي تطبيقات التواصل */
+.co-prof .co-bio{margin:6px 0 0;max-width:min(34ch,100%);font-size:13.5px;line-height:1.65;color:var(--tx);opacity:.86;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;text-wrap:pretty}
+.co-prof .co-bio:empty{display:none}
+.rm-co .pf-bio .pf-row{padding-bottom:9px}
+.rm-co .pf-bio .pf-in{align-items:stretch}
+.rm-co .pf-ta{flex:1;min-width:0;width:100%;border:0;outline:0;background:none;padding:2px 0;color:var(--tx);font:600 16px/1.55 var(--font);resize:none;min-height:44px;max-height:96px;overflow:auto;text-align:start}
+.rm-co .pf-ta::placeholder{color:var(--mu);font-weight:500}
+.rm-co .pf-count{display:block;text-align:end;font-size:11.5px;color:var(--mu);padding:0 16px 4px;font-variant-numeric:tabular-nums}
+.rm-co .pf-count.full{color:#c45f58}
+
+/* خلفية محادثة القناة: صورة مع تعتيم خفيف، وترجع للخلفية العادية لو الصورة مش موجودة */
+.co-chview main.chwall-wait{background-image:none}
+.co-chview main.chwall-on{background-image:linear-gradient(color-mix(in srgb,var(--bg) 84%,transparent),color-mix(in srgb,var(--bg) 84%,transparent)),var(--chwall);background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:scroll}
+.co-chview main.chwall-on article,.co-chview main.chwall-on .about{background:color-mix(in srgb,var(--sf) 92%,transparent);border-color:color-mix(in srgb,var(--ln) 75%,transparent);box-shadow:0 2px 10px #0000000d}
+
+/* ===== شريط ستوري القناة ===== */
+.co-chview .chstrip{display:flex;align-items:center;gap:8px;margin:0 0 10px;padding:2px 2px 4px;overflow-x:auto;scrollbar-width:none}
+.co-chview .chstrip::-webkit-scrollbar{display:none}
+.co-chview .chst{width:54px;height:54px;flex:none;padding:0;border-radius:50%;overflow:hidden;background:var(--sf2);border:2px solid var(--gr);box-shadow:0 2px 8px #0000001f}
+.co-chview .chst img{width:100%;height:100%;object-fit:cover;display:block}
+.co-chview .chst.fresh{border-color:var(--co-gold);box-shadow:0 0 0 2px color-mix(in srgb,var(--co-gold) 35%,transparent)}
+.co-chview .chst-add{display:grid;place-items:center;border-style:dashed;border-color:color-mix(in srgb,var(--gr) 55%,transparent);color:var(--gr);background:color-mix(in srgb,var(--gr) 10%,var(--sf))}
+.co-chview .chstrip-lb{font-size:11.5px;color:var(--mu);white-space:nowrap;padding-inline-start:2px}
+
+/* ===== عداد المشاهدات وقائمة من شاهد ===== */
+.co-chview .chvw{display:inline-flex!important;align-items:center;gap:4px;width:auto!important;height:30px!important;padding:0 9px!important;border-radius:999px!important;background:color-mix(in srgb,var(--gr) 10%,transparent)!important;color:var(--mu)!important;font:700 12px var(--font);margin-inline-start:auto}
+.co-chview .chvw svg{width:15px!important;height:15px!important}
+.co-chview .co-chshade{position:absolute;inset:0;z-index:70;background:rgba(0,0,0,.26)}
+.co-chview .co-chfloat{position:absolute;z-index:71;width:max-content;min-width:168px;max-width:min(238px,calc(100vw - 16px));max-height:60vh;overflow:auto;display:flex;flex-direction:column;gap:1px;padding:5px;background:var(--sf);border:1px solid var(--ln);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.26)}
+.co-chview article.co-sel{outline:2px solid color-mix(in srgb,var(--gr) 45%,transparent);outline-offset:1px}
+.co-chview article{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.co-chviews{position:absolute;inset:auto 10px 10px;z-index:75;max-height:66vh;display:flex;flex-direction:column;background:var(--sf);border:1px solid var(--ln);border-radius:24px;box-shadow:0 -8px 30px #0003;overflow:hidden}
+.co-cvs-head{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-bottom:1px solid var(--ln)}
+.co-cvs-head b{font-size:14px}
+.co-cvs-head button{width:34px!important;height:34px!important}
+.co-cvs-body{overflow:auto;padding:10px 14px 16px}
+.co-cvs-n{font-size:12.5px;color:var(--mu);margin:0 0 8px}
+.co-cvs-row{display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid var(--ln)}
+.co-cvs-row:last-child{border-bottom:0}
+.co-cvs-row b{display:block;font-size:13.5px}
+.co-cvs-row small{opacity:.6;font-size:11px;flex:none}
+
+/* ===== شاشة نشر الستوري ===== */
+.co-stcompose{position:fixed;inset:0;z-index:12000;overflow:hidden;background:#0b1410;font-family:var(--font),"RafiqEmoji"}
+.stc-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stc-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,0) 26%,rgba(0,0,0,0) 52%,rgba(0,0,0,.72))}
+.stc-head{position:absolute;top:calc(10px + var(--safe-top,0px));left:10px;right:10px;display:flex;align-items:center;gap:10px;color:#fff}
+.stc-head b{flex:1;text-align:center;font-size:14.5px;text-shadow:0 1px 6px #0006}
+.stc-ib{width:40px;height:40px;flex:none;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.42);color:#fff;backdrop-filter:blur(6px)}
+.stc-ib svg{width:20px;height:20px}
+.stc-foot{position:absolute;left:10px;right:10px;bottom:calc(12px + var(--safe-bottom,0px));display:flex;align-items:flex-end;gap:8px}
+.stc-cap{flex:1;min-width:0;background:rgba(18,26,22,.72);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:8px 12px;backdrop-filter:blur(10px)}
+.stc-cap textarea{width:100%;min-height:26px;max-height:92px;border:0;outline:0;resize:none;background:none;color:#fff;font:500 14px/1.5 var(--font);padding:0}
+.stc-cap textarea::placeholder{color:rgba(255,255,255,.62)}
+.stc-count{display:block;text-align:end;font-size:10.5px;color:rgba(255,255,255,.55);font-variant-numeric:tabular-nums}
+.stc-count.full{color:#ff9a92}
+.stc-send{display:flex;align-items:center;gap:7px;height:52px;padding:0 18px;flex:none;border:0;border-radius:26px;background:var(--gr);color:#fff;font:700 14px var(--font);box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.stc-send svg{width:19px;height:19px}
+
+/* ===== حركات البروفايل: جزيئات حوالين الصورة + شارة هدية ===== */
+.co-prof .co-avwrap{position:relative}
+.co-prof .co-avwrap.co-fxon{padding:14px}
+.co-prof .co-fxcv{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:0}
+.co-prof .co-avwrap>*:not(.co-fxcv){position:relative;z-index:1}
+.co-prof .co-gift{display:inline-flex;align-items:center;gap:5px;margin-top:6px;padding:3px 10px 3px 7px;border-radius:999px;background:linear-gradient(135deg,color-mix(in srgb,var(--co-gold) 22%,var(--sf)),color-mix(in srgb,var(--co-gold) 8%,var(--sf)));border:1px solid color-mix(in srgb,var(--co-gold) 45%,transparent);color:#8a6a1f;font:700 12.5px var(--font);justify-self:center}
+.co-prof .co-gift svg{width:15px;height:15px}
+.co-prof .co-gift[data-k="star"]{background:linear-gradient(135deg,#fff2cf,#ffe6a8);color:#8a6516}
+.co-prof .co-gift[data-k="heart"]{background:linear-gradient(135deg,#ffe3e6,#ffd0d6);border-color:#f0b8c0;color:#a8394a}
+.co-prof .co-gift[data-k="crown"]{background:linear-gradient(135deg,#f6ecc8,#efd99a);border-color:#dcc07a;color:#7d5f14}
+.co-fxpanel .co-fxrow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:9px 0;border-bottom:1px solid var(--ln)}
+.co-fxpanel .co-fxrow:last-of-type{border-bottom:0}
+.co-fxpanel .co-fxrow>span{font-size:13px;font-weight:600}
+.co-fxpanel .co-fxopts{display:flex;gap:6px;flex-wrap:wrap}
+.co-fxpanel .co-fxopts .co-b{min-height:34px;padding:5px 11px;font-size:12.5px}
+.co-fxpanel .co-fxnum{max-width:110px;text-align:center}
+.rm-co .pf-ta{font-family:var(--font),"Noto Color Emoji","Apple Color Emoji",sans-serif}
+.rm-co .pf-count bdi{unicode-bidi:isolate}
+
+/* ===== هدايا مجسّمة على البروفايل (تصميم أصلي، SVG) ===== */
+.co-prof .co-giftshelf{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 6px 0}
+.co-giftcard{width:72px;display:grid;gap:4px;justify-items:center;padding:9px 4px 7px;border-radius:20px;
+ background:radial-gradient(circle at 50% 16%,#33473d 0%,#16241e 62%,#0c1512 100%);
+ border:1px solid rgba(230,199,124,.34);box-shadow:0 8px 18px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.16)}
+.co-giftcard svg{width:48px;height:48px;display:block;filter:drop-shadow(0 3px 4px rgba(0,0,0,.45))}
+.co-giftcard span{font-size:9.5px;line-height:1.3;color:#efe4c8;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.co-fxpanel .co-fxrow.co-fxcol{display:block}
+.co-fxsel{display:grid;gap:6px;width:100%;margin-top:8px}
+.co-fxg{display:flex;align-items:center;gap:9px;padding:6px 9px;border:1px solid var(--ln);border-radius:14px;background:var(--sf2)}
+.co-fxga svg{width:32px;height:32px;display:block}
+.co-fxg b{flex:1;font-size:13px;font-weight:600}
+.co-fxgbtns{display:flex;gap:4px}
+.co-fxgbtns button{width:28px;height:28px;padding:0;border-radius:9px;border:1px solid var(--ln);background:var(--sf);color:var(--tx);font-size:11px;line-height:1}
+.co-fxgbtns button.del{color:#c45f58}
+.co-fxadd{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.co-fxchip{display:flex;align-items:center;gap:6px;padding:4px 10px 4px 5px;border-radius:999px;border:1px solid var(--ln);background:var(--sf);color:var(--tx);font:600 12px var(--font)}
+.co-fxchip svg{width:24px;height:24px;display:block}
+.co-fxchip[disabled]{opacity:.42}
+
+/* تكبير الهدية عند الضغط */
+.co-giftview{position:fixed;inset:0;z-index:13000;display:grid;place-items:center;background:rgba(6,12,10,.82);backdrop-filter:blur(6px);padding:24px}
+.gv-card{display:grid;justify-items:center;gap:8px;padding:26px 30px 20px;border-radius:30px;
+ background:radial-gradient(circle at 50% 20%,#33473d,#111d18 70%);border:1px solid rgba(230,199,124,.4);
+ box-shadow:0 20px 50px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.18);animation:coFloat .16s ease-out}
+.gv-art svg{width:150px;height:150px;display:block;filter:drop-shadow(0 10px 16px rgba(0,0,0,.5))}
+.gv-card b{font-size:16px;color:#f4ead2}
+.gv-card small{font-size:12.5px;color:#e6c77c;letter-spacing:.5px}
+
+/* ===== لمعة وحركة الهدايا (CSS خفيف، بيقف لما الشريط يخرج من الشاشة) ===== */
+.co-giftcard{position:relative;overflow:hidden;animation:gFloat 3.4s ease-in-out infinite;animation-play-state:paused}
+.co-giftshelf.live .co-giftcard{animation-play-state:running}
+.co-giftcard:nth-child(2n){animation-delay:-1.2s}
+.co-giftcard:nth-child(3n){animation-delay:-2.3s}
+@keyframes gFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.co-giftcard:after{content:'';position:absolute;top:-60%;left:-70%;width:55%;height:220%;pointer-events:none;
+ background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);transform:rotate(18deg) translateX(-120%);animation:gShine 4.8s ease-in-out infinite;animation-play-state:paused}
+.co-giftshelf.live .co-giftcard:after{animation-play-state:running}
+.co-giftcard:nth-child(2n):after{animation-delay:.8s}
+.co-giftcard:nth-child(3n):after{animation-delay:1.6s}
+@keyframes gShine{0%,66%{transform:rotate(18deg) translateX(-120%)}100%{transform:rotate(18deg) translateX(340%)}}
+
+/* ===== هوية القناة: لون + هدايا تحت الاسم ===== */
+.co-chview.ch-tint header .co-chcap{background:linear-gradient(135deg,color-mix(in srgb,var(--chpc) 26%,var(--sf)),var(--sf) 72%);border-color:color-mix(in srgb,var(--chpc) 32%,var(--ln))}
+.co-chview.ch-tint header button{background:linear-gradient(135deg,color-mix(in srgb,var(--chpc) 18%,var(--sf)),var(--sf))}
+.co-chview .co-chshelf{justify-content:flex-start;margin:0 0 10px;gap:7px}
+.co-chview .co-chshelf .co-giftcard{width:64px;padding:7px 3px 6px;border-radius:18px}
+.co-chview .co-chshelf .co-giftcard svg{width:42px;height:42px}
+.co-chview .co-chshelf .co-giftcard span{font-size:9px}
+.co-chinfo .co-giftshelf{justify-content:flex-start;margin:0 0 10px}
+
+/* owner actions in a channel post capsule: hidden until long press */
+.co-chview article button.ownact{display:none}
+.co-chview article.co-sel button.ownact{display:none}
+.co-chview .co-chfloat{display:flex;flex-direction:column;gap:2px;padding:6px}
+.co-chview .co-chfloat .co-mi{width:100%!important;height:auto!important;min-height:44px;border-radius:12px!important;background:transparent!important;color:var(--tx)!important;display:flex!important;align-items:center;justify-content:flex-start;gap:10px;padding:8px 10px!important;white-space:nowrap}
+.co-chview .co-chfloat .co-mi svg{width:20px!important;height:20px!important;flex:none;color:var(--gr)}
+.co-chview .co-chfloat .co-mi span{font:600 13.5px var(--font)}
+.co-chview .co-chfloat .co-mi.red svg{color:#c2453d}
+.co-chview .co-chfloat .co-mi.red span{color:#c2453d}
+
+/* كبسولة القناة: شارة التوثيق مطلقة جنب الاسم فمش بتزحزحه، و«قناة رسمية» على نفس محور الاسم بالظبط */
+.co-chcap .co-chnm{position:relative;display:inline-block;max-width:100%}
+.co-chcap .co-chnm .co-verified{position:absolute;inset-inline-start:100%;margin-inline-start:5px;top:50%;transform:translateY(-50%);width:16px;height:16px;vertical-align:middle}
+
+/* كبسولة التوثيق: علامة قابلة للضغط + بطاقة صغيرة */
+.co-vbtn{display:inline-flex;align-items:center;justify-content:center;width:auto!important;height:auto!important;padding:0!important;border:0!important;background:none!important;line-height:0}
+.co-vbtn .co-verified{width:16px;height:16px;margin:0;vertical-align:middle}
+.co-vpopshade{position:fixed;inset:0;z-index:14000;display:grid;place-items:center;padding:24px;background:rgba(9,18,14,.42);backdrop-filter:blur(2px)}
+.co-vpop{width:min(300px,84vw);background:var(--sf);border:1px solid var(--ln);border-radius:22px;padding:20px 18px 16px;text-align:center;box-shadow:0 18px 46px rgba(0,0,0,.28);display:grid;justify-items:center;gap:8px}
+.co-vpopbig .co-verified{width:64px;height:64px}
+.co-vpopttl{font-size:16px;font-weight:800;color:var(--tx)}
+.co-vpopln{margin:0;font-size:13.5px;color:var(--mu);line-height:1.7}
+.co-vpoplink{border:0;background:none;padding:0;font:700 13.5px var(--font);color:var(--gr);text-decoration:underline;cursor:pointer}
+.co-vpopdur{margin:2px 0 6px;font-size:14px;font-weight:800;color:var(--tx);background:color-mix(in srgb,var(--gr) 10%,transparent);border-radius:999px;padding:5px 14px}
+.co-vpopok{width:100%;height:44px;border:0;border-radius:14px;background:var(--gr);color:#fff;font:700 14px var(--font);cursor:pointer}
+
+/* قلب الاستوري جنب كبسولة الكلام في نفس الصف */
+.co-stcaprow{display:flex;align-items:center;gap:8px;justify-content:center;flex-wrap:nowrap;margin:8px 0 0}
+.co-stcaprow .co-stcap{margin:0;flex:1 1 auto;min-width:0}
+.co-stcaprow .co-heart{flex:0 0 auto;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#ffffff1f;border:1px solid #ffffff2e;color:#fff}
+.co-stcaprow .co-heart.on{background:#2fbf8f33;border-color:#2fbf8f}
+
+/* دفعة قلوب صغيرة عند التفاعل مع الاستوري (ثانية واحدة) */
+.co-hburst{position:fixed;z-index:16000;pointer-events:none;width:0;height:0}
+.co-hburst .co-hb{position:absolute;left:0;top:0;transform:translate(-50%,-50%);animation:hbFly .9s ease-out forwards;opacity:0}
+.co-hburst .co-hb img{width:18px;height:18px;display:block}
+@keyframes hbFly{0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}15%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(var(--sc)) rotate(var(--rot))}}
+.co-actions.co-dmwrap{justify-content:center}
+.co-dmbtn{display:flex;flex-direction:column;align-items:center;gap:6px;background:transparent;border:0;padding:2px 8px;margin:2px 0 0;font-family:var(--font);color:var(--tx);cursor:pointer}
+.co-dmbtn img,.co-dmbtn .co-dmico{width:48px;height:48px;display:block;color:#1f6b4d}
+.co-dmbtn span{font:700 13px var(--font);color:var(--tx)}
+.co-dmbtn:active{transform:scale(.95)}
+
+/* الشات الفردي/الجماعي: كبسولة واحدة فيها صورة الحساب والاسم تحتها الحالة، والاسم يظهر كامل */
+.co-chat-page .co-chathead:has(.co-chatacts){grid-template-columns:auto minmax(0,1fr) auto;gap:6px}
+.co-chat-page .co-chathead .co-chatwho{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;justify-content:stretch;gap:8px;background:var(--sf);border:1.5px solid color-mix(in srgb,var(--tx) 18%,transparent);border-radius:30px;box-shadow:0 6px 18px rgba(0,0,0,.14);padding:4px 10px;min-width:0;overflow:visible}
+.co-chat-page .co-chathead .co-chatwho .co-flex{min-width:0}
+.co-chat-page .co-chathead .co-chatname{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* علامة التوثيق على نفس سطر الاسم */
+.co-verified{vertical-align:middle;position:relative;top:.09em}
+.co-id h2{display:flex;align-items:center;justify-content:center;gap:3px;flex-wrap:wrap}
+.co-id h2 .co-verified{margin-inline-start:0}
+
+/* كارت البروفايل بعرض الشاشة زي فيسبوك */
+.co-prof .co-procard{width:100vw;margin-inline:calc(50% - 50vw);border-radius:0;border-inline:0;padding:0 12px 16px}
+.co-prof .co-cover .co-banner,.co-prof .co-banner-empty{border-radius:0;margin-inline:-12px;width:calc(100% + 24px)}
+.co-prof .co-avwrap{margin-top:-46px}
+.co-chat-page .co-chathead .co-chatwho .co-av{position:static;inset:auto;transform:none;width:42px;height:42px}
+.co-chat-page .co-chathead .co-chatwho .co-flex{background:transparent;border:0;box-shadow:none;border-radius:0;padding:0;width:auto;max-width:100%;text-align:start}
+.co-chat-page .co-chathead .co-chatwho .co-av{box-shadow:none;border:0}
+
+/* شريط المثبّت تحت الكبسولة مباشرة بدون تراكب */
+.co-chat-page .co-chathead:has(+.co-pinbar){margin-bottom:0}
+/* النصوص اللي فيها رسايل المستخدمين تقرأ الإيموجي من خط الإيموجي */
+.rm-co :is(.co-pinbar,.co-chatrow,.co-chatname,.co-title,.co-meta,.co-msgtime,.co-chatwho .co-flex){font-family:var(--font),"RafiqEmoji",sans-serif}
+.co-vbtn{display:inline-flex;align-items:center;gap:0}
+.co-vbtn .co-verified{margin:0}
+:root[data-theme="dark"] .co-dmbtn img,:root[data-theme="midnight"] .co-dmbtn img{filter:brightness(0) invert(1)}
+:root[data-theme="dark"] .co-dmbtn .co-dmico,:root[data-theme="midnight"] .co-dmbtn .co-dmico{color:#fff}
+.co-id h2{display:flex;align-items:center;justify-content:center;gap:0}
+.co-id h2 .co-ownbadge{width:13.9px;height:13.9px;border-radius:4px;margin:0;vertical-align:middle;box-shadow:0 1px 2px rgba(0,0,0,.14)}
+.co-id h2 .co-verified{margin:0;position:static;top:0;width:18px;height:18px}
+.co-id h2 .co-vbtn{margin:0;padding:0;display:inline-flex;align-items:center}
+
+/* marks next to a name: same proportions and alignment everywhere, matching the profile */
+.co-title .co-vbtn,.co-sender .co-vbtn{display:inline-flex;align-items:center;vertical-align:middle}
+.co-title .co-vbtn .co-verified,.co-sender .co-vbtn .co-verified{width:.9em;height:.9em;margin:0;position:static;top:0;vertical-align:middle}
+.co-title .co-ownbadge,.co-sender .co-ownbadge{width:.72em;height:.72em;border-radius:.22em;margin:0 0 0 .18em;vertical-align:middle;box-shadow:0 1px 2px rgba(0,0,0,.14)}
+[dir=rtl] .co-title .co-ownbadge,[dir=rtl] .co-sender .co-ownbadge{margin:0 .18em 0 0}
+
+/* channel header spacing: name next to the photo, «قناة رسمية» centred on the bar */
+.co-chview .co-chcap{gap:3px;padding-inline:4px 10px}
+/* two capsules: avatar alone, then the name unit; same border, radius, background and shadow */
+.co-chview .co-chavcap{flex:none;padding:2px;gap:0;justify-content:center}
+.co-chview .co-chncap{flex:1 1 auto;min-width:0;justify-content:center}
+.co-chview .co-chncap span{text-align:center;grid-template-columns:minmax(0,1fr)}
+.co-chview .co-chncap b{justify-content:center}
+.co-chview .co-chcap .co-chnm{max-width:100%;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.co-chview .co-chncap .co-vbtn{position:static;flex:none;display:inline-flex;align-items:center}
+.co-chview .co-chncap .co-vbtn .co-verified{position:static;transform:none;margin:0;width:16px;height:16px}
+.co-chview .co-chncap small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.co-chview header button[data-co="chclose"] svg{width:22px;height:22px;stroke-width:3.2}
+.co-chview .co-chcap span{justify-items:stretch;text-align:start}
+.co-chview .co-chcap b{justify-content:flex-start;gap:6px}
+.co-chview header{min-height:60px}
+.co-chview .co-chcap small{position:static;width:100%;text-align:center}
+
+@media (max-width:350px){
+ .co-chview header{gap:2px}
+ .co-chview .co-chcap{padding-inline:2px 4px}
+ .co-chview .co-chavcap{padding:0}
+ .co-chview .co-chncap small{display:none}
+ .co-chview .co-chncap b{gap:3px}
+ .co-chview .co-chncap .co-vbtn .co-verified{width:14px;height:14px}
+}
+
+/* منتقي الإشارة في الشات */
+.co-msug{position:absolute;left:50%;bottom:92px;transform:translateX(-50%);display:flex;flex-direction:column;gap:2px;width:min(88%,340px);min-width:220px;max-height:210px;overflow:auto;padding:8px;border-radius:22px;background:var(--sf,#fff);border:1px solid rgba(255,255,255,.55);box-shadow:0 14px 34px rgba(11,59,46,.22),0 2px 6px rgba(0,0,0,.08);z-index:30}
+.co-msug[hidden]{display:none}
+.co-msi{display:flex;align-items:center;gap:8px;width:100%;border:0;background:none;padding:9px 10px;border-radius:12px;text-align:start;font:inherit;cursor:pointer}
+.co-msi:active{background:rgba(0,0,0,.06)}
+.co-msi b{font-size:13.5px;font-weight:700}
+.co-msi span{font-size:12px;color:var(--mu,#7a8a85);direction:ltr}
+
+/* كبسولة الإشارة داخل الرسالة */
+.co-mention{display:inline;background:color-mix(in srgb,var(--gr) 15%,transparent);color:var(--gr);border-radius:8px;padding:1px 6px;font-weight:800;-webkit-box-decoration-break:clone;box-decoration-break:clone;cursor:pointer}
+.co-mention:active{background:color-mix(in srgb,var(--gr) 26%,transparent)}
+:root[data-theme="dark"] .co-mention,:root[data-theme="midnight"] .co-mention{background:color-mix(in srgb,#9af3cb 18%,transparent);color:#9af3cb}
+
+/* صورة العضو في قائمة الإشارة */
+.co-msi .co-msav{display:inline-flex;flex:none;width:30px;height:30px;align-items:center;justify-content:center}
+.co-msi .co-msav .co-av{width:30px;height:30px;font-size:12px}
+:root[data-theme="dark"] .co-msug,:root[data-theme="midnight"] .co-msug{background:#182220;border-color:rgba(255,255,255,.10);box-shadow:0 16px 36px rgba(0,0,0,.5)}
+.co-msug .co-msi{border-radius:16px}
+
+/* chat runs behind the header row so no background band shows above it */
+.co-chat-page .co-chathead:has(~.co-chat){margin-bottom:-70px}
+.co-chat-page .co-chathead{position:relative;z-index:7}
+.co-chat-page .co-msg.mine .co-mention{background:rgba(255,255,255,.20);color:#fff}
+
+/* ===== صوت الاستوري: الشيب على القصة + ورقة البحث ===== */
+.co-spstage{position:relative}
+.co-stbody{position:relative}
+.co-audiochip{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:7px;max-width:64%;background:rgba(12,20,17,.72);border:1px solid rgba(255,255,255,.10);border-radius:999px;padding:5px 12px 5px 6px;color:#fff;backdrop-filter:blur(10px);touch-action:none;cursor:grab;z-index:3;box-shadow:0 2px 10px rgba(0,0,0,.22)}
+.co-audiochip .co-acnote{width:24px;height:24px;border-radius:50%;background:rgba(63,163,122,.22);color:#9fe3c0;font-size:12px;display:flex;align-items:center;justify-content:center;line-height:1;flex:0 0 24px}
+.co-audiochip .co-acnote svg{width:15px;height:15px;display:block}
+.co-saudcur svg{width:16px;height:16px;vertical-align:-3px;margin-inline-end:3px}
+.co-saudbtn svg{width:16px;height:16px;vertical-align:-3px;margin-inline-end:4px}
+.co-audiochip .co-actx{display:flex;flex-direction:column;min-width:0}
+.co-audiochip .co-actx b{font:700 11.5px/1.2 var(--font);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.co-audiochip .co-actx i{font:400 9.5px/1.2 var(--font);color:#a9bdb3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-style:normal}
+.co-audiochip-v{cursor:pointer}
+.co-saudbtn{margin-inline-end:6px}
+.co-saudsheet{max-height:74%;display:flex;flex-direction:column}
+.co-saudq{width:100%;margin:6px 0 10px;background:#132a22;border:1px solid #21372e;border-radius:12px;padding:11px 13px;color:#eaf2ec;font:400 14px var(--font);outline:0}
+.co-saudlist{flex:1;overflow:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.co-saudrow{display:flex;align-items:center;gap:8px;background:#132a22;border-radius:12px;padding:9px 11px}
+.co-saudt{flex:1;min-width:0}
+.co-saudt b{display:block;font:700 13px/1.3 var(--font);color:#eaf2ec;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.co-saudt i{display:block;font:400 11px/1.4 var(--font);color:#9fb3a8;font-style:normal}
+.co-saudplay{width:34px;height:34px;border-radius:50%;border:0;background:#1f6b4d;color:#fff;font-size:12px}
+.co-sauduse{border:0;background:#1f6b4d;color:#fff;border-radius:10px;padding:8px 12px;font:700 12px var(--font)}
+.co-saudcur{display:flex;align-items:center;justify-content:space-between;background:#132a22;border-radius:12px;padding:9px 11px;margin-bottom:8px;color:#eaf2ec;font:700 12px var(--font)}
+
+/* صورة البروفايل الكاملة */
+.co-pfbig{display:block;margin:8px auto 0;background:rgba(255,255,255,.08);color:#bfe8d6;border:0;border-radius:12px;padding:8px 14px;font:700 12px var(--font)}
+.co-pfv{position:fixed;inset:0;background:rgba(0,0,0,.94);display:grid;place-items:center;z-index:60;padding:16px}
+.co-pfv img{max-width:100%;max-height:100%;object-fit:contain;border-radius:14px}
+/* خلفيات المحادثة المدمجة */
+#co-chatlog{background-repeat:no-repeat;background-size:cover;background-position:center;background-attachment:local}
+body.cbg-dark #co-chatlog,html[data-theme="dark"] body.cbg-auto #co-chatlog{background-image:url("images/chatbg/dark.jpg")}
+body.cbg-light #co-chatlog,html[data-theme="light"] body.cbg-auto #co-chatlog{background-image:url("images/chatbg/light.jpg")}
+body.cbg-midnight #co-chatlog,html[data-theme="midnight"] body.cbg-auto #co-chatlog{background-image:url("images/chatbg/midnight.jpg")}
+body.cbg-charcoal #co-chatlog{background-image:url("images/chatbg/charcoal.jpg")}
+.co-bgsheet{position:fixed;left:0;right:0;bottom:0;z-index:86;background:var(--sf);border-radius:24px 24px 0 0;padding:16px 16px 22px;box-shadow:0 -8px 30px rgba(0,0,0,.35)}
+.co-bgt{display:block;font-size:15px;margin-bottom:12px;color:var(--tx)}
+.co-bggrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.co-bgopt{display:flex;flex-direction:column;align-items:center;gap:7px;background:none;border:0;padding:0;font:inherit;color:var(--tx2);font-size:10.5px}
+.co-bgsw{display:block;width:100%;aspect-ratio:1/1.5;border-radius:12px;border:1.5px solid var(--ln);background-size:cover;background-position:center}
+.co-bgopt.on .co-bgsw{border-color:#2f9e6e;box-shadow:0 0 0 2px rgba(47,158,110,.35)}
+.co-bgopt.on{color:#2f9e6e}
+.sw-auto{background-image:linear-gradient(160deg,#0e1311 0 50%,#f4f6f3 50% 100%)}
+.sw-dark{background-image:url("images/chatbg/dark.jpg")}
+.sw-light{background-image:url("images/chatbg/light.jpg")}
+.sw-midnight{background-image:url("images/chatbg/midnight.jpg")}
+.sw-charcoal{background-image:url("images/chatbg/charcoal.jpg")}
+.co-bgh{margin:12px 0 0;font-size:11px;color:var(--tx2);text-align:center}
+
+.co-camlogo{width:22px;height:22px;object-fit:contain;flex:none}
+:root[data-theme="light"] .co-camlogo{filter:invert(1) brightness(.15)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]):not([data-theme="midnight"]) .co-camlogo{filter:invert(1) brightness(.15)}}
+
+/* لوحة الإدارة: بطاقة المستخدم */
+.co-grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.co-kv{background:var(--sf2);border:1px solid var(--ln);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.co-kv i{font-style:normal;font-size:12px;color:var(--mu)}
+.co-kv b{font-size:15px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+button[data-adm^="sel:"]{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;background:var(--sf2);border:1px solid var(--ln);border-radius:16px;padding:10px 12px;margin-bottom:8px;color:var(--tx);font:inherit;text-align:start}
+button[data-adm^="sel:"].on{border-color:var(--gr);box-shadow:0 0 0 2px rgba(63,163,122,.25)}
+button[data-adm^="sel:"] .co-chev{width:8px;height:8px;border-right:2px solid var(--mu);border-bottom:2px solid var(--mu);transform:rotate(135deg);flex:none}
+#adm-q{width:100%}
+
+/* شات المجموعة: صورة المجموعة في كبسولة، والاسم في كبسولة جنبها (الخاص والقناة زي ما هما) */
+.co-chathead .co-capco{flex:0 0 auto;min-width:0;background:var(--sf2);border:1px solid var(--ln);border-radius:999px;padding:3px 10px 3px 3px;gap:8px}
+.co-chathead .co-capav{padding:3px;width:46px;height:46px;justify-content:center}
+.co-chathead .co-capav .co-av{width:40px;height:40px}
+.co-chathead .co-capnm{flex:1 1 auto;padding:5px 12px}
+.co-chathead .co-capnm .co-chatname{font-size:15px;margin-bottom:1px}
+.co-chathead .co-capnm .co-meta{font-size:12px}
+
+/* ===== ١٤٥: رأس شات المجموعة شريط ثابت نظيف، ورأس القناة صف واحد مرتب ===== */
+.co-chat-page .co-chathead,
+.co-chat-page .co-chathead:has(.co-chatacts){
+  position:absolute;top:0;left:0;right:0;z-index:40;display:flex;flex-wrap:nowrap;align-items:center;gap:8px;
+  grid-template-columns:none;min-height:58px;margin:0!important;
+  padding:calc(7px + var(--safe-top,0px)) 10px 7px;
+  background:transparent;border:0;border-radius:0;box-shadow:none;
+}
+.co-chat-page .co-chathead:has(~.co-chat){margin-bottom:0!important}
+.co-chat-page .co-chathead+.co-chat{padding-top:calc(var(--safe-top,0px) + 78px)!important}
+.co-chat-page .co-chathead>.co-icon{flex:0 0 auto;order:0}
+.co-chat-page .co-chathead .co-chatwho{position:static!important;display:flex;align-items:center;gap:8px;
+  justify-content:flex-start;text-align:start;padding:3px 12px;min-width:0;overflow:hidden;
+  background:var(--sf2);border:1px solid var(--ln);border-radius:999px;box-shadow:none}
+.co-chat-page .co-chathead .co-chatwho .co-av{position:static!important;inset:auto!important;transform:none!important;
+  width:36px;height:36px;box-shadow:none;border:0}
+.co-chat-page .co-chathead .co-chatwho .co-flex{flex:1 1 auto;min-width:0;width:auto;max-width:100%;text-align:start;
+  background:transparent;border:0;box-shadow:none;border-radius:0;padding:0}
+.co-chat-page .co-chathead .co-chatname{font-size:15px;margin:0 0 1px;text-shadow:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.co-chat-page .co-chathead .co-chatwho .co-meta{font-size:11.5px;text-shadow:none}
+.co-chat-page .co-chathead .co-capav{flex:0 0 auto;order:1;padding:3px;width:44px;height:44px;justify-content:center;border-radius:999px}
+.co-chat-page .co-chathead .co-capav .co-av{width:38px;height:38px}
+.co-chat-page .co-chathead .co-capnm{flex:1 1 auto;order:2;min-width:0;padding:4px 12px}
+.co-chat-page .co-chathead .co-chatacts{flex:0 0 auto;order:3;display:flex;align-items:center;gap:4px;margin-inline-start:auto;justify-content:flex-end}
+.co-chat-page .co-chathead .co-chatacts .co-icon{width:36px;min-height:36px;flex:none;background:transparent;border:0;box-shadow:none;border-radius:50%}
+
+
+/* اقتباس الرد: صورة مصغّرة للملصق/الصورة داخل شريط الرد */
+.co-chat-page .co-quote .co-quote-row{display:flex;align-items:center;gap:6px;min-width:0}
+.co-chat-page .co-quote .co-quote-th{width:26px;height:26px;flex:none;border-radius:7px;object-fit:cover;background:var(--sf2)}
+.co-chat-page .co-quote.co-quote-m{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+
+/* ===== الشريط العلوي في المحادثة: كابسولات طايرة فوق المحتوى، بدون أي خلفية أو حدود بعرض الشاشة ===== */
+.rm-co .co-chathead{background:transparent!important;border:0!important;border-bottom:0!important;box-shadow:none!important;position:relative!important;z-index:6}
+.rm-co .co-chathead+.co-chat{padding-top:calc(var(--safe-top,0px) + 78px)!important;margin-top:-78px}
+/* البروفايل: الغلاف يمتد لتحت الشريط العلوي الطاير بالظبط (مفيش فراغ فوقه) */
+body.co-page .co-prof .co-procard{padding-top:0}
+body.co-page .co-prof .co-cover{margin-top:calc(-1 * (var(--safe-top,0px) + 56px));border-radius:0 0 20px 20px;overflow:hidden}
+body.co-page .co-prof .co-cover .co-banner{border-radius:0 0 20px 20px;min-height:150px;aspect-ratio:auto;height:clamp(150px,42vw,210px)}
+/* الصورة الكاملة: تظهر فورًا من المصغّرة المحمّلة أصلًا، والكبيرة تتحمّل فوقها */
+.co-pfv .co-pfvph{position:absolute;filter:blur(16px);transform:scale(1.06);opacity:.9}
+.co-pfv .co-pfvfull{position:relative;opacity:0;transition:opacity .18s ease}
+.co-pfv .co-pfvfull.on{opacity:1}
+/* كل أزرار الشريط العلوي في المحادثة كبسولات زي كبسولة الاسم: نفس الارتفاع والنسب */
+.co-chat-page .co-chathead>.co-icon,.co-chat-page .co-chathead .co-chatacts .co-icon{
+  flex:0 0 auto;width:44px;min-width:44px;height:44px;min-height:44px;border-radius:999px;
+  background:var(--sf2);border:1px solid var(--ln);box-shadow:none;display:grid;place-items:center;padding:0}
+/* كبسولة الفيديو: صورة تملأ الكبسولة بحواف مدورة، زرار تشغيل واحد صغير في النص، والمدة/الحجم في شريط صغير فوق الصورة */
+.co-msg .co-card.co-k-video,.co-msg .co-card.co-k-video figure{margin:0;padding:0;border:0;background:transparent;box-shadow:none;width:fit-content}
+.co-vd{position:relative;display:block;width:min(260px,66vw);max-width:100%;aspect-ratio:auto!important;height:auto;padding:0;border:0;border-radius:20px;overflow:hidden;background:#000;line-height:0;isolation:isolate;transform:translateZ(0)}
+.co-msg .co-card.co-k-video .co-vd video{display:block;width:100%!important;height:auto;min-height:140px;max-height:340px;object-fit:cover;border-radius:0;background:#000}
+.co-vdplay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;margin:0;border-radius:50%;background:#0007;border:1.5px solid #fff6;display:grid;place-items:center;z-index:2;pointer-events:none}
+.co-vdplay svg{width:22px;height:22px}
+.co-vdmeta{position:absolute;bottom:8px;inset-inline-start:8px;left:auto;background:#000a;border-radius:999px;padding:3px 9px;font:600 11px var(--font);z-index:2;line-height:1.4}
+/* بروفايل أي حساب: الغلاف يبدأ من أول الشاشة (y=0) ويمرّ تحت الشريط الطاير */
+body.co-prof-page #view{padding-top:0!important}
+body.co-prof-page .co-prof .co-cover{margin-top:0!important;border-radius:0 0 20px 20px}
+body.co-prof-page .co-prof .co-cover .co-banner{border-radius:0 0 20px 20px}
+
+/* كبسولة الفيديو */
+.co-vd{position:relative;overflow:hidden;border-radius:22px!important;background:#0b1210;padding:0!important;box-shadow:0 8px 24px rgba(0,0,0,.28),inset 0 0 0 1px rgba(255,255,255,.14)}
+.co-vd video{display:block;width:100%!important;object-fit:cover;border-radius:inherit}
+.co-vdplay{width:50px!important;height:50px!important;border-radius:50%!important;background:rgba(10,18,15,.5)!important;border:1.5px solid rgba(255,255,255,.75)!important;color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.co-vdmeta{position:absolute!important;inset:auto 8px 8px auto;width:max-content;padding:3px 10px!important;border-radius:999px;background:rgba(0,0,0,.55)!important;color:#fff!important;font-size:11px}
+/* أشرطة طايرة بكبسولات */
+
+.co-page .co-tabs{border-radius:999px!important;box-shadow:0 8px 24px rgba(0,0,0,.16)}
+.co-page .co-tab{border-radius:999px!important}
+
+/* بدون هلال تحميل في صفحات الختمة */
+body.co-page .rmspin .rm-bx,body.co-page #rmload{display:none!important}
+/* قائمة اختيار المحادثة */
+.co-pickchat{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
+.co-pickbox{width:100%;max-width:480px;max-height:70vh;overflow:auto;background:var(--sf);color:var(--tx);border-radius:28px 28px 0 0;padding:16px 14px calc(16px + env(safe-area-inset-bottom,0px))}
+.co-pickbox h3{margin:0 0 10px;text-align:center}
+.co-pickbox .co-chatrow{display:flex;align-items:center;gap:10px;width:100%;text-align:start}
+
+/* اسم المرسل كامل على سطر واحد مع علامة التوثيق */
+.co-chat .co-msg .co-sender,.co-chat-page .co-msg .co-sender{display:flex!important;align-items:center;flex-wrap:nowrap;gap:4px;white-space:nowrap!important;width:max-content!important;max-width:none!important;overflow:visible!important;text-overflow:clip!important}
+.co-chat-page .co-msg .co-sender *{white-space:nowrap;flex:none}
+.co-chat-page .co-msg .co-card:has(>.co-sender){min-width:min-content!important;max-width:88vw}
+
+/* شريط المحادثة العلوي: نازل عن الحافة، ومن غير ما الرسائل تتداخل معاه */
+.co-chat-page .co-chathead,.rm-co.co-chat-page .co-chathead,body.co-chat-page .co-chathead{margin:0!important;min-height:0!important;padding:calc(20px + var(--safe-top,0px)) 10px 14px!important;background:linear-gradient(to bottom,var(--bg,var(--sf)) 62%,transparent)!important;border:0!important;border-radius:0!important}
+.rm-co.co-chat-page .co-chathead,body.co-chat-page .co-chathead{position:absolute!important;top:0!important;left:0;right:0;z-index:40!important}
+body.co-chat-page .co-chathead+.co-chat{margin-top:0!important}
+body.co-chat-page .co-root{overflow:clip!important}
+html body.co-chat-page #view .co-root.co-root{overflow-x:clip!important;overflow-y:clip!important}
+html body.co-chat-page #view .co-root>.co-chat{position:absolute!important;top:0;bottom:0;left:0;right:0;min-height:0!important;height:auto!important;margin:0!important;box-sizing:border-box!important}
+html body.co-chat-page #view .co-root>.co-compose{position:absolute!important;left:0;right:0;bottom:0;margin:0!important;z-index:30;padding-bottom:calc(10px + max(var(--safe-bottom,0px),env(safe-area-inset-bottom,0px)))!important}
+/* غلاف البروفايل: لازق في حافتي الشاشة يمين وشمال */
+body.co-prof-page .co-prof .co-cover{width:calc(100% + 24px);margin-inline:-12px!important}
+body.co-prof-page .co-prof .co-cover .co-banner{width:100%;margin-inline:0}
+
+/* شريط الكتابة: كبسولات منفصلة من غير الكبسولة الكبيرة */
+html body.co-chat-page #view #co-root>#co-compose.co-compose{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html body.co-chat-page #view #co-root>#co-compose::before,html body.co-chat-page #view #co-root>#co-compose::after{display:none!important}
+/* علامات الإرسال والاستلام */
+html body.co-chat-page .co-msg .co-msgtime{display:inline-flex;align-items:center;gap:4px}
+html body.co-chat-page .co-msg .co-msgtime .co-tick{order:-1;margin:0;height:12px}
+html body.co-chat-page .co-msg .co-msgtime .co-tick svg{width:17px!important;height:12px!important}
+html body.co-chat-page .co-msg .co-msgtime .co-tick svg *{stroke-width:1.6}
+/* توثيق الاسم داخل الرد يفضل جنبه */
+html body.co-chat-page .co-msg .co-quote b span,html body.co-chat-page .co-replybar b span{display:inline-block;vertical-align:middle;margin-inline-start:3px}
+/* زر الرد بملصق */
+.co-replybar .co-rstk{flex:none;width:36px;height:36px;min-height:36px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--gr);display:grid;place-items:center;margin-inline-start:auto}
+html body.co-chat-page .co-replybar .co-title{color:var(--gr)!important}
+
+/* شريط الكتابة على طريقة تيليجرام: خانة عريضة ورفيعة وأزرار أصغر */
+html body.co-chat-page #view #co-root>#co-compose.co-compose{gap:6px!important;padding-inline:8px!important}
+html body.co-chat-page #view #co-root>#co-compose .co-cb{width:42px!important;height:42px!important;min-width:42px!important;min-height:42px!important;flex:0 0 42px!important}
+html body.co-chat-page #view #co-root>#co-compose .co-text{flex:1 1 0!important;min-width:0!important;width:auto!important;min-height:42px!important;border-radius:21px!important;padding:9px 14px!important;line-height:22px!important;margin:0!important}
+/* الإيموجي مع الرد */
+.co-replybar{flex-wrap:wrap}.co-replybar .co-flex{flex:1}
+.co-replybar .co-emos{display:flex;gap:2px;overflow-x:auto;flex:0 0 100%;order:-1}
+.co-replybar .co-emos button{flex:none;width:40px;height:40px;min-height:40px;padding:0;border:0;background:transparent;font-size:24px}
+html body.co-chat-page #view .co-replybar.emo{margin-top:calc(-180px - env(safe-area-inset-bottom,0px))!important}
+
+/* ===== فقاعات الشات: رسالتي على الشمال بذيل، والوقت والصح في نفس سطر الكلام ===== */
+html body.co-chat-page .co-chat .co-msg.mine{justify-content:flex-start!important;margin-block:2px!important}
+html body.co-chat-page .co-chat .co-msg.mine>.co-av{display:none!important}
+html body.co-chat-page .co-chat .co-msg>.co-card{position:relative;overflow:visible;border-radius:18px!important;min-height:0}
+html body.co-chat-page .co-chat .co-msg.mine>.co-card{background:#144d37!important;border:0!important;color:#fff!important}
+html body.co-chat-page .co-chat .co-msg>.co-card:has(>p){display:flex!important;flex-wrap:wrap;direction:rtl;align-items:flex-end;column-gap:12px;padding:6px 8px 6px 10px!important}
+html body.co-chat-page .co-chat .co-msg>.co-card:has(>p)>:not(p):not(.co-msgtime){flex:0 0 100%}
+html body.co-chat-page .co-chat .co-msg>.co-card:has(>p)>p{flex:0 1 auto;margin:0!important;padding:2px 4px;line-height:1.6}
+html body.co-chat-page .co-chat .co-msg>.co-card:has(>p)>.co-msgtime{margin:0 0 0 0!important;margin-inline-start:auto!important;padding:0!important;direction:rtl;width:auto!important}
+html body.co-chat-page .co-chat .co-msg.mine .co-msgtime{color:rgba(255,255,255,.62)!important}
+html body.co-chat-page .co-chat .co-msg .co-msgtime .co-tick{order:0}
+html body.co-chat-page .co-chat .co-msg.mine>.co-card>.co-quote{background:#0f3b2c!important;border:0!important;border-inline-start:4px solid #21c063!important;border-radius:12px!important;margin:0 0 4px!important;padding:6px 10px!important;min-width:150px;text-align:start}
+html body.co-chat-page .co-chat .co-msg.mine>.co-card>.co-quote b{color:#a5f0c5!important;font-size:13px}
+/* الذيل في أول رسالة من كل مجموعة */
+html body.co-chat-page .co-chat .co-msg.mine:not(.co-msg.mine+.co-msg.mine)>.co-card:has(>p){border-top-left-radius:0!important}
+html body.co-chat-page .co-chat .co-msg.mine:not(.co-msg.mine+.co-msg.mine)>.co-card:has(>p)::before{content:"";position:absolute;top:0;left:-8px;width:9px;height:12px;background:#144d37;clip-path:polygon(0 0,100% 0,100% 100%)}
+html body.co-chat-page .co-chat .co-msg>.co-card:has(>p){flex:0 1 auto!important;width:fit-content!important;min-width:0!important;max-width:80%!important}
+/* رسالة الطرف التاني: على اليمين، رمادي غامق بذيل، وصورته على أقصى اليمين */
+html body.co-chat-page .co-chat .co-msg:not(.mine){direction:ltr!important;flex-direction:row!important;justify-content:flex-end!important;align-items:flex-start!important;margin-block:2px!important}
+html body.co-chat-page .co-chat .co-msg:not(.mine)>.co-card{order:1;direction:rtl;background:#202c33!important;border:0!important;color:#fff!important}
+html body.co-chat-page .co-chat .co-msg:not(.mine)>.co-av{order:2;margin-inline:0}
+html body.co-chat-page .co-chat .co-msg:not(.mine) .co-msgtime{color:rgba(255,255,255,.55)!important}
+html body.co-chat-page .co-chat .co-msg:not(.mine):not(.co-msg:not(.mine)+.co-msg:not(.mine))>.co-card:has(>p){border-top-right-radius:0!important}
+html body.co-chat-page .co-chat .co-msg:not(.mine):not(.co-msg:not(.mine)+.co-msg:not(.mine))>.co-card:has(>p)::before{content:"";position:absolute;top:0;right:-7px;width:8px;height:12px;background:#202c33;clip-path:polygon(0 0,100% 0,0 100%)}
+html body.co-chat-page .co-chat .co-msg:not(.mine) .co-sender{filter:brightness(1.7)}
+/* صورتي جنب فقاعتي من أقصى الشمال */
+html body.co-chat-page .co-chat .co-msg.mine>.co-av{display:grid!important;order:-1;margin-inline:0;gap:0}
+html body.co-chat-page .co-chat .co-msg.mine{gap:8px!important}
+/* الاقتباس جوه رسالة الطرف التاني: اسم واضح وخط أخضر */
+html body.co-chat-page .co-chat .co-msg:not(.mine)>.co-card>.co-quote{background:#18242b!important;border:0!important;border-inline-start:4px solid #21c063!important;border-radius:12px!important}
+html body.co-chat-page .co-chat .co-msg:not(.mine)>.co-card>.co-quote b{color:#a5f0c5!important}
+html body.co-chat-page .co-chat .co-msg:not(.mine)>.co-card>.co-quote span{color:rgba(255,255,255,.8)!important}
+
+/* ملصق الصوت: سحب ناعم وأربع أشكال */
+.co-audiochip.drag{transition:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;will-change:left,top,transform;cursor:grabbing}
+.co-audiochip .co-eq{display:none}
+.co-audiochip .co-eq u{display:block;width:3px;border-radius:2px;background:currentColor;height:8px;animation:coEq .9s ease-in-out infinite alternate}
+.co-audiochip .co-eq u:nth-child(2){animation-delay:-.5s}.co-audiochip .co-eq u:nth-child(3){animation-delay:-.2s}.co-audiochip .co-eq u:nth-child(4){animation-delay:-.7s}.co-audiochip .co-eq u:nth-child(5){animation-delay:-.35s}
+@keyframes coEq{to{height:22px}}
+/* ١: كارت أبيض */
+.co-audiochip.as1{background:#fff!important;color:#111!important;border-radius:14px;padding:8px 12px}
+.co-audiochip.as1 .co-actx i{color:#666}.co-audiochip.as1 .co-acnote{background:#1f7a55;color:#fff;border-radius:8px}
+/* ٢: موجة صوت متحركة */
+.co-audiochip.as2{background:rgba(0,0,0,.45)!important;flex-direction:column;gap:6px;border-radius:18px;padding:10px 16px;text-align:center}
+.co-audiochip.as2 .co-acnote{display:none}.co-audiochip.as2 .co-eq{display:flex;align-items:center;gap:4px;height:24px;order:-1;color:#fff}
+/* ٣: كارت ألبوم مربع */
+.co-audiochip.as3{background:linear-gradient(145deg,#1f8a5f,#0c3b2a)!important;flex-direction:column;border-radius:18px;padding:16px 14px 10px;min-width:130px;text-align:center}
+.co-audiochip.as3 .co-acnote{width:58px;height:58px;flex:0 0 58px;background:rgba(255,255,255,.16);color:#fff}.co-audiochip.as3 .co-acnote svg{width:30px;height:30px}
+.co-audiochip.as3 .co-actx i{color:#d5eee2}

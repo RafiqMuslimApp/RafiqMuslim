@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+: the system launch screen uses the app colour, then the in-app intro (index.html #rmi) continues seamlessly -->
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:fontFamily">@font/rafiq_font</item>
+        <item name="android:windowBackground">@color/rm_splash</item>
+        <item name="android:windowSplashScreenBackground">@color/rm_splash</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/rm_crescent</item>
+        <item name="android:statusBarColor">@color/rm_splash</item>
+        <item name="android:navigationBarColor">@color/rm_splash</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+</resources>
